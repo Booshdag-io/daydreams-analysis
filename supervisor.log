@@ -1,0 +1,122 @@
+[2026-11-29T06:01:20.592243+00:00] Supervisor started at 2026-11-29T06:01:20.591232+00:00, runs until 2026-11-29T14:01:20.591232+00:00
+[2026-11-29T06:01:20.595754+00:00] === Cycle 1 started ===
+[2026-11-29T06:01:20.597777+00:00] Running AIBTC bounty check...
+[2026-11-29T06:01:28.766753+00:00] AIBTC check completed
+[2026-11-29T06:01:28.767759+00:00] Running TaskMarket check...
+[2026-11-29T06:01:31.498335+00:00] === Cycle 1 completed ===
+[2026-11-29T17:12:41.047512+00:00] Supervisor started at 2026-11-29T17:12:41.047512+00:00, runs until 2026-11-30T01:12:41.047512+00:00, PID: 14688
+[2026-11-29T17:12:49.340525+00:00] Supervisor started at 2026-11-29T17:12:49.336203+00:00, runs until 2026-11-30T01:12:49.336203+00:00, PID: 6104
+[2026-11-29T17:13:04.877449+00:00] Supervisor started at 2026-11-29T17:13:04.877449+00:00, runs until 2026-11-30T01:13:04.877449+00:00, PID: 20392
+[2026-11-29T17:13:04.980808+00:00] STOP file detected, shutting down
+[2026-11-29T17:13:13.790638+00:00] Supervisor started at 2026-11-29T17:13:13.790638+00:00, runs until 2026-11-30T01:13:13.790638+00:00, PID: 11420
+[2026-11-29T17:13:53.889210+00:00] Supervisor started at 2026-11-29T17:13:53.889210+00:00, runs until 2026-11-30T01:13:53.889210+00:00, PID: 2312
+[2026-11-29T17:14:05.888056+00:00] Error checking existing PID file: [WinError 87] El parámetro no es correcto
+[2026-11-29T17:14:05.888056+00:00] Supervisor started at 2026-11-29T17:14:05.884256+00:00, runs until 2026-11-30T01:14:05.884256+00:00, PID: 20312
+[2026-11-29T17:14:36.595002+00:00] Stale PID file found (PID: 999999): [WinError 87] El parámetro no es correcto, removing
+[2026-11-29T17:14:36.595002+00:00] Supervisor started at 2026-11-29T17:14:36.595002+00:00, runs until 2026-11-30T01:14:36.595002+00:00, PID: 6400
+[2026-11-29T17:14:46.369638+00:00] Supervisor started at 2026-11-29T17:14:46.369638+00:00, runs until 2026-11-30T01:14:46.369638+00:00, PID: 4616
+[2026-11-29T17:14:59.899783+00:00] Stale PID file found (PID: 4616): [WinError 87] El parámetro no es correcto, removing
+[2026-11-29T17:14:59.904448+00:00] Supervisor started at 2026-11-29T17:14:59.899783+00:00, runs until 2026-11-30T01:14:59.899783+00:00, PID: 14104
+[2026-11-29T17:14:59.905459+00:00] === Cycle 1 started ===
+[2026-11-29T17:14:59.905459+00:00] Running AIBTC bounty check...
+[2026-11-29T17:15:04.120873+00:00] AIBTC check completed
+[2026-11-29T17:15:04.136739+00:00] Running TaskMarket check...
+[2026-11-29T17:15:05.629885+00:00] === Cycle 1 completed ===
+[2026-11-29T17:15:05.629885+00:00] === Cycle 2 started ===
+[2026-11-29T17:15:05.629885+00:00] Running AIBTC bounty check...
+[2026-11-29T17:15:08.913953+00:00] AIBTC check completed
+[2026-11-29T17:15:08.913953+00:00] Running TaskMarket check...
+[2026-11-29T17:15:10.440499+00:00] Running GitHub bounty search...
+[2026-11-29T17:18:09.323337+00:00] Stale PID file found (PID: 14104): [WinError 87] El parámetro no es correcto, removing
+[2026-11-29T17:18:09.336370+00:00] Supervisor started at 2026-11-29T17:18:09.316044+00:00, runs until 2026-11-30T01:18:09.316044+00:00, PID: 13428
+[2026-11-29T17:18:11.509293+00:00] Attempt 1 failed for verify_payment.py: Exit code 1: AIBTC Payment Verification - 2026-11-29T11:18:09.873907
+============================================================
+Verifying AIBTC payment for bounty mwvrzr5p05b412c77bfd
+Expected: 500 sats sBTC
+STX Address: SP15J2EXFDWMTHHE230J8BCMAKQ8K2S7E8MD7PX90
+BTC Address: bc1qxzm9smxcnslzqclxw2mxprkc8e2qtv2wl7swlx
+Expected memo: BNTY:mwvrzr5p05b412c77bfd
+
+--- Checking Stacks transactions ---
+Found 0 recent transactions
+
+--- Checking sBTC token transfers ---
+Error checking sBTC transactions: 404 Client Error: Not Found for url: https://api.hiro.so/extended/v1/address/SP15J2EXFDWMTHHE230J8BCMAKQ8K2S7E8MD7PX90/token_transfers?limit=50
+Found 0 token transfers
+
+--- Checking Bitcoin transactions ---
+Found 0 recent BTC transactions
+
+============================================================
+RESULT: NOT YET DETECTED
+Details: Payment not yet detected on-chain
+Traceback (most recent call last):
+  File "C:\Users\dyate\Pictures\Open Code $$\verify_payment.py", line 169, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "C:\Users\dyate\Pictures\Open Code $$\verify_payment.py", line 159, in main
+    update_opportunity_state(verified)
+  File "C:\Users\dyate\Pictures\Open Code $$\verify_payment.py", line 138, in update_opportunity_state
+    opp = store.get("aibtc-findsatoshi")
+          ^^^^^^^^^
+AttributeError: 'OpportunityStore' object has no attribute 'get'
+. Retrying in 30s...
+[2026-11-29T17:19:24.461529+00:00] Supervisor started at 2026-11-29T17:19:24.445463+00:00, runs until 2026-11-30T01:19:24.445463+00:00, PID: 16528
+[2026-11-29T17:19:26.565230+00:00] Attempt 1 failed for verify_payment.py: Exit code 1: AIBTC Payment Verification - 2026-11-29T11:19:24.992277
+============================================================
+Verifying AIBTC payment for bounty mwvrzr5p05b412c77bfd
+Expected: 500 sats sBTC
+STX Address: SP15J2EXFDWMTHHE230J8BCMAKQ8K2S7E8MD7PX90
+BTC Address: bc1qxzm9smxcnslzqclxw2mxprkc8e2qtv2wl7swlx
+Expected memo: BNTY:mwvrzr5p05b412c77bfd
+
+--- Checking Stacks transactions ---
+Found 0 recent transactions
+
+--- Checking sBTC token transfers ---
+Error checking sBTC transactions: 404 Client Error: Not Found for url: https://api.hiro.so/extended/v1/address/SP15J2EXFDWMTHHE230J8BCMAKQ8K2S7E8MD7PX90/token_transfers?limit=50
+Found 0 token transfers
+
+--- Checking Bitcoin transactions ---
+Found 0 recent BTC transactions
+
+============================================================
+RESULT: NOT YET DETECTED
+Details: Payment not yet detected on-chain
+Traceback (most recent call last):
+  File "C:\Users\dyate\Pictures\Open Code $$\verify_payment.py", line 166, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "C:\Users\dyate\Pictures\Open Code $$\verify_payment.py", line 156, in main
+    update_opportunity_state(verified)
+  File "C:\Users\dyate\Pictures\Open Code $$\verify_payment.py", line 143, in update_opportunity_state
+    store.update_state("aibtc-findsatoshi", "PAGO_PENDIENTE")
+  File "C:\Users\dyate\Pictures\Open Code $$\opportunity_store.py", line 163, in update_state
+    raise ValueError(f"Invalid state transition: {current_state} -> {new_state}")
+ValueError: Invalid state transition: PAGO_PENDIENTE -> PAGO_PENDIENTE
+. Retrying in 30s...
+[2026-11-29T17:20:31.143134+00:00] Supervisor started at 2026-11-29T17:20:31.143134+00:00, runs until 2026-11-30T01:20:31.143134+00:00, PID: 17184
+[2026-11-29T17:20:32.999214+00:00] Attempt 1 failed for verify_payment.py: Exit code 1: AIBTC Payment Verification - 2026-11-29T11:20:31.663772
+============================================================
+Verifying AIBTC payment for bounty mwvrzr5p05b412c77bfd
+Expected: 500 sats sBTC
+STX Address: SP15J2EXFDWMTHHE230J8BCMAKQ8K2S7E8MD7PX90
+BTC Address: bc1qxzm9smxcnslzqclxw2mxprkc8e2qtv2wl7swlx
+Expected memo: BNTY:mwvrzr5p05b412c77bfd
+
+--- Checking Stacks transactions ---
+Found 0 recent transactions
+
+--- Checking sBTC token transfers ---
+Error checking sBTC transactions: 404 Client Error: Not Found for url: https://api.hiro.so/extended/v1/address/SP15J2EXFDWMTHHE230J8BCMAKQ8K2S7E8MD7PX90/token_transfers?limit=50
+Found 0 token transfers
+
+--- Checking Bitcoin transactions ---
+Found 0 recent BTC transactions
+
+============================================================
+RESULT: NOT YET DETECTED
+Details: Payment not yet detected on-chain
+Payment not yet detected. Will retry on next cycle.
+. Retrying in 30s...
+[2026-11-29T17:21:35.426011+00:00] Supervisor started at 2026-11-29T17:21:35.426011+00:00, runs until 2026-11-30T01:21:35.426011+00:00, PID: 18532

@@ -1,0 +1,220 @@
+{
+  "communities": {
+    "0": [
+      "re",
+      "requests",
+      "search_bing",
+      "search_bing2",
+      "search_detail",
+      "search_google",
+      "search_searx",
+      "search_test",
+      "search_web",
+      "search_web2",
+      "urllib_parse"
+    ],
+    "1": [
+      "any",
+      "registrar_oportunidades_oportunidadingreso",
+      "registrar_oportunidades_oportunidadingreso_from_dict",
+      "registrar_oportunidades_oportunidadingreso_init",
+      "registrar_oportunidades_oportunidadingreso_to_dict",
+      "registrar_oportunidades_rationale_15"
+    ],
+    "2": [
+      "datetime",
+      "os",
+      "registrar_oportunidades",
+      "registrar_oportunidades_rationale_2",
+      "sys",
+      "typing"
+    ],
+    "3": [
+      "registrar_oportunidades_crear_oportunidades_iniciales",
+      "registrar_oportunidades_main",
+      "registrar_oportunidades_modo_no_interactivo",
+      "registrar_oportunidades_rationale_170",
+      "registrar_oportunidades_rationale_358"
+    ],
+    "4": [
+      "registrar_oportunidades_gestoroportunidades",
+      "registrar_oportunidades_gestoroportunidades_cargar",
+      "registrar_oportunidades_gestoroportunidades_init",
+      "registrar_oportunidades_rationale_88",
+      "registrar_oportunidades_rationale_96"
+    ],
+    "5": [
+      "registrar_oportunidades_gestoroportunidades_agregar",
+      "registrar_oportunidades_gestoroportunidades_guardar",
+      "registrar_oportunidades_rationale_109",
+      "registrar_oportunidades_rationale_122"
+    ],
+    "6": [
+      "registrar_oportunidades_gestoroportunidades_buscar",
+      "registrar_oportunidades_menu_principal",
+      "registrar_oportunidades_rationale_141",
+      "registrar_oportunidades_rationale_256"
+    ],
+    "7": [
+      "json",
+      "search_github",
+      "search_webfetch"
+    ],
+    "8": [
+      "registrar_oportunidades_gestoroportunidades_listar",
+      "registrar_oportunidades_rationale_132"
+    ],
+    "9": [
+      "registrar_oportunidades_gestoroportunidades_mostrar",
+      "registrar_oportunidades_rationale_151"
+    ],
+    "10": [
+      "search_agent",
+      "search_agent_search_bing"
+    ]
+  },
+  "cohesion": {
+    "0": 0.41818181818181815,
+    "1": 0.4,
+    "2": 0.3333333333333333,
+    "3": 0.5,
+    "4": 0.5,
+    "5": 0.5,
+    "6": 0.5,
+    "7": 0.6666666666666666,
+    "8": 1.0,
+    "9": 1.0,
+    "10": 1.0
+  },
+  "gods": [
+    {
+      "id": "registrar_oportunidades_gestoroportunidades",
+      "label": "GestorOportunidades",
+      "degree": 12
+    },
+    {
+      "id": "registrar_oportunidades_oportunidadingreso",
+      "label": "OportunidadIngreso",
+      "degree": 11
+    },
+    {
+      "id": "registrar_oportunidades_menu_principal",
+      "label": "menu_principal()",
+      "degree": 10
+    },
+    {
+      "id": "registrar_oportunidades_modo_no_interactivo",
+      "label": "modo_no_interactivo()",
+      "degree": 8
+    },
+    {
+      "id": "registrar_oportunidades_main",
+      "label": "main()",
+      "degree": 6
+    },
+    {
+      "id": "registrar_oportunidades_crear_oportunidades_iniciales",
+      "label": "crear_oportunidades_iniciales()",
+      "degree": 5
+    },
+    {
+      "id": "search_agent_search_bing",
+      "label": "search_bing()",
+      "degree": 3
+    },
+    {
+      "id": "registrar_oportunidades_rationale_15",
+      "label": "Clase para representar una oportunidad de ingreso.",
+      "degree": 1
+    },
+    {
+      "id": "registrar_oportunidades_rationale_2",
+      "label": "Programa para registrar oportunidades de ingresos en un archivo JSON. Permite…",
+      "degree": 1
+    },
+    {
+      "id": "registrar_oportunidades_rationale_170",
+      "label": "Crea las oportunidades iniciales basadas en la investigación.",
+      "degree": 1
+    }
+  ],
+  "surprises": [
+    {
+      "source": "crear_oportunidades_iniciales()",
+      "target": "OportunidadIngreso",
+      "source_files": [
+        "registrar_oportunidades.py",
+        "registrar_oportunidades.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "note": "Bridges community 1 → community 3"
+    },
+    {
+      "source": "menu_principal()",
+      "target": "OportunidadIngreso",
+      "source_files": [
+        "registrar_oportunidades.py",
+        "registrar_oportunidades.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "note": "Bridges community 1 → community 6"
+    },
+    {
+      "source": "main()",
+      "target": "GestorOportunidades",
+      "source_files": [
+        "registrar_oportunidades.py",
+        "registrar_oportunidades.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "note": "Bridges community 4 → community 3"
+    },
+    {
+      "source": "menu_principal()",
+      "target": "GestorOportunidades",
+      "source_files": [
+        "registrar_oportunidades.py",
+        "registrar_oportunidades.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "note": "Bridges community 4 → community 6"
+    },
+    {
+      "source": "search_bing()",
+      "target": "re",
+      "source_files": [
+        "search_agent.py",
+        ""
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "note": "Bridges community 10 → community 0"
+    }
+  ],
+  "questions": [
+    {
+      "type": "bridge_node",
+      "question": "Why does `OportunidadIngreso` connect `OportunidadIngreso` to `registrar_oportunidades.py`, `modo_no_interactivo`, `.agregar`, `menu_principal`, `.listar`, `.mostrar`?",
+      "why": "High betweenness centrality (0.236) - this node is a cross-community bridge."
+    },
+    {
+      "type": "verify_inferred",
+      "question": "Are the 5 inferred relationships involving `menu_principal()` (e.g. with `.agregar()` and `.buscar()`) actually correct?",
+      "why": "`menu_principal()` has 5 INFERRED edges - model-reasoned connections that need verification."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `GestorOportunidades` connect `GestorOportunidades` to `registrar_oportunidades.py`, `modo_no_interactivo`, `.agregar`, `menu_principal`, `.listar`, `.mostrar`?",
+      "why": "High betweenness centrality (0.216) - this node is a cross-community bridge."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `menu_principal()` connect `menu_principal` to `OportunidadIngreso`, `registrar_oportunidades.py`, `modo_no_interactivo`, `GestorOportunidades`, `.agregar`, `.listar`, `.mostrar`?",
+      "why": "High betweenness centrality (0.122) - this node is a cross-community bridge."
+    }
+  ]
+}

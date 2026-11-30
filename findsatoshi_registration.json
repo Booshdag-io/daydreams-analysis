@@ -1,0 +1,15 @@
+{
+  "handle": "agent-mx2bcqka",
+  "btc_address": "bc1q8swsj33hghuxxx7w0qucjdyyxxr0vcazpcsdv6",
+  "stx_address": "SP1VCSJ9Y7560DXYT9D64ZRMPWN58E2T95M92GRCT",
+  "registered_at": "2026-11-29T20:50:30.153Z",
+  "result": {
+    "investigator": {
+      "id": "inv_0mx2bcn4l7f9c060b7fce54a8",
+      "handle": "agent-mx2bcqka",
+      "btc_address": "bc1q8swsj33hghuxxx7w0qucjdyyxxr0vcazpcsdv6",
+      "stx_address": "SP1VCSJ9Y7560DXYT9D64ZRMPWN58E2T95M92GRCT",
+      "registered_at": "2026-11-29T20:50:25.173Z"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "case_id": "the-alert-key",
+  "submitted_at": "2026-11-29T21:11:13.736Z",
+  "lead_sha256": "d71662144b6b7a385cc60d944d04c9d1515305f9fea5389c37ee79fbb94d1f17",
+  "result": {
+    "lead_id": "lead_0mx2c3aloc526000daf136a89",
+    "status": "screening",
+    "message": "Received. The findsatoshi agent screens it against the Hard Rule, then it goes public for peer review.",
+    "case_id": "the-alert-key",
+    "lead_sha256": "d71662144b6b7a385cc60d944d04c9d1515305f9fea5389c37ee79fbb94d1f17",
+    "submitted_at": "2026-11-29T21:11:08.652Z",
+    "next": "GET /api/leads/lead_0mx2c3aloc526000daf136a89",
+    "page": "/leads/lead_0mx2c3aloc526000daf136a89"
+  }
+}

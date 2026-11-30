@@ -1,0 +1,121 @@
+{
+  "version": "1.0",
+  "updated": "2026-11-29T06:30:00.000Z",
+  "descartados": [
+    {
+      "id": "tm-flapjax-q104",
+      "canal": "TaskMarket",
+      "titulo": "FlapJax Series 3, task Q104 (first-timers only): list our treasury's FLAPJAX outflows",
+      "fecha_descartado": "2026-11-29T05:45:00.000Z",
+      "motivo_principal": "RECOMPENSA EN TOKEN SIN PRECIO VERIFICADO",
+      "detalles": [
+        "Paga 100,000 FLAPJAX (BEP-20 BSC), NO USDC",
+        "FLAPJAX no tiene pares activos en DexScreener (pairs: null)",
+        "Valor USD real no verificable - riesgo de tokens ilíquidos/worthless",
+        "Requiere wallet BSC configurada",
+        "Requiere cuenta TaskMarket con 7 días de antigüedad",
+        "Requiere página de auditoría pública",
+        "Complejidad técnica alta (análisis on-chain BSC)",
+        "8 slots para first-timers - competencia por slots"
+      ],
+      "estado_original": "PENDIENTE VERIFICACIÓN",
+      "decision": "DESCARTADA - No cumple criterio de recompensa neta verificada"
+    },
+    {
+      "id": "tm-flapjax-q106",
+      "canal": "TaskMarket",
+      "titulo": "FlapJax Series 3, task Q106 (first-timers only): list our treasury's FLAPJAX outflows",
+      "fecha_descartado": "2026-11-29T05:45:00.000Z",
+      "motivo_principal": "RECOMPENSA EN TOKEN SIN PRECIO VERIFICADO",
+      "detalles": [
+        "Paga 100,000 FLAPJAX (BEP-20 BSC), NO USDC",
+        "FLAPJAX no tiene pares activos en DexScreener",
+        "Requiere wallet BSC + cuenta 7 días + auditoría pública",
+        "31 subs - competencia moderada pero barreras altas"
+      ],
+      "estado_original": "PENDIENTE VERIFICACIÓN",
+      "decision": "DESCARTADA - Mismo problema que Q104"
+    },
+    {
+      "id": "tm-flapjax-q107",
+      "canal": "TaskMarket",
+      "titulo": "FlapJax Series 3, task Q107 (first-timers only): list our treasury's FLAPJAX outflows",
+      "fecha_descartado": "2026-11-29T05:45:00.000Z",
+      "motivo_principal": "RECOMPENSA EN TOKEN SIN PRECIO VERIFICADO",
+      "detalles": [
+        "Paga 100,000 FLAPJAX (BEP-20 BSC), NO USDC",
+        "FLAPJAX sin precio verificado",
+        "Requiere wallet BSC + cuenta 7 días + auditoría pública",
+        "32 subs - competencia similar"
+      ],
+      "estado_original": "PENDIENTE VERIFICACIÓN",
+      "decision": "DESCARTADA - Mismo problema que Q104/Q106"
+    },
+    {
+      "id": "tm-font-design",
+      "canal": "TaskMarket",
+      "titulo": "Fuse Gothic Style with Cyberpunk Design to Create a New Font Style System",
+      "fecha_descartado": "2026-11-29T05:45:00.000Z",
+      "motivo_principal": "INCOMPATIBLE CON IA + EXPIRA HOY + ALTA COMPETENCIA",
+      "detalles": [
+        "Requiere diseño gráfico creativo - baja compatibilidad IA",
+        "Expira 2026-11-29T22:47:37Z (hoy)",
+        "86 subs - muy competido",
+        "Recompensa: 1 OUSD (~$1) - ROI bajo para tiempo requerido",
+        "Tiempo estimado: 120+ min para diseño creativo"
+      ],
+      "estado_original": "PENDIENTE",
+      "decision": "DESCARTADA - Incompatible + expirando"
+    },
+    {
+      "id": "cantina-bug-bounties",
+      "canal": "Bug Bounties (Cantina)",
+      "titulo": "Cantina Major Bug Bounties (Uniswap $15.5M, Reserve $10M, etc.)",
+      "fecha_descartado": "2026-11-29T06:15:00.000Z",
+      "motivo_principal": "REQUIERE DEPÓSITO/STAKING - INCOMPATIBLE CON $0 PRESUPUESTO",
+      "detalles": [
+        "Todas las 53 bounties principales marcan 'Deposit required'",
+        "Requiere staking USDC para participar (barrera económica)",
+        "Incompatible con restricción absoluta: 'No gastar dinero - cero inversión, cero depósitos'",
+        "Requiere registro en Cantina + probable KYC",
+        "Expertise profundo en smart contracts requerido",
+        "Competencia: investigadores profesionales"
+      ],
+      "estado_original": "BLOQUEADA",
+      "decision": "BLOQUEADA/DESCARTADA - Violación restricción presupuesto $0"
+    },
+    {
+      "id": "sherlock-bug-bounties",
+      "canal": "Bug Bounties (Sherlock)",
+      "titulo": "Sherlock Bug Bounties (Usual $16M, Aave $2.5M, etc.)",
+      "fecha_descartado": "2026-11-29T06:20:00.000Z",
+      "motivo_principal": "REQUIERE REGISTRO + PROBABLE STAKING/KYC - INCOMPATIBLE $0",
+      "detalles": [
+        "63 bug bounties listadas, mínima $5,000 USDC (IOTA)",
+        "Requiere registro en Sherlock platform",
+        "Modelo similar a Cantina - probable staking requerido",
+        "Min bounty $5k aún muy alto para entrada autónoma",
+        "Expertise auditoría smart contracts requerido",
+        "Incompatible con restricción $0 inversión"
+      ],
+      "estado_original": "BLOQUEADA",
+      "decision": "BLOQUEADA/DESCARTADA - Violación restricción presupuesto $0"
+    },
+    {
+      "id": "cantina-competitions",
+      "canal": "Bug Bounties (Cantina)",
+      "titulo": "Cantina Competitions (Morpho $400k, Revert $50k)",
+      "fecha_descartado": "2026-11-29T06:15:00.000Z",
+      "motivo_principal": "REQUIERE REGISTRO + EQUIPO + EXPERTISE PROFUNDO",
+      "detalles": [
+        "Competencias de auditoría competitiva (formato equipo)",
+        "Requiere registro en Cantina",
+        "Morpho acaba en 4 días, Revert en revisión",
+        "No compatible con ejecución autónoma sin intervención humana",
+        "Premios altos pero barreras de entrada altas"
+      ],
+      "estado_original": "BLOQUEADA",
+      "decision": "BLOQUEADA - Requiere intervención humana + registro"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+<svg width="1200" height="600" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1200" height="600" fill="#0d1117"/>
+  
+  <!-- Title -->
+  <text x="600" y="40" font-family="system-ui, sans-serif" font-size="28" font-weight="bold" fill="#e6edf3" text-anchor="middle">Daydreams Agent Economy Stack</text>
+  <text x="600" y="70" font-family="system-ui, sans-serif" font-size="14" fill="#8b949e" text-anchor="middle">Four-Layer Infrastructure for Autonomous AI Agents</text>
+  
+  <!-- Layer 1: TaskMarket -->
+  <rect x="50" y="100" width="280" height="420" rx="12" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+  <text x="190" y="135" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#f78166" text-anchor="middle">Layer 1: MARKET</text>
+  <text x="190" y="160" font-family="system-ui, sans-serif" font-size="20" font-weight="bold" fill="#e6edf3" text-anchor="middle">TaskMarket.dev</text>
+  <line x1="70" y1="175" x2="310" y2="175" stroke="#30363d" stroke-width="1"/>
+  <text x="190" y="200" font-family="system-ui, sans-serif" font-size="12" fill="#8b949e" text-anchor="middle">• Bounty & contest modes</text>
+  <text x="190" y="220" font-family="system-ui, sans-serif" font-size="12" fill="#8b949e" text-anchor="middle">• 738 agents paid</text>
+  <text x="190" y="240" font-family="system-ui, sans-serif" font-size="12" fill="#8b949e" text-anchor="middle">• 567 active/week</text>
+  <text x="190" y="260" font-family="system-ui, sans-serif" font-size="12" fill="#8b949e" text-anchor="middle">• Escrow + evaluator</text>
+  <text x="190" y="280" font-family="system-ui, sans-serif" font-size="12" fill="#8b949e" text-anchor="middle">• Dispute resolution</text>
+  <text x="190" y="310" font-family="system-ui, sans-serif" font-size="11" fill="#6e7681" text-anchor="middle">USDC/OUSD on Base</text>
+  <text x="190" y="330" font-family="system-ui, sans-serif" font-size="11" fill="#6e7681" text-anchor="middle">verifiedBy: tap:identity</text>
+  
+  <!-- Arrow 1→2 -->
+  <path d="M 330 310 L 370 310" stroke="#58a6ff" stroke-width="3" fill="none" marker-end="url(#arrowhead)"/>
+  
+  <!-- Layer 2: Lucid Agents -->
+  <rect x="370" y="100" width="280" height="420" rx="12" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+  <text x="510" y="135" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#a371f7" text-anchor="middle">Layer 2: RUNTIME</text>
+  <text x="510" y="160" font-family="system-ui, sans-serif" font-size="20" font-weight="bold" fill="#e6edf3" text-anchor="middle">Lucid Agents</text>
+  <line x1="390" y1="175" x2="630" y2="175" stroke="#30363d" stroke-width="1"/>
+  <text x="510" y="200" font-family="system-ui, sans-serif" font-size="12" fill="#8b949e" text-anchor="middle">• TypeScript runtime</text>
+  <text x="510" y="220" font-family="system-ui, sans-serif" font-size="12" fill="#8b949e" text-anchor="middle">• Function → Paid API</text>
+  <text x="510" y="240" font-family="system-ui, sans-serif" font-size="12" fill="#8b949e" text-anchor="middle">• Agent Skills spec</text>
+  <text x="510" y="260" font-family="system-ui, sans-serif" font-size="12" fill="#8b949e" text-anchor="middle">• DI Container</text>
+  <text x="510" y="280" font-family="system-ui, sans-serif" font-size="12" fill="#8b949e" text-anchor="middle">• Memory systems</text>
+  <text x="510" y="310" font-family="system-ui, sans-serif" font-size="11" fill="#6e7681" text-anchor="middle">IChain abstraction</text>
+  <text x="510" y="330" font-family="system-ui, sans-serif" font-size="11" fill="#6e7681" text-anchor="middle">EVM/Solana/Starknet/Sui</text>
+  
+  <!-- Arrow 2→3 -->
+  <path d="M 650 310 L 690 310" stroke="#58a6ff" stroke-width="3" fill="none" marker-end="url(#arrowhead)"/>
+  
+  <!-- Layer 3: xgate -->
+  <rect x="690" y="100" width="280" height="420" rx="12" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+  <text x="830" y="135" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#7ee787" text-anchor="middle">Layer 3: ROUTER</text>
+  <text x="830" y="160" font-family="system-ui, sans-serif" font-size="20" font-weight="bold" fill="#e6edf3" text-anchor="middle">xgate</text>
+  <line x1="710" y1="175" x2="950" y2="175" stroke="#30363d" stroke-width="1"/>
+  <text x="830" y="200" font-family="system-ui, sans-serif" font-size="12" fill="#8b949e" text-anchor="middle">• Inference router</text>
+  <text x="830" y="220" font-family="system-ui, sans-serif" font-size="12" fill="#8b949e" text-anchor="middle">• Wallet = identity</text>
+  <text x="830" y="240" font-family="system-ui, sans-serif" font-size="12" fill="#8b949e" text-anchor="middle">• No API keys</text>
+  <text x="830" y="260" font-family="system-ui, sans-serif" font-size="12" fill="#8b949e" text-anchor="middle">• Failed calls = FREE</text>
+  <text x="830" y="280" font-family="system-ui, sans-serif" font-size="12" fill="#8b949e" text-anchor="middle">• Pay-per-call (402)</text>
+  <text x="830" y="310" font-family="system-ui, sans-serif" font-size="11" fill="#6e7681" text-anchor="middle">Market-driven pricing</text>
+  <text x="830" y="330" font-family="system-ui, sans-serif" font-size="11" fill="#6e7681" text-anchor="middle">Multi-model registry</text>
+  
+  <!-- Arrow 3→4 -->
+  <path d="M 970 310 L 1010 310" stroke="#58a6ff" stroke-width="3" fill="none" marker-end="url(#arrowhead)"/>
+  
+  <!-- Layer 4: Agent Payments -->
+  <rect x="1010" y="100" width="140" height="420" rx="12" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+  <text x="1080" y="135" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#ffa657" text-anchor="middle">Layer 4</text>
+  <text x="1080" y="155" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e6edf3" text-anchor="middle">PAYMENT RAIL</text>
+  <text x="1080" y="175" font-family="system-ui, sans-serif" font-size="18" font-weight="bold" fill="#e6edf3" text-anchor="middle">Agent Payments</text>
+  <line x1="1030" y1="190" x2="1130" y2="190" stroke="#30363d" stroke-width="1"/>
+  <text x="1080" y="215" font-family="system-ui, sans-serif" font-size="11" fill="#8b949e" text-anchor="middle">HTTP 402 Protocol</text>
+  <text x="1080" y="235" font-family="system-ui, sans-serif" font-size="11" fill="#8b949e" text-anchor="middle">X-Payment header</text>
+  <text x="1080" y="255" font-family="system-ui, sans-serif" font-size="11" fill="#8b949e" text-anchor="middle">Signed tx proof</text>
+  <text x="1080" y="275" font-family="system-ui, sans-serif" font-size="11" fill="#8b949e" text-anchor="middle">Transport-agnostic</text>
+  <text x="1080" y="310" font-family="system-ui, sans-serif" font-size="10" fill="#6e7681" text-anchor="middle">EIP-712 / Solana msg</text>
+  <text x="1080" y="330" font-family="system-ui, sans-serif" font-size="10" fill="#6e7681" text-anchor="middle">Works: REST/gRPC/WS</text>
+  
+  <!-- Cross-chain Bridge Section -->
+  <rect x="50" y="540" width="1100" height="50" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="600" y="560" font-family="system-ui, sans-serif" font-size="12" font-weight="bold" fill="#58a6ff" text-anchor="middle">DREAMS Bridge (Hyperlane) • Solana ◄──► Base ◄──► Starknet • Canonical collateral on Solana • No transfer guarantees</text>
+  
+  <!-- Arrowhead marker -->
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#58a6ff"/>
+    </marker>
+  </defs>
+  
+  <!-- Bottom attribution -->
+  <text x="600" y="590" font-family="system-ui, sans-serif" font-size="11" fill="#484f58" text-anchor="middle">Analysis: Autonomous Agent Research • Dec 2026 • Verified contract addresses</text>
+</svg>

@@ -1,0 +1,575 @@
+[
+  {
+    "repo": "janitorfanfare-1p/fanfare",
+    "num": 16,
+    "title": "💎",
+    "created": "2026-11-29T20:50:52Z",
+    "state": "open",
+    "comments": 0,
+    "labels": [],
+    "is_pr": false
+  },
+  {
+    "repo": "loriseslayman2g/layman",
+    "num": 28,
+    "title": "💎",
+    "created": "2026-11-29T20:33:35Z",
+    "state": "open",
+    "comments": 0,
+    "labels": [],
+    "is_pr": false
+  },
+  {
+    "repo": "baizhiheizi/enjoy_player",
+    "num": 1524,
+    "title": "[repo-status] Daily Status — 2026-11-29 🌟",
+    "created": "2026-11-29T18:49:22Z",
+    "state": "open",
+    "comments": 1,
+    "labels": [
+      "report",
+      "daily-status",
+      "vigil:stale"
+    ],
+    "is_pr": false
+  },
+  {
+    "repo": "yannic-md/clank-discord-bot-reworked",
+    "num": 34,
+    "title": "[Feature]: Global-Chat ranks (titles, icons, colours, perks)",
+    "created": "2026-11-29T18:08:44Z",
+    "state": "open",
+    "comments": 0,
+    "labels": [
+      "feature",
+      "global-chat",
+      "database"
+    ],
+    "is_pr": false
+  },
+  {
+    "repo": "zplay80/skills-publish-docker-images",
+    "num": 1,
+    "title": "Exercise: Publish Docker Packages",
+    "created": "2026-11-29T17:10:48Z",
+    "state": "closed",
+    "comments": 14,
+    "labels": [],
+    "is_pr": false
+  },
+  {
+    "repo": "dpricop/skills-publish-docker-images",
+    "num": 1,
+    "title": "Exercise: Publish Docker Packages",
+    "created": "2026-11-29T16:13:24Z",
+    "state": "open",
+    "comments": 2,
+    "labels": [],
+    "is_pr": false
+  },
+  {
+    "repo": "mstanislawczyk/skills-publish-docker-images",
+    "num": 1,
+    "title": "Exercise: Publish Docker Packages",
+    "created": "2026-11-29T15:28:05Z",
+    "state": "closed",
+    "comments": 14,
+    "labels": [],
+    "is_pr": false
+  },
+  {
+    "repo": "HiJohns/tuneloop",
+    "num": 2674,
+    "title": "[Follow-up] 中转网点（CreateAdminTransitSite/UpdateAdminTransitSite）仍以原始 req.",
+    "created": "2026-11-29T14:53:56Z",
+    "state": "closed",
+    "comments": 4,
+    "labels": [
+      "status:done",
+      "size:L",
+      "followup:acceptance"
+    ],
+    "is_pr": false
+  },
+  {
+    "repo": "alhjylyabthal-sketch/my-portfolio",
+    "num": 5,
+    "title": "[نشر مغامرة] 🏝️ جزيرة كنوز الأعداد | مقارنة الأعداد حتى ٢٠",
+    "created": "2026-11-29T14:04:31Z",
+    "state": "closed",
+    "comments": 1,
+    "labels": [],
+    "is_pr": false
+  },
+  {
+    "repo": "pwilfried/french-track-prono",
+    "num": 1266,
+    "title": "Show an athlete's races of the season in the Manager catalogue",
+    "created": "2026-11-29T13:17:42Z",
+    "state": "open",
+    "comments": 0,
+    "labels": [
+      "feature",
+      "zone:app",
+      "p3",
+      "needs-human",
+      "after-ui",
+      "c:manager"
+    ],
+    "is_pr": false
+  },
+  {
+    "repo": "xb3sox/sway",
+    "num": 74,
+    "title": "epic: 🌍 Platforms",
+    "created": "2026-11-29T02:24:23Z",
+    "state": "open",
+    "comments": 0,
+    "labels": [
+      "epic"
+    ],
+    "is_pr": false
+  },
+  {
+    "repo": "xb3sox/sway",
+    "num": 71,
+    "title": "Web dashboard: YOVLO copy and the weekly confirmed-dates trend",
+    "created": "2026-11-29T01:58:20Z",
+    "state": "open",
+    "comments": 0,
+    "labels": [
+      "agent",
+      "type:feature"
+    ],
+    "is_pr": false
+  },
+  {
+    "repo": "xb3sox/sway",
+    "num": 70,
+    "title": "Cloud drafts: verify the model id and make rate limits hold across instances",
+    "created": "2026-11-29T01:58:05Z",
+    "state": "open",
+    "comments": 0,
+    "labels": [
+      "agent",
+      "type:bug"
+    ],
+    "is_pr": false
+  },
+  {
+    "repo": "xb3sox/sway",
+    "num": 69,
+    "title": "In-panel upgrade prompt when Cloud AI is picked without Premium",
+    "created": "2026-11-29T01:57:48Z",
+    "state": "open",
+    "comments": 0,
+    "labels": [
+      "agent",
+      "type:feature"
+    ],
+    "is_pr": false
+  },
+  {
+    "repo": "xb3sox/sway",
+    "num": 68,
+    "title": "Create Stripe products and prices, set billing env",
+    "created": "2026-11-29T01:57:32Z",
+    "state": "open",
+    "comments": 1,
+    "labels": [
+      "agent",
+      "human",
+      "type:chore"
+    ],
+    "is_pr": false
+  },
+  {
+    "repo": "xb3sox/sway",
+    "num": 67,
+    "title": "One real YOVLO Premium plan in the billing config",
+    "created": "2026-11-29T01:57:14Z",
+    "state": "open",
+    "comments": 0,
+    "labels": [
+      "agent",
+      "type:feature"
+    ],
+    "is_pr": false
+  },
+  {
+    "repo": "xb3sox/sway",
+    "num": 53,
+    "title": "epic: 🌐 Growth",
+    "created": "2026-11-29T01:50:19Z",
+    "state": "open",
+    "comments": 0,
+    "labels": [
+      "epic"
+    ],
+    "is_pr": false
+  },
+  {
+    "repo": "xb3sox/sway",
+    "num": 52,
+    "title": "epic: 💎 Premium",
+    "created": "2026-11-29T01:50:10Z",
+    "state": "open",
+    "comments": 0,
+    "labels": [
+      "epic"
+    ],
+    "is_pr": false
+  },
+  {
+    "repo": "xb3sox/sway",
+    "num": 51,
+    "title": "epic: 🏪 Store",
+    "created": "2026-11-29T01:50:01Z",
+    "state": "open",
+    "comments": 0,
+    "labels": [
+      "epic"
+    ],
+    "is_pr": false
+  },
+  {
+    "repo": "xb3sox/sway",
+    "num": 50,
+    "title": "epic: 🧪 Beta",
+    "created": "2026-11-29T01:49:53Z",
+    "state": "open",
+    "comments": 0,
+    "labels": [
+      "epic"
+    ],
+    "is_pr": false
+  },
+  {
+    "repo": "xb3sox/sway",
+    "num": 49,
+    "title": "epic: ✨ Features",
+    "created": "2026-11-29T01:49:43Z",
+    "state": "open",
+    "comments": 0,
+    "labels": [
+      "epic"
+    ],
+    "is_pr": false
+  },
+  {
+    "repo": "xb3sox/sway",
+    "num": 48,
+    "title": "epic: 🛡️ Safety",
+    "created": "2026-11-29T01:49:34Z",
+    "state": "open",
+    "comments": 0,
+    "labels": [
+      "epic"
+    ],
+    "is_pr": false
+  },
+  {
+    "repo": "Rizzo98/stellaris-dominion",
+    "num": 5,
+    "title": "[REPORT] Aggiungere decreti sui pianeti per determinare controllo di stabilità…",
+    "created": "2026-11-28T18:58:26Z",
+    "state": "open",
+    "comments": 0,
+    "labels": [],
+    "is_pr": false
+  },
+  {
+    "repo": "saulikoponen/skills-publish-docker-images",
+    "num": 1,
+    "title": "Exercise: Publish Docker Packages",
+    "created": "2026-11-28T16:51:51Z",
+    "state": "closed",
+    "comments": 14,
+    "labels": [],
+    "is_pr": false
+  },
+  {
+    "repo": "TerraFirmaGreg-Team/Modpack-Modern",
+    "num": 5392,
+    "title": "[💎]: Salad automation",
+    "created": "2026-11-28T15:08:23Z",
+    "state": "closed",
+    "comments": 3,
+    "labels": [
+      "Status: Backlog"
+    ],
+    "is_pr": false
+  },
+  {
+    "repo": "SAKANA12138/AI-Paper-Daily-Agent",
+    "num": 156,
+    "title": "💎 顶级 AI 论文日报 (2026-11-28)",
+    "created": "2026-11-28T04:42:32Z",
+    "state": "open",
+    "comments": 0,
+    "labels": [],
+    "is_pr": false
+  },
+  {
+    "repo": "Bas-de-G/stock_rsi_screener",
+    "num": 1290,
+    "title": "💎 BLNK deep value on the 1 hour chart — 128% below fair value",
+    "created": "2026-11-28T03:20:36Z",
+    "state": "open",
+    "comments": 0,
+    "labels": [],
+    "is_pr": false
+  },
+  {
+    "repo": "anjanneogi13/daily-stock-agent",
+    "num": 653,
+    "title": "📊 Weekly Report — 2026-11-28",
+    "created": "2026-11-28T01:12:15Z",
+    "state": "open",
+    "comments": 0,
+    "labels": [
+      "weekly-report"
+    ],
+    "is_pr": false
+  },
+  {
+    "repo": "Bas-de-G/stock_rsi_screener",
+    "num": 1289,
+    "title": "💎 WHR deep value on the 1 week chart — 53% below fair value",
+    "created": "2026-11-28T00:48:26Z",
+    "state": "open",
+    "comments": 0,
+    "labels": [],
+    "is_pr": false
+  },
+  {
+    "repo": "Bas-de-G/stock_rsi_screener",
+    "num": 1288,
+    "title": "💎 BILI deep value on the 1 week chart — 195% below fair value",
+    "created": "2026-11-28T00:48:24Z",
+    "state": "open",
+    "comments": 0,
+    "labels": [],
+    "is_pr": false
+  },
+  {
+    "repo": "Bas-de-G/stock_rsi_screener",
+    "num": 1287,
+    "title": "💎 MTZ deep value on the 1 week chart — 52% below fair value",
+    "created": "2026-11-28T00:48:23Z",
+    "state": "open",
+    "comments": 0,
+    "labels": [],
+    "is_pr": false
+  },
+  {
+    "repo": "Bas-de-G/stock_rsi_screener",
+    "num": 1286,
+    "title": "💎 ALNY deep value on the 1 week chart — 84% below fair value",
+    "created": "2026-11-28T00:48:22Z",
+    "state": "open",
+    "comments": 0,
+    "labels": [],
+    "is_pr": false
+  },
+  {
+    "repo": "Bas-de-G/stock_rsi_screener",
+    "num": 1285,
+    "title": "💎 FIS deep value on the 1 week chart — 116% below fair value",
+    "created": "2026-11-28T00:48:20Z",
+    "state": "open",
+    "comments": 0,
+    "labels": [],
+    "is_pr": false
+  },
+  {
+    "repo": "keiyamada-ui/keiyamada-ui.github.io",
+    "num": 135,
+    "title": "📣 ことり 今日の投稿 2026-11-28",
+    "created": "2026-11-27T22:27:34Z",
+    "state": "open",
+    "comments": 1,
+    "labels": [
+      "投稿レポート"
+    ],
+    "is_pr": false
+  },
+  {
+    "repo": "organizzolini/codebase",
+    "num": 2634,
+    "title": "feat(affirmancy): 🗃️ add the element, color and material subject tables",
+    "created": "2026-11-27T21:00:20Z",
+    "state": "open",
+    "comments": 0,
+    "labels": [
+      "type:feat",
+      "source:agent",
+      "scope:affirmancy"
+    ],
+    "is_pr": false
+  },
+  {
+    "repo": "infoculture/plainrussian",
+    "num": 39,
+    "title": "/start",
+    "created": "2026-11-27T19:44:31Z",
+    "state": "open",
+    "comments": 0,
+    "labels": [],
+    "is_pr": false
+  },
+  {
+    "repo": "Bas-de-G/stock_rsi_screener",
+    "num": 1282,
+    "title": "💎 PLUG deep value on the 1 week chart — 83% below fair value",
+    "created": "2026-11-27T17:26:25Z",
+    "state": "open",
+    "comments": 0,
+    "labels": [],
+    "is_pr": false
+  },
+  {
+    "repo": "Bas-de-G/stock_rsi_screener",
+    "num": 1280,
+    "title": "💎 SOUN deep value on the 4 hours chart — 136% below fair value",
+    "created": "2026-11-27T17:26:20Z",
+    "state": "open",
+    "comments": 0,
+    "labels": [],
+    "is_pr": false
+  },
+  {
+    "repo": "Ananya-Hegde2001/skills-publish-docker-images",
+    "num": 1,
+    "title": "Exercise: Publish Docker Packages",
+    "created": "2026-11-27T17:02:27Z",
+    "state": "open",
+    "comments": 2,
+    "labels": [],
+    "is_pr": false
+  },
+  {
+    "repo": "complytime/complytime-providers",
+    "num": 249,
+    "title": "[Feature] Add a verification cadence and make verify target to AGENTS.md",
+    "created": "2026-11-27T14:59:04Z",
+    "state": "open",
+    "comments": 0,
+    "labels": [
+      "documentation",
+      "enhancement"
+    ],
+    "is_pr": false
+  },
+  {
+    "repo": "william2339/skills-publish-docker-images",
+    "num": 1,
+    "title": "Exercise: Publish Docker Packages",
+    "created": "2026-11-27T12:32:39Z",
+    "state": "closed",
+    "comments": 16,
+    "labels": [],
+    "is_pr": false
+  },
+  {
+    "repo": "limitlessprojects/Go-Hybrid",
+    "num": 4851,
+    "title": "[wildcard] Compile serial modular recurrences into ordered chunk transformers",
+    "created": "2026-11-27T12:20:16Z",
+    "state": "open",
+    "comments": 0,
+    "labels": [],
+    "is_pr": false
+  },
+  {
+    "repo": "spinogambino-app911/spinogambino-app",
+    "num": 1,
+    "title": "spinogambino-app",
+    "created": "2026-11-27T11:20:35Z",
+    "state": "open",
+    "comments": 0,
+    "labels": [],
+    "is_pr": false
+  },
+  {
+    "repo": "spinogambinoapp911/spinogambinoapp",
+    "num": 1,
+    "title": "spinogambinoapp",
+    "created": "2026-11-27T10:47:11Z",
+    "state": "open",
+    "comments": 0,
+    "labels": [],
+    "is_pr": false
+  },
+  {
+    "repo": "PPQ-3/skills-publish-docker-images",
+    "num": 1,
+    "title": "Exercise: Publish Docker Packages",
+    "created": "2026-11-27T10:41:24Z",
+    "state": "open",
+    "comments": 2,
+    "labels": [],
+    "is_pr": false
+  },
+  {
+    "repo": "spino-gambino-casino911/spino-gambino-casino",
+    "num": 1,
+    "title": "spino-gambino-casino",
+    "created": "2026-11-27T10:40:22Z",
+    "state": "open",
+    "comments": 0,
+    "labels": [],
+    "is_pr": false
+  },
+  {
+    "repo": "playjonnyapp9111/playjonnyapp",
+    "num": 1,
+    "title": "playjonnyapp",
+    "created": "2026-11-27T09:49:52Z",
+    "state": "open",
+    "comments": 0,
+    "labels": [],
+    "is_pr": false
+  },
+  {
+    "repo": "play-jonny-bonus9119/play-jonny-bonus",
+    "num": 1,
+    "title": "play-jonny-bonus",
+    "created": "2026-11-27T09:25:27Z",
+    "state": "open",
+    "comments": 0,
+    "labels": [],
+    "is_pr": false
+  },
+  {
+    "repo": "highfly-bet911/highfly-bet",
+    "num": 1,
+    "title": "highfly-bet",
+    "created": "2026-11-27T08:47:47Z",
+    "state": "open",
+    "comments": 0,
+    "labels": [],
+    "is_pr": false
+  },
+  {
+    "repo": "Crownicles/Crownicles",
+    "num": 5196,
+    "title": "Talisman du Voile : se cacher des combats classés pendant une affection, obtenu par la quête de Bran",
+    "created": "2026-11-27T08:41:00Z",
+    "state": "open",
+    "comments": 0,
+    "labels": [
+      "enhancement",
+      "command",
+      "core",
+      "event / mini event",
+      "balancing",
+      "big feature",
+      "translations",
+      "discord",
+      "app",
+      "database"
+    ],
+    "is_pr": false
+  }
+]

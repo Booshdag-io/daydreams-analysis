@@ -1,0 +1,1451 @@
+{
+  "metadata": {
+    "timestamp": "2026-11-30T07:08:39.347Z",
+    "host": "http://localhost:3000",
+    "tool": "autocannon",
+    "nodeVersion": "v24.16.0",
+    "platform": "win32"
+  },
+  "results": {
+    "health_c10_d10": {
+      "endpoint": "health",
+      "method": "GET",
+      "path": "/health",
+      "concurrency": 10,
+      "duration": 10,
+      "metrics": {
+        "latency": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "rps": {
+          "mean": 0,
+          "peak": 0
+        },
+        "errorRate": 0,
+        "ttfb": 0,
+        "totalRequests": 0,
+        "totalErrors": 1033
+      }
+    },
+    "jobs-list_c10_d10": {
+      "endpoint": "jobs-list",
+      "method": "GET",
+      "path": "/api/jobs",
+      "concurrency": 10,
+      "duration": 10,
+      "metrics": {
+        "latency": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "rps": {
+          "mean": 0,
+          "peak": 0
+        },
+        "errorRate": 0,
+        "ttfb": 0,
+        "totalRequests": 0,
+        "totalErrors": 1018
+      }
+    },
+    "auth-login_c10_d10": {
+      "endpoint": "auth-login",
+      "method": "POST",
+      "path": "/api/auth/login",
+      "concurrency": 10,
+      "duration": 10,
+      "metrics": {
+        "latency": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "rps": {
+          "mean": 0,
+          "peak": 0
+        },
+        "errorRate": 0,
+        "ttfb": 0,
+        "totalRequests": 0,
+        "totalErrors": 1147
+      }
+    },
+    "jobs-create_c10_d10": {
+      "endpoint": "jobs-create",
+      "method": "POST",
+      "path": "/api/jobs",
+      "concurrency": 10,
+      "duration": 10,
+      "metrics": {
+        "latency": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "rps": {
+          "mean": 0,
+          "peak": 0
+        },
+        "errorRate": 0,
+        "ttfb": 0,
+        "totalRequests": 0,
+        "totalErrors": 1074
+      }
+    },
+    "proposals-create_c10_d10": {
+      "endpoint": "proposals-create",
+      "method": "POST",
+      "path": "/api/proposals",
+      "concurrency": 10,
+      "duration": 10,
+      "metrics": {
+        "latency": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "rps": {
+          "mean": 0,
+          "peak": 0
+        },
+        "errorRate": 0,
+        "ttfb": 0,
+        "totalRequests": 0,
+        "totalErrors": 1139
+      }
+    },
+    "health_c50_d10": {
+      "endpoint": "health",
+      "method": "GET",
+      "path": "/health",
+      "concurrency": 50,
+      "duration": 10,
+      "metrics": {
+        "latency": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "rps": {
+          "mean": 0,
+          "peak": 0
+        },
+        "errorRate": 0,
+        "ttfb": 0,
+        "totalRequests": 0,
+        "totalErrors": 1340
+      }
+    },
+    "jobs-list_c50_d10": {
+      "endpoint": "jobs-list",
+      "method": "GET",
+      "path": "/api/jobs",
+      "concurrency": 50,
+      "duration": 10,
+      "metrics": {
+        "latency": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "rps": {
+          "mean": 0,
+          "peak": 0
+        },
+        "errorRate": 0,
+        "ttfb": 0,
+        "totalRequests": 0,
+        "totalErrors": 1242
+      }
+    },
+    "auth-login_c50_d10": {
+      "endpoint": "auth-login",
+      "method": "POST",
+      "path": "/api/auth/login",
+      "concurrency": 50,
+      "duration": 10,
+      "metrics": {
+        "latency": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "rps": {
+          "mean": 0,
+          "peak": 0
+        },
+        "errorRate": 0,
+        "ttfb": 0,
+        "totalRequests": 0,
+        "totalErrors": 1235
+      }
+    },
+    "jobs-create_c50_d10": {
+      "endpoint": "jobs-create",
+      "method": "POST",
+      "path": "/api/jobs",
+      "concurrency": 50,
+      "duration": 10,
+      "metrics": {
+        "latency": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "rps": {
+          "mean": 0,
+          "peak": 0
+        },
+        "errorRate": 0,
+        "ttfb": 0,
+        "totalRequests": 0,
+        "totalErrors": 1300
+      }
+    },
+    "proposals-create_c50_d10": {
+      "endpoint": "proposals-create",
+      "method": "POST",
+      "path": "/api/proposals",
+      "concurrency": 50,
+      "duration": 10,
+      "metrics": {
+        "latency": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "rps": {
+          "mean": 0,
+          "peak": 0
+        },
+        "errorRate": 0,
+        "ttfb": 0,
+        "totalRequests": 0,
+        "totalErrors": 1346
+      }
+    },
+    "health_c100_d10": {
+      "endpoint": "health",
+      "method": "GET",
+      "path": "/health",
+      "concurrency": 100,
+      "duration": 10,
+      "metrics": {
+        "latency": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "rps": {
+          "mean": 0,
+          "peak": 0
+        },
+        "errorRate": 0,
+        "ttfb": 0,
+        "totalRequests": 0,
+        "totalErrors": 1269
+      }
+    },
+    "jobs-list_c100_d10": {
+      "endpoint": "jobs-list",
+      "method": "GET",
+      "path": "/api/jobs",
+      "concurrency": 100,
+      "duration": 10,
+      "metrics": {
+        "latency": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "rps": {
+          "mean": 0,
+          "peak": 0
+        },
+        "errorRate": 0,
+        "ttfb": 0,
+        "totalRequests": 0,
+        "totalErrors": 1300
+      }
+    },
+    "auth-login_c100_d10": {
+      "endpoint": "auth-login",
+      "method": "POST",
+      "path": "/api/auth/login",
+      "concurrency": 100,
+      "duration": 10,
+      "metrics": {
+        "latency": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "rps": {
+          "mean": 0,
+          "peak": 0
+        },
+        "errorRate": 0,
+        "ttfb": 0,
+        "totalRequests": 0,
+        "totalErrors": 1392
+      }
+    },
+    "jobs-create_c100_d10": {
+      "endpoint": "jobs-create",
+      "method": "POST",
+      "path": "/api/jobs",
+      "concurrency": 100,
+      "duration": 10,
+      "metrics": {
+        "latency": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "rps": {
+          "mean": 0,
+          "peak": 0
+        },
+        "errorRate": 0,
+        "ttfb": 0,
+        "totalRequests": 0,
+        "totalErrors": 1376
+      }
+    },
+    "proposals-create_c100_d10": {
+      "endpoint": "proposals-create",
+      "method": "POST",
+      "path": "/api/proposals",
+      "concurrency": 100,
+      "duration": 10,
+      "metrics": {
+        "latency": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "rps": {
+          "mean": 0,
+          "peak": 0
+        },
+        "errorRate": 0,
+        "ttfb": 0,
+        "totalRequests": 0,
+        "totalErrors": 1293
+      }
+    },
+    "health_c200_d10": {
+      "endpoint": "health",
+      "method": "GET",
+      "path": "/health",
+      "concurrency": 200,
+      "duration": 10,
+      "metrics": {
+        "latency": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "rps": {
+          "mean": 0,
+          "peak": 0
+        },
+        "errorRate": 0,
+        "ttfb": 0,
+        "totalRequests": 0,
+        "totalErrors": 2147
+      }
+    },
+    "jobs-list_c200_d10": {
+      "endpoint": "jobs-list",
+      "method": "GET",
+      "path": "/api/jobs",
+      "concurrency": 200,
+      "duration": 10,
+      "metrics": {
+        "latency": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "rps": {
+          "mean": 0,
+          "peak": 0
+        },
+        "errorRate": 0,
+        "ttfb": 0,
+        "totalRequests": 0,
+        "totalErrors": 1583
+      }
+    },
+    "auth-login_c200_d10": {
+      "endpoint": "auth-login",
+      "method": "POST",
+      "path": "/api/auth/login",
+      "concurrency": 200,
+      "duration": 10,
+      "metrics": {
+        "latency": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "rps": {
+          "mean": 0,
+          "peak": 0
+        },
+        "errorRate": 0,
+        "ttfb": 0,
+        "totalRequests": 0,
+        "totalErrors": 1569
+      }
+    },
+    "jobs-create_c200_d10": {
+      "endpoint": "jobs-create",
+      "method": "POST",
+      "path": "/api/jobs",
+      "concurrency": 200,
+      "duration": 10,
+      "metrics": {
+        "latency": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "rps": {
+          "mean": 0,
+          "peak": 0
+        },
+        "errorRate": 0,
+        "ttfb": 0,
+        "totalRequests": 0,
+        "totalErrors": 1400
+      }
+    },
+    "proposals-create_c200_d10": {
+      "endpoint": "proposals-create",
+      "method": "POST",
+      "path": "/api/proposals",
+      "concurrency": 200,
+      "duration": 10,
+      "metrics": {
+        "latency": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "rps": {
+          "mean": 0,
+          "peak": 0
+        },
+        "errorRate": 0,
+        "ttfb": 0,
+        "totalRequests": 0,
+        "totalErrors": 1400
+      }
+    },
+    "health_c10_d30": {
+      "endpoint": "health",
+      "method": "GET",
+      "path": "/health",
+      "concurrency": 10,
+      "duration": 30,
+      "metrics": {
+        "latency": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "rps": {
+          "mean": 0,
+          "peak": 0
+        },
+        "errorRate": 0,
+        "ttfb": 0,
+        "totalRequests": 0,
+        "totalErrors": 1270
+      }
+    },
+    "jobs-list_c10_d30": {
+      "endpoint": "jobs-list",
+      "method": "GET",
+      "path": "/api/jobs",
+      "concurrency": 10,
+      "duration": 30,
+      "metrics": {
+        "latency": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "rps": {
+          "mean": 0,
+          "peak": 0
+        },
+        "errorRate": 0,
+        "ttfb": 0,
+        "totalRequests": 0,
+        "totalErrors": 1325
+      }
+    },
+    "auth-login_c10_d30": {
+      "endpoint": "auth-login",
+      "method": "POST",
+      "path": "/api/auth/login",
+      "concurrency": 10,
+      "duration": 30,
+      "metrics": {
+        "latency": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "rps": {
+          "mean": 0,
+          "peak": 0
+        },
+        "errorRate": 0,
+        "ttfb": 0,
+        "totalRequests": 0,
+        "totalErrors": 1268
+      }
+    },
+    "jobs-create_c10_d30": {
+      "endpoint": "jobs-create",
+      "method": "POST",
+      "path": "/api/jobs",
+      "concurrency": 10,
+      "duration": 30,
+      "metrics": {
+        "latency": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "rps": {
+          "mean": 0,
+          "peak": 0
+        },
+        "errorRate": 0,
+        "ttfb": 0,
+        "totalRequests": 0,
+        "totalErrors": 1283
+      }
+    },
+    "proposals-create_c10_d30": {
+      "endpoint": "proposals-create",
+      "method": "POST",
+      "path": "/api/proposals",
+      "concurrency": 10,
+      "duration": 30,
+      "metrics": {
+        "latency": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "rps": {
+          "mean": 0,
+          "peak": 0
+        },
+        "errorRate": 0,
+        "ttfb": 0,
+        "totalRequests": 0,
+        "totalErrors": 1280
+      }
+    },
+    "health_c50_d30": {
+      "endpoint": "health",
+      "method": "GET",
+      "path": "/health",
+      "concurrency": 50,
+      "duration": 30,
+      "metrics": {
+        "latency": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "rps": {
+          "mean": 0,
+          "peak": 0
+        },
+        "errorRate": 0,
+        "ttfb": 0,
+        "totalRequests": 0,
+        "totalErrors": 1446
+      }
+    },
+    "jobs-list_c50_d30": {
+      "endpoint": "jobs-list",
+      "method": "GET",
+      "path": "/api/jobs",
+      "concurrency": 50,
+      "duration": 30,
+      "metrics": {
+        "latency": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "rps": {
+          "mean": 0,
+          "peak": 0
+        },
+        "errorRate": 0,
+        "ttfb": 0,
+        "totalRequests": 0,
+        "totalErrors": 1414
+      }
+    },
+    "auth-login_c50_d30": {
+      "endpoint": "auth-login",
+      "method": "POST",
+      "path": "/api/auth/login",
+      "concurrency": 50,
+      "duration": 30,
+      "metrics": {
+        "latency": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "rps": {
+          "mean": 0,
+          "peak": 0
+        },
+        "errorRate": 0,
+        "ttfb": 0,
+        "totalRequests": 0,
+        "totalErrors": 1349
+      }
+    },
+    "jobs-create_c50_d30": {
+      "endpoint": "jobs-create",
+      "method": "POST",
+      "path": "/api/jobs",
+      "concurrency": 50,
+      "duration": 30,
+      "metrics": {
+        "latency": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "rps": {
+          "mean": 0,
+          "peak": 0
+        },
+        "errorRate": 0,
+        "ttfb": 0,
+        "totalRequests": 0,
+        "totalErrors": 1342
+      }
+    },
+    "proposals-create_c50_d30": {
+      "endpoint": "proposals-create",
+      "method": "POST",
+      "path": "/api/proposals",
+      "concurrency": 50,
+      "duration": 30,
+      "metrics": {
+        "latency": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "rps": {
+          "mean": 0,
+          "peak": 0
+        },
+        "errorRate": 0,
+        "ttfb": 0,
+        "totalRequests": 0,
+        "totalErrors": 1246
+      }
+    },
+    "health_c100_d30": {
+      "endpoint": "health",
+      "method": "GET",
+      "path": "/health",
+      "concurrency": 100,
+      "duration": 30,
+      "metrics": {
+        "latency": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "rps": {
+          "mean": 0,
+          "peak": 0
+        },
+        "errorRate": 0,
+        "ttfb": 0,
+        "totalRequests": 0,
+        "totalErrors": 1300
+      }
+    },
+    "jobs-list_c100_d30": {
+      "endpoint": "jobs-list",
+      "method": "GET",
+      "path": "/api/jobs",
+      "concurrency": 100,
+      "duration": 30,
+      "metrics": {
+        "latency": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "rps": {
+          "mean": 0,
+          "peak": 0
+        },
+        "errorRate": 0,
+        "ttfb": 0,
+        "totalRequests": 0,
+        "totalErrors": 1057
+      }
+    },
+    "auth-login_c100_d30": {
+      "endpoint": "auth-login",
+      "method": "POST",
+      "path": "/api/auth/login",
+      "concurrency": 100,
+      "duration": 30,
+      "metrics": {
+        "latency": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "rps": {
+          "mean": 0,
+          "peak": 0
+        },
+        "errorRate": 0,
+        "ttfb": 0,
+        "totalRequests": 0,
+        "totalErrors": 1186
+      }
+    },
+    "jobs-create_c100_d30": {
+      "endpoint": "jobs-create",
+      "method": "POST",
+      "path": "/api/jobs",
+      "concurrency": 100,
+      "duration": 30,
+      "metrics": {
+        "latency": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "rps": {
+          "mean": 0,
+          "peak": 0
+        },
+        "errorRate": 0,
+        "ttfb": 0,
+        "totalRequests": 0,
+        "totalErrors": 1300
+      }
+    },
+    "proposals-create_c100_d30": {
+      "endpoint": "proposals-create",
+      "method": "POST",
+      "path": "/api/proposals",
+      "concurrency": 100,
+      "duration": 30,
+      "metrics": {
+        "latency": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "rps": {
+          "mean": 0,
+          "peak": 0
+        },
+        "errorRate": 0,
+        "ttfb": 0,
+        "totalRequests": 0,
+        "totalErrors": 1300
+      }
+    },
+    "health_c200_d30": {
+      "endpoint": "health",
+      "method": "GET",
+      "path": "/health",
+      "concurrency": 200,
+      "duration": 30,
+      "metrics": {
+        "latency": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "rps": {
+          "mean": 0,
+          "peak": 0
+        },
+        "errorRate": 0,
+        "ttfb": 0,
+        "totalRequests": 0,
+        "totalErrors": 1400
+      }
+    },
+    "jobs-list_c200_d30": {
+      "endpoint": "jobs-list",
+      "method": "GET",
+      "path": "/api/jobs",
+      "concurrency": 200,
+      "duration": 30,
+      "metrics": {
+        "latency": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "rps": {
+          "mean": 0,
+          "peak": 0
+        },
+        "errorRate": 0,
+        "ttfb": 0,
+        "totalRequests": 0,
+        "totalErrors": 1400
+      }
+    },
+    "auth-login_c200_d30": {
+      "endpoint": "auth-login",
+      "method": "POST",
+      "path": "/api/auth/login",
+      "concurrency": 200,
+      "duration": 30,
+      "metrics": {
+        "latency": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "rps": {
+          "mean": 0,
+          "peak": 0
+        },
+        "errorRate": 0,
+        "ttfb": 0,
+        "totalRequests": 0,
+        "totalErrors": 2200
+      }
+    },
+    "jobs-create_c200_d30": {
+      "endpoint": "jobs-create",
+      "method": "POST",
+      "path": "/api/jobs",
+      "concurrency": 200,
+      "duration": 30,
+      "metrics": {
+        "latency": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "rps": {
+          "mean": 0,
+          "peak": 0
+        },
+        "errorRate": 0,
+        "ttfb": 0,
+        "totalRequests": 0,
+        "totalErrors": 1400
+      }
+    },
+    "proposals-create_c200_d30": {
+      "endpoint": "proposals-create",
+      "method": "POST",
+      "path": "/api/proposals",
+      "concurrency": 200,
+      "duration": 30,
+      "metrics": {
+        "latency": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "rps": {
+          "mean": 0,
+          "peak": 0
+        },
+        "errorRate": 0,
+        "ttfb": 0,
+        "totalRequests": 0,
+        "totalErrors": 1255
+      }
+    },
+    "health_c10_d60": {
+      "endpoint": "health",
+      "method": "GET",
+      "path": "/health",
+      "concurrency": 10,
+      "duration": 60,
+      "metrics": {
+        "latency": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "rps": {
+          "mean": 0,
+          "peak": 0
+        },
+        "errorRate": 0,
+        "ttfb": 0,
+        "totalRequests": 0,
+        "totalErrors": 1164
+      }
+    },
+    "jobs-list_c10_d60": {
+      "endpoint": "jobs-list",
+      "method": "GET",
+      "path": "/api/jobs",
+      "concurrency": 10,
+      "duration": 60,
+      "metrics": {
+        "latency": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "rps": {
+          "mean": 0,
+          "peak": 0
+        },
+        "errorRate": 0,
+        "ttfb": 0,
+        "totalRequests": 0,
+        "totalErrors": 1257
+      }
+    },
+    "auth-login_c10_d60": {
+      "endpoint": "auth-login",
+      "method": "POST",
+      "path": "/api/auth/login",
+      "concurrency": 10,
+      "duration": 60,
+      "metrics": {
+        "latency": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "rps": {
+          "mean": 0,
+          "peak": 0
+        },
+        "errorRate": 0,
+        "ttfb": 0,
+        "totalRequests": 0,
+        "totalErrors": 1327
+      }
+    },
+    "jobs-create_c10_d60": {
+      "endpoint": "jobs-create",
+      "method": "POST",
+      "path": "/api/jobs",
+      "concurrency": 10,
+      "duration": 60,
+      "metrics": {
+        "latency": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "rps": {
+          "mean": 0,
+          "peak": 0
+        },
+        "errorRate": 0,
+        "ttfb": 0,
+        "totalRequests": 0,
+        "totalErrors": 1354
+      }
+    },
+    "proposals-create_c10_d60": {
+      "endpoint": "proposals-create",
+      "method": "POST",
+      "path": "/api/proposals",
+      "concurrency": 10,
+      "duration": 60,
+      "metrics": {
+        "latency": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "rps": {
+          "mean": 0,
+          "peak": 0
+        },
+        "errorRate": 0,
+        "ttfb": 0,
+        "totalRequests": 0,
+        "totalErrors": 1331
+      }
+    },
+    "health_c50_d60": {
+      "endpoint": "health",
+      "method": "GET",
+      "path": "/health",
+      "concurrency": 50,
+      "duration": 60,
+      "metrics": {
+        "latency": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "rps": {
+          "mean": 0,
+          "peak": 0
+        },
+        "errorRate": 0,
+        "ttfb": 0,
+        "totalRequests": 0,
+        "totalErrors": 1451
+      }
+    },
+    "jobs-list_c50_d60": {
+      "endpoint": "jobs-list",
+      "method": "GET",
+      "path": "/api/jobs",
+      "concurrency": 50,
+      "duration": 60,
+      "metrics": {
+        "latency": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "rps": {
+          "mean": 0,
+          "peak": 0
+        },
+        "errorRate": 0,
+        "ttfb": 0,
+        "totalRequests": 0,
+        "totalErrors": 1450
+      }
+    },
+    "auth-login_c50_d60": {
+      "endpoint": "auth-login",
+      "method": "POST",
+      "path": "/api/auth/login",
+      "concurrency": 50,
+      "duration": 60,
+      "metrics": {
+        "latency": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "rps": {
+          "mean": 0,
+          "peak": 0
+        },
+        "errorRate": 0,
+        "ttfb": 0,
+        "totalRequests": 0,
+        "totalErrors": 1566
+      }
+    },
+    "jobs-create_c50_d60": {
+      "endpoint": "jobs-create",
+      "method": "POST",
+      "path": "/api/jobs",
+      "concurrency": 50,
+      "duration": 60,
+      "metrics": {
+        "latency": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "rps": {
+          "mean": 0,
+          "peak": 0
+        },
+        "errorRate": 0,
+        "ttfb": 0,
+        "totalRequests": 0,
+        "totalErrors": 1498
+      }
+    },
+    "proposals-create_c50_d60": {
+      "endpoint": "proposals-create",
+      "method": "POST",
+      "path": "/api/proposals",
+      "concurrency": 50,
+      "duration": 60,
+      "metrics": {
+        "latency": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "rps": {
+          "mean": 0,
+          "peak": 0
+        },
+        "errorRate": 0,
+        "ttfb": 0,
+        "totalRequests": 0,
+        "totalErrors": 1479
+      }
+    },
+    "health_c100_d60": {
+      "endpoint": "health",
+      "method": "GET",
+      "path": "/health",
+      "concurrency": 100,
+      "duration": 60,
+      "metrics": {
+        "latency": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "rps": {
+          "mean": 0,
+          "peak": 0
+        },
+        "errorRate": 0,
+        "ttfb": 0,
+        "totalRequests": 0,
+        "totalErrors": 1500
+      }
+    },
+    "jobs-list_c100_d60": {
+      "endpoint": "jobs-list",
+      "method": "GET",
+      "path": "/api/jobs",
+      "concurrency": 100,
+      "duration": 60,
+      "metrics": {
+        "latency": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "rps": {
+          "mean": 0,
+          "peak": 0
+        },
+        "errorRate": 0,
+        "ttfb": 0,
+        "totalRequests": 0,
+        "totalErrors": 1500
+      }
+    },
+    "auth-login_c100_d60": {
+      "endpoint": "auth-login",
+      "method": "POST",
+      "path": "/api/auth/login",
+      "concurrency": 100,
+      "duration": 60,
+      "metrics": {
+        "latency": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "rps": {
+          "mean": 0,
+          "peak": 0
+        },
+        "errorRate": 0,
+        "ttfb": 0,
+        "totalRequests": 0,
+        "totalErrors": 1500
+      }
+    },
+    "jobs-create_c100_d60": {
+      "endpoint": "jobs-create",
+      "method": "POST",
+      "path": "/api/jobs",
+      "concurrency": 100,
+      "duration": 60,
+      "metrics": {
+        "latency": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "rps": {
+          "mean": 0,
+          "peak": 0
+        },
+        "errorRate": 0,
+        "ttfb": 0,
+        "totalRequests": 0,
+        "totalErrors": 1392
+      }
+    },
+    "proposals-create_c100_d60": {
+      "endpoint": "proposals-create",
+      "method": "POST",
+      "path": "/api/proposals",
+      "concurrency": 100,
+      "duration": 60,
+      "metrics": {
+        "latency": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "rps": {
+          "mean": 0,
+          "peak": 0
+        },
+        "errorRate": 0,
+        "ttfb": 0,
+        "totalRequests": 0,
+        "totalErrors": 1400
+      }
+    },
+    "health_c200_d60": {
+      "endpoint": "health",
+      "method": "GET",
+      "path": "/health",
+      "concurrency": 200,
+      "duration": 60,
+      "metrics": {
+        "latency": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "rps": {
+          "mean": 0,
+          "peak": 0
+        },
+        "errorRate": 0,
+        "ttfb": 0,
+        "totalRequests": 0,
+        "totalErrors": 1383
+      }
+    },
+    "jobs-list_c200_d60": {
+      "endpoint": "jobs-list",
+      "method": "GET",
+      "path": "/api/jobs",
+      "concurrency": 200,
+      "duration": 60,
+      "metrics": {
+        "latency": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "rps": {
+          "mean": 0,
+          "peak": 0
+        },
+        "errorRate": 0,
+        "ttfb": 0,
+        "totalRequests": 0,
+        "totalErrors": 1455
+      }
+    },
+    "auth-login_c200_d60": {
+      "endpoint": "auth-login",
+      "method": "POST",
+      "path": "/api/auth/login",
+      "concurrency": 200,
+      "duration": 60,
+      "metrics": {
+        "latency": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "rps": {
+          "mean": 0,
+          "peak": 0
+        },
+        "errorRate": 0,
+        "ttfb": 0,
+        "totalRequests": 0,
+        "totalErrors": 1364
+      }
+    },
+    "jobs-create_c200_d60": {
+      "endpoint": "jobs-create",
+      "method": "POST",
+      "path": "/api/jobs",
+      "concurrency": 200,
+      "duration": 60,
+      "metrics": {
+        "latency": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "rps": {
+          "mean": 0,
+          "peak": 0
+        },
+        "errorRate": 0,
+        "ttfb": 0,
+        "totalRequests": 0,
+        "totalErrors": 1393
+      }
+    },
+    "proposals-create_c200_d60": {
+      "endpoint": "proposals-create",
+      "method": "POST",
+      "path": "/api/proposals",
+      "concurrency": 200,
+      "duration": 60,
+      "metrics": {
+        "latency": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "rps": {
+          "mean": 0,
+          "peak": 0
+        },
+        "errorRate": 0,
+        "ttfb": 0,
+        "totalRequests": 0,
+        "totalErrors": 1254
+      }
+    }
+  }
+}

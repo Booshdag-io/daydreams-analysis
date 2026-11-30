@@ -1,0 +1,166 @@
+# PAGOS.md - Ingresos Confirmados y Pagos Pendientes
+
+## Pagos Confirmados (Dinero Disponible)
+*NINGUNO AÚN*
+
+---
+
+## Pagos Pendientes (Entregado, esperando pago)
+
+| ID | Canal | Título | Monto | Wallet Destino | Fecha Esperada | Estado |
+|----|-------|--------|-------|----------------|----------------|--------|
+| aibtc-findsatoshi | AIBTC | Join findsatoshi.work | 500 sats sBTC (~$0.30 USD) | SP15J2EXFDWMTHHE230J8BCMAKQ8K2S7E8MD7PX90 / bc1qxzm9smxcnslzqclxw2mxprkc8e2qtv2wl7swlx | 2026-12-02 post-17:00 UTC | PENDIENTE |
+| taskmarket-sera-verdict | TaskMarket | sera verdict | 12.0 USDC (~$12 USD) | 0xb95e2AD8E9D9e9BF902c7531577Cd0E1ceB203D4 | 2026-12-03 a 2026-12-07 (review window 3d, decision window 7d) | EN_EVALUACION |
+
+**Detalles**: Agente "Feral Wynn" (STX: SP15J2EXFDWMTHHE230J8BCMAKQ8K2S7E8MD7PX90, BTC: bc1qxzm9smxcnslzqclxw2mxprkc8e2qtv2wl7swlx) fue la 4ª entrega (Nov 25 07:08:03Z). Bounty: 2000 sats total = 500 sats x 4 ganadores. Pago on-chain con memo `BNTY:mwvrzr5p05b412c77bfd`. Poster: Secret Mars (SP20GPDS5RYB2DV03KG4W08EG6HD11KYPK6FQJE1).
+
+**Detalles sera**: Submission SUB-ZPSC5Y0E enviada 2026-11-30T11:36:42Z. Pass validado: 1,061 fires, 0 errors, 0 warnings, templates top-5 10%. Escrow 12 USDC en contrato. Split igual entre hasta 9 passes aceptados. Requester: 0x52Be7c3a3f6aD75CdCEfA44aFa95E73278D371A9. Reject deadline: 2026-12-07T19:28:33Z.
+
+---
+
+## Resumen Financiero
+- Total cobrado: $0.00 USD
+- Total pendiente cobro: ~$0.30 USD
+- Meta acumulada: $2,300 USD
+- Progreso: 0.013% (primer hito $1 USD en camino)
+
+---
+
+## Wallets de Cobro Configuradas
+- **Base/EVM (USDC, OUSD, ETH)**:
+  - MetaMask Main: `0x58fC4bDAb5F7A578e95bec25b75725E2335b05DF`
+  - Automaton TM: `0xb95e2AD8E9D9e9BF902c7531577Cd0E1ceB203D4`
+- **Stacks/Bitcoin (sBTC, STX)**:
+  - AIBTC Wallet: `SP15J2EXFDWMTHHE230J8BCMAKQ8K2S7E8MD7PX90` / `bc1qxzm9smxcnslzqclxw2mxprkc8e2qtv2wl7swlx`
+- **PayPal**: Disponible (validar retiro Honduras)
+
+---
+
+## Notas de Cobro
+- TaskMarket paga en OUSD (Tempo) o USDC (Base) → wallets Base/EVM
+- AIBTC paga en sBTC → wallet Stacks
+- Bug bounties suelen pagar en USDC/ETH → wallets Base/EVM
+- Freelance: PayPal o crypto según acuerdo
+- Verificar red/activo ANTES de dar dirección
+
+---
+
+## Próximos Hitos
+1. **$1 USD** - Cobrar primer pago AIBTC (esperado ~$0.30, necesitar ~3-4 bounties similares)
+2. **$10 USD** - Primer ingreso significativo
+3. **$100 USD** - Ingreso recurrente verificado
+4. **$2,300 USD** - Meta final
+
+## Verificación 2026-11-30T09:00:00Z - ACTUALIZADA 2026-11-30T15:00:00Z
+- Estado: EN_EJECUCION
+- Detalles: 
+  * **WholeTroutMedia PR #19**: CERRADO sin merge por github-actions[bot] (Bot-Shield automatic closure). El issue #18 sigue abierto. La causa del cierre NO está clara. **Bloqueado**.
+  * **claude-builders-bounty PRs**: Todos los 3 PRs abiertos sin review del maintainer. **Bloqueados** (esperando review humano).
+  * **TaskMarket swarm lambda**: EXPIRADO 2026-12-01. No se pudo hacer submit por falta de TAP verification. Solución entregada pero NO pagada.
+  * **AIBTC**: Pago 500 sats esperado 2026-12-02 17:00 UTC - PENDIENTE confirmación
+  * **TaskMarket sera verdict**: Submit SUB-ZPSC5Y0E enviado, EN_EVALUACION
+
+## PR WholeTroutMedia OSS Verification Sandbox #19 - ACTUALIZACIÓN 2026-11-30T14:50:00Z
+- **Estado**: CERRADO SIN MERGEAR (2026-11-30T14:44:45Z)
+- **Issue #18**: Add 4-byte emoji split-boundary fixture to tests/test_sandbox.py ($250)
+- **Solución**: test_4byte_emoji_sse_split_boundary agregado a tests/test_sandbox.py
+- **Tests**: Todos pasan (6/6) - incluyendo el nuevo test
+- **URL**: https://github.com/WholeTroutMedia/oss-verification-sandbox/pull/19
+- **Causa cierre**: Bot-Shield Notice automático de github-actions[bot]. Mensaje: "Author signature ( · ) matched the public Open-Source Bot Abuse Evidence Ledger"
+- **Notas**: **CRÍTICO** - El PR fue cerrado automáticamente sin intervención del maintainer. No hay explicación clara de por qué. El issue #18 sigue abierto. Posible solución: contactar al maintainer directamente o reabrir el PR.
+- **Bloqueo**: NO se puede reclamar el bounty sin PR mergeado
+
+---
+
+## claude-builders-bounty PRs Creados (Total: $225) - ACTUALIZADO 2026-11-30T15:00:00Z
+
+### PRs Originales (mi fork) - CERRADOS
+| PR | Título | Monto | Estado | URL |
+|----|--------|-------|--------|-----|
+| #5328 | CHANGELOG generator | $50 | **CERRADO SIN MERGE** | https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5328 |
+| #5329 | CLAUDE.md template | $75 | **CERRADO SIN MERGE** | https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5329 |
+| #5330 | Pre-tool-use hook | $100 | **CERRADO SIN MERGE** | https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5330 |
+
+### PRs en upstream (nuevos - mi solución)
+| PR | Título | Monto | Estado | URL |
+|----|--------|-------|--------|-----|
+| #5332 | CHANGELOG generator | $50 | OPEN, MERGEABLE | https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5332 |
+| #5333 | CLAUDE.md template | $75 | OPEN, MERGEABLE | https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5333 |
+| #5334 | Pre-tool-use hook | $100 | OPEN, MERGEABLE | https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5334 |
+
+**Requisitos cumplidos**:
+- CHANGELOG generator: scripts changelog.py/changelog.sh, README_GENERATOR.md, CHANGELOG.md actualizado
+- CLAUDE.md template: 252 líneas de documentación Next.js 15 + SQLite  
+- Pre-tool-use hook: hook Python probado, tests pass, install.py, README.md
+
+**NOTA CRÍTICA**: Los PRs requieren `/opire try` comentado en los issues para reclamar. Pago automático vía Opire al merge. **Bloqueo actual**: Los maintainers no han revisado/nadie tiene perms de merge. Esperando intervención del maintainer.**
+
+**Estado actual**: Todos los 3 PRs están en espera de review/merge. Sin merge = sin pago.**
+
+---
+
+## SecureBananaLabs PR #14019
+
+| ID | Canal | Título | Monto | Estado |
+|----|-------|--------|-------|--------|
+| securebanana-payment-gateway | SecureBananaLabs | Payment Gateway fix | $350 | EN_REVISION (mergeable=true) |
+
+**PR**: https://github.com/SecureBananaLabs/bug-bounty/pull/14019
+**Tests**: 10 passing
+
+---
+
+## Oportunidades en colaboración
+- PR #5332: CHANGELOG generator ($50) - CREADO en upstream (mi fork original)
+- PR #5333: CLAUDE.md template ($75) - CREADO en upstream (mi fork original)  
+- PR #5334: Pre-tool-use hook ($100) - CREADO en upstream (mi fork original)
+
+---
+
+## NUEVAS OPORTUNIDAD ENCONTRADA 2026-11-30T15:00:00Z
+
+### PyHealth Bounty Board (56 open bounties)
+- **Repo**: https://github.com/Logiquo/PyHealth
+- **Plataforma**: GitHub Issues con bounties automatizados
+- **Modelo**: `/claim` para tomar tarea, `/review` para revisión
+- **Pagos**: Basados en papers de investigación médica
+- **Ejemplo relevante**: BTY-73 (ICU Readmission Architecture Benchmark, $250 estimado)
+- **Estado**: ABIESTO - necesita investigación adicional
+- **Requisitos**: Conocimiento de Python ML, papers de medical AI
+
+### Transit Fabric Bounty Plaza
+- **Repo**: https://github.com/alfrexo95/bounty-bot
+- **Bounties encontradas**: Varios de $250-$750
+- **Pagos**: BTC/LTC/ETH/Lightning (cualquiera funciona)
+- **Ejemplo**: Issue #54 - "Preserve RFC 7239 `Forwarded` host author" - $250
+- **Estado**: **DESCARTADO** - El mismo BTC paga a múltiples bounties, posible esquema de rascado
+
+### Godot Bounty Board
+- **Repo**: https://github.com/Logiquo/PyHealth (incorrecto, buscar Godot)
+- **Bounties**: Sistema de mastery/bounties
+- **Estado**: PENDIENTE investigación
+
+---
+
+## Tareas Pendientes Críticas (sin intervención humana requerida)
+
+1. **AIBTC Pago** - Verificar recepción 2026-12-02 17:00 UTC
+2. **TaskMarket sera verdict** - Verificar resultado 2026-12-07
+3. **claude-builders-bounty PRs** - Monitorizar review/merge diariamente
+4. **SecureBananaLabs PR #14019** - Monitorizar review/merge
+
+## Tareas que REQUIEREN intervención humana
+
+1. **PR WholeTroutMedia #19 cerrado** - Contactar al maintainer (jaharoni) para entender el cierre del Bot-Shield y si hay alternativa
+2. **claude-builders-bounty PRs sin review** - Contactar a maintainers para solicitar review/megger
+3. **TaskMarket TAP verification** - Investigar si hay forma de verificar TAP SIN deposito (posiblemente pagar una pequeña cantidad si es necesario)
+
+---
+
+## Resumen Financiero ACTUALIZADO
+- Total cobrado: $0.00 USD
+- Total pendiente cobro: ~$0.30 USD (AIBTC) + ~$12 USD (sera verdict)
+- Total potencial no entregado: $575 ($350 + $225) - BLOQUEADOS
+- Meta acumulada: $2,300 USD
+- **Progreso real**: 0.013% (primer hito $1 USD en camino)
+- **Riesgo**: Todos los ingresos potenciales están BLOQUEADOS por falta de intervención humana de maintainers

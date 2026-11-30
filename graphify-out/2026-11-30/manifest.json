@@ -1,0 +1,81 @@
+{
+  "oportunidades.json": {
+    "mtime": 1795923539.212218,
+    "seen": 1795927789.2995937,
+    "ast_hash": "cef5e46af99b9193dc4c941c3eb2466f",
+    "semantic_hash": "cef5e46af99b9193dc4c941c3eb2466f",
+    "ast_empty": true
+  },
+  "registrar_oportunidades.py": {
+    "mtime": 1795923515.8067496,
+    "seen": 1795927789.2995937,
+    "ast_hash": "40f4be3ad1b0f580f235163b58be034e",
+    "semantic_hash": "40f4be3ad1b0f580f235163b58be034e"
+  },
+  "search_agent.py": {
+    "mtime": 1795923041.5825374,
+    "seen": 1795927789.3011854,
+    "ast_hash": "744ca746e70c41184b5a79af16f21d26",
+    "semantic_hash": "744ca746e70c41184b5a79af16f21d26"
+  },
+  "search_bing.py": {
+    "mtime": 1795923210.2682571,
+    "seen": 1795927789.3011854,
+    "ast_hash": "1dd49bd69c57777cb71e3a03006415f2",
+    "semantic_hash": "1dd49bd69c57777cb71e3a03006415f2"
+  },
+  "search_bing2.py": {
+    "mtime": 1795923228.3603494,
+    "seen": 1795927789.3011854,
+    "ast_hash": "8c016db437b2a7c47f3287228c797471",
+    "semantic_hash": "8c016db437b2a7c47f3287228c797471"
+  },
+  "search_detail.py": {
+    "mtime": 1795923285.4811237,
+    "seen": 1795927789.3011854,
+    "ast_hash": "79eb9c3b368b28bd2c1c788b493caab2",
+    "semantic_hash": "79eb9c3b368b28bd2c1c788b493caab2"
+  },
+  "search_github.py": {
+    "mtime": 1795923106.6751077,
+    "seen": 1795927789.3011854,
+    "ast_hash": "fb06e0d124fda08b9347a322db18cb69",
+    "semantic_hash": "fb06e0d124fda08b9347a322db18cb69"
+  },
+  "search_google.py": {
+    "mtime": 1795923184.9349363,
+    "seen": 1795927789.3011854,
+    "ast_hash": "de9e8afa165ce549c399ca78a939e64f",
+    "semantic_hash": "de9e8afa165ce549c399ca78a939e64f"
+  },
+  "search_searx.py": {
+    "mtime": 1795923163.164423,
+    "seen": 1795927789.3011854,
+    "ast_hash": "d2e0bb9800fd2963594ed3bb4d14c6c0",
+    "semantic_hash": "d2e0bb9800fd2963594ed3bb4d14c6c0"
+  },
+  "search_test.py": {
+    "mtime": 1795923249.39571,
+    "seen": 1795927789.3011854,
+    "ast_hash": "3da7bdb5a83a1d441701cbc31be08b1b",
+    "semantic_hash": "3da7bdb5a83a1d441701cbc31be08b1b"
+  },
+  "search_web.py": {
+    "mtime": 1795923137.070982,
+    "seen": 1795927789.3011854,
+    "ast_hash": "d8bdef08eba8d8cec0b4910e928c3b54",
+    "semantic_hash": "d8bdef08eba8d8cec0b4910e928c3b54"
+  },
+  "search_web2.py": {
+    "mtime": 1795923149.810999,
+    "seen": 1795927789.3011854,
+    "ast_hash": "fcfc46688813f3a5229b52e585b9daa0",
+    "semantic_hash": "fcfc46688813f3a5229b52e585b9daa0"
+  },
+  "search_webfetch.py": {
+    "mtime": 1795923267.6707685,
+    "seen": 1795927789.3011854,
+    "ast_hash": "47d220ada74276ab8fddbc01e5292a35",
+    "semantic_hash": "47d220ada74276ab8fddbc01e5292a35"
+  }
+}

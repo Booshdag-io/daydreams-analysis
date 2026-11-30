@@ -1,0 +1,27 @@
+We're seeking talented individual to develop a comprehensive tutorial for a new Llama-3.
+
+The Plan and Structure of the Tutorial (recommended)
+Here's an outline of what we're looking for in the tutorial:
+
+Introduction to Llama-3
+Setting Up the Environment
+Basic Usage of Llama-3
+Practical Applications
+Handling Errors and Debugging
+Conclusion and Further Resources
+Focus on original, personalized content with descriptive details and code samples as needed. Feel free to use your personal author style, with wording "In this tutorial I will show you...", "this time I want to show you..." etc.
+Refer to our [Tutorial Guidelines](https://github.com/lablab-ai/community-content/blob/main/tutorials/README.md) for requirements.
+
+If you're interested in creating this tutorial, please submit a proposal outlining your approach, including a breakdown of the topics you plan to cover and any additional resources or support you may need. We're excited to work with passionate freelancers who share our vision for empowering developers with the tools and knowledge they need to succeed in the world of AI.
+
+🔑 Tech details and access
+In case you would face any issues in terms of the usage of the model, or accessing the features you need for tutorial, or credits, please, contact katyatkach#9866 via Discord, or [katya.tkach@newnative.ai](mailto:katya.tkach@newnative.ai) via email.
+
+✅ Checking and publishing process
+Our SEO specialist and developer from the lablab.ai team will review the tutorial draft. We'll provide feedback on any changes needed before final approval.
+
+🔗 Links
+Pasting links, that are not for "lablab.ai/" inside of the text, follow anchor tag with the attribute:
+[Link to Example.com](https://example.com/)
+Bounty $60
+Hard DEADLINE: June 6th, 2024

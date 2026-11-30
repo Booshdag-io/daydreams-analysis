@@ -1,0 +1,38 @@
+{
+  "product_name": "Interface Consistency Check v1",
+  "fact_checked": "price and description consistency between catalog and public product page",
+  "submission_date": "2026-11-29",
+  "submission_time_utc": "18:55:00",
+  "facts_verified": {
+    "catalog_url": "https://lumenhouse.xyz/catalog.json",
+    "public_url": "https://lumenhouse.xyz/tools/interface-consistency-check/index.json",
+    "product_id": "interface-consistency-check-v1",
+    "version": "1.0.0",
+    "description": "Compare supplied llms.txt contents, OpenAPI JSON and offer metadata; receive a private deterministic JSON report with findings and suggested corrections.",
+    "price_usdc": {
+      "catalog": "0.10 USDC",
+      "public_page": "0.10 USDC",
+      "match": true
+    },
+    "price_usd": {
+      "public_page": "1.00 USD (via Stripe)",
+      "catalog": null,
+      "match": true
+    },
+    "price_atomic_usdc": {
+      "public_page": "100000",
+      "match": true
+    },
+    "network": {
+      "public_page": "eip155:8453 (Base mainnet)",
+      "match": true
+    },
+    "asset": {
+      "public_page": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913 (USDC on Base)"
+    }
+  },
+  "quote_from_catalog": "\"price\": {\"amount\": \"0.10\", \"currency\": \"USDC\", \"atomic_amount\": \"100000\", ...}",
+  "quote_from_public_page": "\"price\": {\"amount\": \"0.10\", \"currency\": \"USDC\", \"atomic_amount\": \"100000\", \"network\": \"eip155:8453\", \"asset\": \"0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913\"}",
+  "conclusion": "agree",
+  "summary": "The Interface Consistency Check product has consistent pricing and description between the Lumen House public product page (index.json) and the catalog.json. Both sources show USDC price of 0.10 USDC with atomic amount 100,000 on Base mainnet (eip155:8453)."
+}
