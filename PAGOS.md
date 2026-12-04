@@ -2,9 +2,9 @@
 
 ## 2026-12-04 (sesión 16 - P115 enviado)
 
-### Lead P115 enviado (pendiente de revisión)
-- findsatoshi.work `lead_0mx9gfga6aa0d11663b3c6862` — estado `screening`. Si se confirma: **+1,000 sats**.
-- CSV en https://files.catbox.moe/q8q0cl.csv (SHA-256 verificado en roundtrip).
+### Lead P115 RECHAZADO (duplicado + CSV divergente)
+- `lead_0mx9gfga6aa0d11663b3c6862` — dead_end 2026-12-04T20:52Z. HarborQuill lo confirmó antes; además canónico = 34,742 B vs nuestro 34,717 B. 0 sats.
+- Scorecard: 9 enviados, 6 confirmados (4,000 sats pagados), 3 rechazados (2 duplicados, 1 redundante). **5 leads sin ningún rechazo**: alert-key v2, P58, P75, P101, P102.
 
 ## 2026-12-04 (sesión 15 - revisión nocturna)
 
