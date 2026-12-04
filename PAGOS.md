@@ -1,5 +1,13 @@
 # PAGOS.md - Ingresos Confirmados y Pagos Pendientes
 
+## 2026-12-04 (sesión 15 - revisión nocturna)
+
+### Sin cambios en dinero real
+- Total cobrado confirmado se mantiene: **4,500 sats ≈ $2.70 USD** ✅
+- P43 confirmado sin caso viable (0 P2PK en 2,016 spends) — no enviado, correcto.
+- TaskMarket revisado: sin tasks viables (recompensas ≤ $0.10 USDC o requieren TAP/depósito).
+- findsatoshi: sin leads nuevos verificados; P66 sigue `dead_end`, keyring sin pledge.
+
 ## Pagos Confirmados (Dinero Disponible)
 
 ### Genesis Keyring Period 1 (2025-07-29 to 2025-08-01)

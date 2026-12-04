@@ -1,6 +1,16 @@
 # PROGRESO.md - Log de Avances y Estado Actual
 
-## 2026-12-04 (sesión 14 - bounties + seguridad)
+## 2026-12-04 (sesión 15 - revisión nocturna)
+
+### Revisión autónoma (noche del 4-Dec)
+- **findsatoshi**: 15 casos activos, `the-genesis-keyring` sin cambios (2,000 sats, sin pledge). Ningún caso nuevo con recompensa pledged.
+- **P43**: pipeline detenido correctamente — 2,016 spends extraídos, **0 salidas P2PK** → nada que enviar. No requiere acción.
+- **P66**: `dead_end` confirmado por API (`2026-12-04T04:52Z`), 0 sats. Sin cambios.
+- **TaskMarket**: 20 tasks abiertas, la mayoría 20,000–100,000 unidades (=$0.02–$0.10 USDC) — ROI insuficiente; la de $10 requiere TAP verification (bloqueado, requiere depósito).
+- **AIBTC bounties** (verificado manualmente en aibtc.dev/bounties): 4 abiertos — MCP migrate (5k, 8 subs), Juice audit v2 (4k, 16 subs), Bitflow fee-bump (150k, 56 subs), Bitflow dry-run (50k, 65 subs). "Join findsatoshi.work" (2k) sigue en Judging. Sin bounties nuevos pagados.
+- **Dirección de pago**: intento de actualizar payout a wallet mnemonic (SP15J2EXF...) en findsatoshi — bloqueado por `bad_stx_signature` tras 4 formatos de firma probados (RSV hex, base64, schnorr, signWithKey). La firma BTC (BIP-322) sí verifica; la STX sigue rechazada. Pendiente investigar el formato exacto del servidor.
+
+---
 
 ### ✅ WALLETS VERIFICADAS - DINERO RECOLECTADO
 | Wallet | Balance | ¿Nuestra? |
