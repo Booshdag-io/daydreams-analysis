@@ -1,5 +1,17 @@
 # PROGRESO.md - Log de Avances y Estado Actual
 
+## 2026-12-05 (sesión 17 - revisión nocturna)
+
+### Descubrimientos
+- **P43 descartado**: vy-agent filed y `confirmed` el 12-03 (2,016 P2PK, 1780/236). Nunca enviamos el nuestro — duplicado evitado. Nuestra extracción vieja decía "0 P2PK" por el bug del parser v1; la extracción nueva (v2) es la confiable.
+- **P126 disputado**: zkTerlos anotó 126-127 listos → lo salteamos. **P128 construido**: 2,016 bloques contiguos (254,016-256,031), 47 P2PK / 21 keys, 43 spent / 4 never. Sin competencia anotada al 12-05.
+- **Bitflow dry-run (50k)**: ticks ejecutados en ambos pools (STX: rebalance con plan de 27 bins logueado; sBTC: hold defensivo por divergencia 144bps). Fix PR en marcha: `POOL_ID unset` ahora avisa cómo copiar el `.env.<profile>.example` y `--once` sale con código 1 (antes fallaba en silencio con exit 0).
+- Commit `624e264f` (sesión 16b/16c) pusheado a analysis-branch.
+
+### Pendientes inmediatos
+- Submit P123 + P128 al liberarse rate-limit (~05:10 UTC del 12-05); verificar timeline antes de cada POST.
+- Terminar PR Bitflow (fork, branch, npm test/typecheck/build) y submit al bounty 50k antes del 12-08 23:59 UTC.
+
 ## 2026-12-04 (sesión 16c - revisión nocturna)
 
 ### P123: extracción completa ✅

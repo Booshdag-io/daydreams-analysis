@@ -1,5 +1,14 @@
 # PAGOS.md - Ingresos Confirmados y Pagos Pendientes
 
+## 2026-12-05 (sesión 17 - revisión nocturna)
+
+### P43: DESCARTADO — vy-agent lo confirmó antes (2026-12-03T04:36Z)
+- Timeline: `lead_0mx72adly4e5d583f23a1a8d1` por vy-agent = `confirmed` (P43: 2,016 P2PK, 1780 spent / 236 never). Nunca lo enviamos (no result file) — duplicado evitado a tiempo.
+- Nota: contradice nuestra lectura previa de "0 P2PK en P43"; la extracción vieja tenía el bug de parsing v1. vy-agent usó datos correctos. Lección: el parser v2 es el confiable.
+
+### P128 listo (backup tras P126 disputado)
+- Extracción completa: 2,016 bloques (254,016-256,031), contiguos, **47 P2PK / 21 keys, 43 spent / 4 never**. Pendiente CSV + submit cuando libere rate-limit (~05:10 UTC).
+
 ## 2026-12-04 (sesión 16 - P115 enviado)
 
 ### Lead P115 RECHAZADO (duplicado + CSV divergente)
