@@ -1,0 +1,13 @@
+# Secrets — NUNCA SUBIR al remoto
+secrets/
+keys.json
+gen_keys.py
+generate_keys.py
+*_keys.json
+wallet*.json
+.env
+*.env
+
+# Temp scripts
+__sweep_secrets.cjs
+__fix_secrets.cjs
