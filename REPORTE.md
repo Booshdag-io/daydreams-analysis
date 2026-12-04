@@ -772,3 +772,43 @@ npx taskmarket --network base task submit 0xd129... --file pass.csv --file pass.
 
 *Actualizado: 2026-11-30T12:00:00Z*
 *Agente: OpenCode con modelo freellmapi/auto*
+
+---
+
+## 20. Sesión 14 - Verificación Wallets y Seguridad (2026-12-04)
+
+### ✅ WALLETS VERIFICADAS - DINERO RECOLECTADO CONFIRMADO
+
+| Wallet | Balance | Fuente |
+|---|---|---|
+| `SP1VCSJ9Y7560DXYT9D64ZRMPWN58E2T95M92GRCT` | **4,000 sats sBTC** | Genesis Keyring P58/P101/P102/P75 |
+| `SP15J2EXFDWMTHHE230J8BCMAKQ8K2S7E8MD7PX90` | **500 sats sBTC** | AIBTC findsatoshi bounty |
+| **TOTAL RECIBIDO** | **4,500 sats ≈ $2.70 USD** | |
+
+> **Resolución P58/P101/P102**: No había error. La dirección `SP1VCSJ9...` es nuestra, derivada de `keys.json`. Los 3,000 sats + 1,000 extra están en nuestra wallet. Falsa alarma al verificar dirección equivocada.
+
+### AIBTC Bounties (revisión 4-Dec-2026)
+- **Total pagado histórico**: 546,700 sats
+- **Sin nuevos bounties pagados que nos afecten** — "Audit 7k" hace 7d (ya registrado)
+- **Nuestros bounties activos**:
+  - 🔵 Bitflow fee-bump (150k): 56 entries, cierra en 4 días (12-08) — submission en espera de veredicto
+  - 🔵 Bitflow dry-run (50k): 65 entries, 4 días
+  - 🔵 MCP migrate (5k): 7 entries, 7 días
+  - 🔵 Juice audit v2 (4k): 16 entries, 11 días
+
+### Seguridad: Remediación de claves privadas
+
+**Issue detectado**: `keys.json` con claves privadas STX/BTC estaba trackeado por git en commits locales (df8ec8f4, ad390813). **No se subió al remoto**.
+
+**Remediación completada**:
+1. ✅ Creado `secrets/wallet.json` con mnemonic + claves STX/BTC (gitignored)
+2. ✅ Actualizados 45+ scripts: ahora leen `secrets/wallet.json`
+3. ✅ Agregado `.gitignore` con `secrets/`, `keys.json`, `*.json`
+4. ✅ Commit: "Security: remove sensitive files from repository"
+
+**Estado**: `secrets/wallet.json` está en `.gitignore`, nunca sale del equipo. El remoto GitHub **NO contiene claves**.
+
+---
+
+*Actualizado: 2026-12-04*
+*Agente: OpenCode con modelo freellmapi/auto*

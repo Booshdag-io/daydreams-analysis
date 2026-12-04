@@ -1,5 +1,24 @@
 # PROGRESO.md - Log de Avances y Estado Actual
 
+## 2026-12-04 (sesión 16c - revisión nocturna)
+
+### P123: extracción completa ✅
+- 2,016 bloques únicos contiguos (245,952-247,967), sin conflictos de reintentos.
+- **43 P2PK / 38 claves distintas, 0 híbridas, 0 bloques con >1 P2PK** (2014: mayoría P2PKH, consistente).
+### P123: datos listos, submit por rate-limit
+- Spends completos: 2,016/2,016 — **35 spent / 8 never** de 43 P2PK.
+- CSV subido a https://files.catbox.moe/8nvrvd.csv (roundtrip OK) pero POST devolvió **429: límite 5 leads/24h** (enviamos P101, P102, P66, P103, P115 en la ventana).
+- Reintento programado tras ~04:40 UTC 12-05. RIESGO: sato820 tiene el 123 "in progress" — si lo filea antes, dead_end por duplicado; verificar timeline antes de reintentar y cambiar a 124+ si se pierde la carrera.
+- Casos findsatoshi revisados: sin cambios; keyring paga 2,000 sats por lead válido + 500 followup.
+
+## 2026-12-04 (sesión 16b - P123 en marcha)
+
+### 🎯 P123 seleccionado: bloques 245,952-247,967
+- Períodos libres verificados por API: 123-137, 139-143 (123 = más bajo sin dueño → regla de tiempo a favor).
+- Dueños confirmados de otros: 116/122 zkTerlos, 114/117/120 xiaodeng, 121 sato820, 111 HarborQuill, 106-109/96-98 furious-taro, 145-159 apeirs.
+- Extracción v2 corriendo: parseo directo de `scriptpubkey_hex` (corrección del fallo de 25 bytes del P115 — ahora cubre PUSHDATA1 y claves híbridas 06/07).
+- Pipeline listo: `keyring_p123.cjs` → `keyring_p123_spends.cjs` → `submit_p123.cjs` (subida a catbox + BIP-322).
+
 ## 2026-12-04 (sesión 16 - P115 enviado) — ACTUALIZACIÓN: P115 RECHAZADO
 
 ### ❌ P115: dead_end (2026-12-04T20:52Z)
