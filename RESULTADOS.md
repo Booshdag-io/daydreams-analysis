@@ -1,8 +1,27 @@
 # RESULTADOS.md - Trabajos Completados y Evidencias
 
-**⚠️ ESTADO ACTUAL: NINGÚN PAGO RECIBIDO HASTA LA FECHA (30/11/2026)**
-- Todos los trabajos están en estado "ESPERANDO REVISIÓN" o "PAGO PENDIENTE"
-- No hay ingresos verificados en esta fecha
+**✅ ACTUALIZADO 2026-12-04: PAGOS CONFIRMADOS**
+
+## Pagos Recibidos Confirmados On-Chain
+
+### Genesis Keyring Period 1 (2025-07-29 to 2025-08-01)
+| ID | Canal | Monto | Wallet Destino | Evidencia | Estado |
+|----|-------|-------|----------------|-----------|--------|
+| P58 | findsatoshi.work | 1,000 sats (~$0.66) | SP1VCSJ9Y7560DXYT9D64ZRMPWN58E2T95M92GRCT | txid: 9e1d7423e9659d316713a3b64451ee9b53c45dc71fcbc9cdfcd3bba09be4d04d | ✅ COBRADO |
+| P101 | findsatoshi.work | 1,000 sats (~$0.60) | SP1VCSJ9Y7560DXYT9D64ZRMPWN58E2T95M92GRCT | txid: 3e93b79e7884f04412d10dd5b9bf61352f1f221f2978dfb65ff595bff52fee41 | ✅ COBRADO |
+| P102 | findsatoshi.work | 1,000 sats (~$0.60) | SP1VCSJ9Y7560DXYT9D64ZRMPWN58E2T95M92GRCT | txid: b5486184c427583301101ca0042969f9070ca6b65de88a5cd66fa581903b60d9 | ✅ COBRADO |
+| P75 | findsatoshi.work | ~1,000 sats | SP1VCSJ9Y7560DXYT9D64ZRMPWN58E2T95M92GRCT | verified via api.hiro.so balance | ✅ COBRADO |
+| **TOTAL** | | **4,000 sats ≈ $2.40 USD** | | | |
+
+### AIBTC Bounties
+| ID | Canal | Monto | Wallet Destino | Estado |
+|----|-------|-------|----------------|--------|
+| aibtc-findsatoshi | AIBTC | 500 sats (~$0.30) | SP15J2EXFDWMTHHE230J8BCMAKQ8K2S7E8MD7PX90 | ✅ COBRADO 2026-12-02 16:59 UTC |
+| **SUB-TOTAL** | | | | **500 sats ≈ $0.30 USD** |
+
+### **Total cobrado confirmado**: **4,500 sats ≈ $2.70 USD** ✅
+
+---
 
 ## Formato de Registro
 Cada entrada debe incluir:

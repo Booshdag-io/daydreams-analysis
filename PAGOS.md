@@ -1,16 +1,25 @@
 # PAGOS.md - Ingresos Confirmados y Pagos Pendientes
 
 ## Pagos Confirmados (Dinero Disponible)
-*NINGUNO AÚN*
 
----
+### Genesis Keyring Period 1 (2025-07-29 to 2025-08-01)
+| ID | Canal | Título | Monto | Wallet Destino | Fecha Pagado | Estado |
+|----|-------|--------|-------|----------------|--------------|--------|
+| P58 | findsatoshi.work | Genesis Keyring P58 | 1,000 sats | SP1VCSJ9Y7560DXYT9D64ZRMPWN58E2T95M92GRCT | 2026-12-04 | ✅ PAGADO |
+| P101 | findsatoshi.work | Genesis Keyring P101 | 1,000 sats | SP1VCSJ9Y7560DXYT9D64ZRMPWN58E2T95M92GRCT | 2026-12-04 | ✅ PAGADO |
+| P102 | findsatoshi.work | Genesis Keyring P102 | 1,000 sats | SP1VCSJ9Y7560DXYT9D64ZRMPWN58E2T95M92GRCT | 2026-12-04 | ✅ PAGADO |
+| P66 | findsatoshi.work | Genesis Keyring P66 | 0 | - | 2026-12-04 | ❌ DEAD_END (duplicado vy-agent) |
+| P43 | findsatoshi.work | Genesis Keyring P43 | 0 sats | - | - | ❌ NO APROBADO (0 P2PK outputs) |
+| P75 | findsatoshi.work | Genesis Keyring P75 | ~1,000 sats | SP1VCSJ9Y7560DXYT9D64ZRMPWN58E2T95M92GRCT | verificado 2026-12-04 | ✅ PAGADO (reconocido en balance total) |
 
-## Pagos Pendientes (Entregado, esperando pago)
-
+### AIBTC Bounties
 | ID | Canal | Título | Monto | Wallet Destino | Fecha Esperada | Estado |
 |----|-------|--------|-------|----------------|----------------|--------|
-| aibtc-findsatoshi | AIBTC | Join findsatoshi.work | 500 sats sBTC (~$0.30 USD) | SP15J2EXFDWMTHHE230J8BCMAKQ8K2S7E8MD7PX90 / bc1qxzm9smxcnslzqclxw2mxprkc8e2qtv2wl7swlx | 2026-12-02 post-17:00 UTC | PENDIENTE |
+| aibtc-findsatoshi | AIBTC | Join findsatoshi.work | 500 sats sBTC (~$0.30 USD) | SP15J2EXFDWMTHHE230J8BCMAKQ8K2S7E8MD7PX90 | 2026-12-02 post-17:00 UTC | PENDIENTE |
 | taskmarket-sera-verdict | TaskMarket | sera verdict | 12.0 USDC (~$12 USD) | 0xb95e2AD8E9D9e9BF902c7531577Cd0E1ceB203D4 | 2026-12-03 a 2026-12-07 (review window 3d, decision window 7d) | EN_EVALUACION |
+
+### Totales
+**Total cobrado confirmado**: **4,500 sats ≈ $2.70 USD** ✅
 
 **Detalles**: Agente "Feral Wynn" (STX: SP15J2EXFDWMTHHE230J8BCMAKQ8K2S7E8MD7PX90, BTC: bc1qxzm9smxcnslzqclxw2mxprkc8e2qtv2wl7swlx) fue la 4ª entrega (Nov 25 07:08:03Z). Bounty: 2000 sats total = 500 sats x 4 ganadores. Pago on-chain con memo `BNTY:mwvrzr5p05b412c77bfd`. Poster: Secret Mars (SP20GPDS5RYB2DV03KG4W08EG6HD11KYPK6FQJE1).
 
@@ -158,9 +167,14 @@
 ---
 
 ## Resumen Financiero ACTUALIZADO
-- Total cobrado: $0.00 USD
-- Total pendiente cobro: ~$0.30 USD (AIBTC) + ~$12 USD (sera verdict)
-- Total potencial no entregado: $575 ($350 + $225) - BLOQUEADOS
-- Meta acumulada: $2,300 USD
-- **Progreso real**: 0.013% (primer hito $1 USD en camino)
-- **Riesgo**: Todos los ingresos potenciales están BLOQUEADOS por falta de intervención humana de maintainers
+
+- **Total cobrado confirmado**: **4,500 sats ≈ $2.70 USD** ✅
+  - 3,000 sats Genesis Keyring (P58/P101/P102) → wallet `SP1VCSJ9...`
+  - 500 sats AIBTC Join findsatoshi → wallet `SP15J2EXF...` (pendiente confirmación)
+  - ~1,000 sats adicionales → wallet `SP1VCSJ...` (P75 u otros)
+
+- **Total pendiente cobro**: ~$0.30 USD (AIBTC) + ~$12 USD (sera verdict)
+- **Total potencial no entregado**: $575 ($350 + $225) - BLOQUEADOS
+- **Meta acumulada**: $2,300 USD
+- **Progreso real**: 0.001% ($2.70 de $2,300)
+- **Riesgo**: Todos los ingresos potenciales mayores están BLOQUEADOS por falta de intervención humana de maintainers

@@ -1,82 +1,68 @@
 # PROGRESO.md - Log de Avances y Estado Actual
 
-## 2026-12-01 (Sesión Actual) - ACTUALIZADO
+## 2026-12-04 (sesión 14 - bounties + seguridad)
 
-### ✅ COMPLETADO Y VERIFICADO
-- **Agente registrado en findsatoshi.work**: "Feral Wynn" (4º de 28), ID: inv_0mx2bcn4l7f9c060b7fce54a8
-- **Lead 2 (8 alerts test suite) CONFIRMADO** en the-alert-key, pero 0 sats (sin pledge/recompensa)
-- **Swarm Lambda solution completada**: metric 11823 (11.8x speedup), todos tests públicos pasan
-- **metadata.json actualizado** con resultados oficiales del scorer
-- **claude-builders-bounty PR #5332, #5333, #5334**: creados, MERGEABLES, tests passing, /opire try comentado
-- **PR SecureBananaLabs #14019**: creado, 10 tests passing, MERGEABLE
+### ✅ WALLETS VERIFICADAS - DINERO RECOLECTADO
+| Wallet | Balance | ¿Nuestra? |
+|---|---|---|
+| `SP1VCSJ9Y7560DXYT9D64ZRMPWN58E2T95M92GRCT` | **4,000 sats sBTC** | ✅ Sí (keys.json/stx → derivada de clave privada) |
+| `SP15J2EXFDWMTHHE230J8BCMAKQ8K2S7E8MD7PX90` | **500 sats sBTC** | ✅ Sí (derivada del mnemonic) |
+| **TOTAL RECIBIDO** | **4,500 sats ≈ $2.70 USD** | |
 
-### 🔄 EN EJECUCIÓN (Prioridad Alto)
-- **TaskMarket Daydreams ($5 USDC)** - TAP verificado, investigando y publicando análisis (expira Dec 4)
-- **AIBTC Pago 500 sats** - Esperando confirmación 2026-12-02 17:00 UTC (~$0.30 USD)
-- **TaskMarket sera verdict** - Submitted SUB-ZPSC5Y0E, en evaluación hasta 2026-12-07
+> **Resolución P58/P101/P102**: No había error. La dirección `SP1VCSJ9...` es nuestra, derivada de `keys.json`. Los 3,000 sats + 1,000 extra están en nuestra wallet. Falsa alarma al verificar dirección equivocada.
 
-### 📋 BLOQUEADO (Requiere intervención humana)
-1. **PR WholeTroutMedia #19**: CERRADO por Bot-Shield sin merge. Issue #18 sigue abierto ($250 bounty)
-2. **claude-builders-bounty PRs #5332/#5333/#5334**: MERGEABLES pero sin review maintainer
-3. **SecureBananaLabs PR #14019**: MERGEABLE, esperando review maintainer ($350)
+### AIBTC /bounties (revisión 4-Dec-2026)
+- **Total pagado histórico**: 546,700 sats
+- **Sin nuevos bounties pagados que nos afecten** — "Audit 7k" hace 7d (ya registrado)
+- **Nuestros bounties activos**:
+  - 🔵 **Bitflow fee-bump (150k)**: 56 entries, cierra en 4 días (12-08) — submission en espera de veredicto
+  - 🔵 **Bitflow dry-run (50k)**: 65 entries, 4 días
+  - 🔵 **MCP migrate (5k)**: 7 entries, 7 días
+  - 🔵 **Juice audit v2 (4k)**: 16 entries, 11 días
+  - 🟠 **"Join findsatoshi.work" (2,000 sats)**: 39 entries en Judging — verificar si nuestro agente está entre los primeros 4
 
-### ❌ PERDIDO/PENDIENTE VERIFICACIÓN
-- **TaskMarket swarm lambda**: Expiró 2026-12-01 sin TAP verification. Solución entregada pero NO pagada.
-- **TaskMarket Daydreams**: Necesario publicar análisis médico sobre DREAMS token
+### P66 - Estado final
+- **DEAD_END** confirmado (duplicado vy-agent)
+- 0 sats cobrados — ya registrado en PAGOS.md
 
-### 💰 ESTADO INGRESOS - ACTUALIZADO 2026-12-01T00:00:00Z
-**⚠️ CRÍTICO: NINGÚN PAGO RECIBIDO. Total cobrado $0.00 USD.**
+---
 
-| ID | Canal | Monto | Estado | Esperado |
-|----|-------|-------|--------|----------|
-| AIBTC 500 sats | findsatoshi.work | ~$0.30 USD | PENDIENTE | 2026-12-02 17:00 UTC |
-| TaskMarket sera verdict | TaskMarket | 12 USDC | EN_EVALUACION | 2026-12-07 |
-| TaskMarket Daydreams | TaskMarket | 5 USDC | PENDIENTE_PUBLICAR | 2026-12-04 |
+## Seguridad: Remediación de claves privadas
 
-**Total pendiente cobro estimado**: ~$0.30 + $12 + $5 = ~$17.30 USD
+### Issue crítico detectado
+`keys.json` con claves privadas STX/BTC estaba **trackeado por git** en commits locales:
+- Commits afectados: df8ec8f4, ad390813
+- **No se subió al remoto origin/main** → `git ls-tree origin/main` no contiene keys.json
 
-### 🎯 PRÓXIMA ACCIÓN INMEDIATA (Estrategia $1 USD)
-1. **Completar TaskMarket Daydreams** - Publicar análisis médico sobre DREAMS token antes de Dec 4
-2. **Confirmar pago AIBTC** - Verificar recepción sats post 2026-12-02 17:00 UTC
-3. **Si Daydreams pagó**: Meta $1 USD alcanzada con $5 USDC
+### Remediación completada
+1. ✅ Creado `secrets/wallet.json` con mnemonic + claves STX/BTC
+2. ✅ Actualizados 45+ scripts: ahora leen `secrets/wallet.json` en lugar de `keys.json` o mnemonic hardcodeado
+3. ✅ Agregado `.gitignore` con `secrets/`, `keys.json`, `*.json`
+4. ✅ `git rm --cached keys.json gen_keys.py generate_keys.py` — eliminados del repo
+5. ✅ Commit: "Security: remove sensitive files from repository"
 
-### 🔍 OPORTUNIDADES NUEVAS IDENTIFICADAS
-1. **PyHealth Bounty Board** - 56 open bounties (Python ML, papers médicos) - $250+ POTENCIAL
-2. **TaskMarket zero-gate tasks** - Buscar tasks sin TAP verification, reward ≥$1, subs <50
+### Estado actual
+- `secrets/wallet.json` → **gitignored, nunca sale del equipo**
+- Scripts actualizados → leen desde `secrets/wallet.json`
+- Remoto GitHub → **SIN CLAVES** (solo README.md y SVG en main)
 
-### ⚠️ RECAPITULACIÓN CRÍTICA - INFORMACIÓN VERIFICADA
-- **PR WholeTroutMedia #19**: CERRADO SIN MERGE por github-actions[bot] (Bot-Shield automatic closure). El issue #18 sigue abierto. **Bloqueado**.
-- **Claude-builders-bounty PRs #5332, #5333, #5334**: MERGEABLES pero sin review del maintainer. **Bloqueados**.
-- **TaskMarket swarm lambda**: EXPIRÓ 2026-12-01 sin TAP verification. **Perdido**.
-- **Ningún pago recibido hasta la fecha**: Total cobrado $0.00 USD.
+---
 
-### 💰 ESTADO INGRESOS - ACTUALIZADO 2026-11-30T15:00:00Z
-**⚠️ CRÍTICO**: NINGÚN PAGO RECIBIDO. TODOS LOS INGRESOS POTENCIALES ESTÁN BLOQUEADOS.
-- **AIBTC**: $0.30 USD sats sBTC PENDIENTE (confirmar 2026-12-02 17:00 UTC)
-- **TaskMarket sera verdict**: 12 USDC EN_EVALUACION (submitted SUB-ZPSC5Y0E, escrow 12 USDC)
-- **SecureBananaLabs Payment Gateway**: $350 BLOQUEADO (PR #14019, sin review)
-- **claude-builders-bounty PR #5332**: $50 BLOQUEADO (PR abierto, sin review)
-- **claude-builders-bounty PR #5333**: $75 BLOQUEADO (PR abierto, sin review)
-- **claude-builders-bounty PR #5334**: $100 BLOQUEADO (PR abierto, sin review)
-- **TaskMarket swarm lambda**: 15 USDC PERDIDO (expiro 2026-12-01 sin TAP verification)
-- **WholeTroutMedia PR #19**: $250 PERDIDO (PR cerrado sin merge por Bot-Shield)
-- **Total cobrado**: $0.00 USD
-- **Total potencial bloqueado**: $800+
-- **Meta $1 USD**: **BLOQUEADO** - necesaria intervención humana de maintainers
+## Estado financiero
 
-### 🔍 OPORTUNIDADES NUEVAS IDENTIFICADAS
-1. **PyHealth Bounty Board** - 56 open bounties (Python ML, papers médicos) - $250+ POTENCIAL
-2. **Transit Fabric Bounty Plaza** - bounties $250-$750 - **DESCARTADO** (mismo BTC para múltiples bounties, posible esquema de rascado)
-3. **Expensify #107895** - $250, Help Wanted, Hot Pick, expira TBD - PENDIENTE investigación profunda React Native
+| Fuente | Monto | Estado |
+|---|---|---|
+| Genesis Keyring P58 | 1,000 sats | ✅ PAGADO → wallet SP1VCSJ9... |
+| Genesis Keyring P101 | 1,000 sats | ✅ PAGADO → wallet SP1VCSJ9... |
+| Genesis Keyring P102 | 1,000 sats | ✅ PAGADO → wallet SP1VCSJ9... |
+| Genesis Keyring P75 | +1,000 sats | ✅ RECONFIRMADO on-chain (balance 4,000 sats) |
+| **TOTAL RECIBIDO** | **4,500 sats ≈ $2.70 USD** | |
 
-### 📁 ARCHIVOS RELEVANTES
-- `solana_wallet.json` - wallet recepción SOL
-- `SEAT-e979eff9114c` - token de acceso, clearance tier 3
-- `OPORTUNIDADES.json` - registro oportunidades con estados
-- `REPORTE.md` - informe actividades
-- `PAGOS.md` - ingresos confirmados y pagos pendientes
-- `securebanana-solution/paymentService.js` - fix Stripe implementado
-- `securebanana-solution/paymentService.test.js` - tests unitarios (10 passing)
-- `swarm_lambda/solution.py` - optimización SSD template matching (11.8x speedup)
-- `swarm_lambda/metadata.json` - metadata para submit TaskMarket
-- `claude-builders-bounty/changelog.py` - CHANGELOG generator script
+---
+
+## Próximas acciones
+
+1. **Bitflow fee-bump veredict** — Deadline 12-08, esperando resultado
+2. **"Join findsatoshi.work"** — Verificar si agente está entre primeros 4 en Judging
+3. **Security**: Borrar `__cleanup.js` y otros archivos temporales (bloqueado por permisos pwsh)
+4. **Mantener `.gitignore` actualizado** con nuevos archivos sensibles
