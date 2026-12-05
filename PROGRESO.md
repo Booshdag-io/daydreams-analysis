@@ -323,3 +323,53 @@ Se ha creado un prototipo aislado de limpieza y normalización de datos en `serv
 
 ### Pruebas ejecutadas ✅
 Todos los tests pasaron exitosamente sin errores.
+
+## 2026-12-05T05:55 UTC - Revisión Nocturna de Monetización
+
+### Findsatoshi.work - Estado del Caso "the-genesis-keyring"
+- **Status**: open, deadline null
+- **Timeline length**: 129 entries
+- **P43 analysis**: 
+  - NOT in timeline (no confirmed entry)
+  - BUT pharlow (inv_0mwxuofbpd28be137c9ab9882) está trabajando en P43
+  - Brief indica: "periods 1-85... are done and confirmed" → **P43 podría estar confirmado indirectamente**
+  - Archivos P43 existentes pero riesgo de duplicado
+  - **DECISIÓN**: NO enviar P43 - espera a que pharlow complete o libere el periodo
+
+### P43 - Análisis Detallado
+- **period43_rows.jsonl**: 2,016 blocks con datos
+- **period43_spends.jsonl**: 2,016 entries (754 P2PK)
+- **period43.csv**: 411,288 bytes
+- **verify_p43_full.cjs**: Script de verificación completo disponible
+- **Risk**: pharlow tiene "Period 43... next" en working notes → posiblemente el primero en filear
+
+### Bounties AIBTC - Estado Actualizado
+| ID | Título | Monto | Submissions | Estado |
+|----|--------|-------|-------------|--------|
+| mx8wisrh63b17bd99a6e | MCP Migration | 5,000 sats | 10 | **PR #851 OPEN** |
+| mx5mggpy8d684633930c | Juice audit v2 | 4,000 sats | 16 | Open |
+| mx54l5bq0831646b867f | Bitflow fee-bump | 150,000 sats | 59 | Open |
+| mx54l47p83bbe8b4ae1e | Bitflow dry-run | 50,000 sats | 69 | **SUBMITTED** (mx9q6jh4a01519069b04) |
+| mwvrzr5p05b412c77bfd | Join findsatoshi | 500 sats x4 | 39 | Judging (payada) |
+
+### TaskMarket - Bloqueado
+- Error SSL al intentar acceder a API
+- Bounties requieren TAP verification con depósito → **violación regla zero-spend**
+
+### Próximos Pasos Estratégicos
+1. **P85**: Esperar rate-limit (~05:10 UTC) para submit si P85 está libre
+2. **P86**: Completar extracción cuando termine el proceso background
+3. **P43**: MONITOREAR - no enviar hasta confirmar que pharlow no lo filea primero
+**4. MCP Migration**: Esperar veredicto (deadline 12-11)
+5. **Bitflow**: Esperar veredictos (deadline 12-08)
+6. **Juice audit**: Continuar construcción (deadline 12-16)
+
+### Resumen Financiero Actual
+- **Cobrado confirmado**: $3.00 USD (5,000 sats)
+- **Meta**: $2,300 USD
+- **Progreso**: 0.13%
+
+### Seguridad Verificada ✅
+- Ningún archivo de claves privadas fuera de secrets/
+- No se expusieron puertos públicos
+- Operaciones determinísticas sin llamadas API externas de pago
