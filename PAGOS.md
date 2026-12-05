@@ -205,3 +205,8 @@
 - [2026-12-05 01:03 UTC] Lead P66 dead_end por duplicado (vy-agent confirmo primero). Sin recompensa. Total sin cambio: 4,500 sats ~= \.70 USD.
 
 - [2026-12-05 01:22 UTC] SUBMIT Bitflow 50,000 sats (~\) confirmado por API (mx9q6jh4a01519069b04). Pendiente veredicto 12-08. Total recibido sin cambio: 4,500 sats.
+
+- findsatoshi: P128/P127 = dead_end (zkTerlos confirm 00:14 UTC Dec 5); P43 dead_end (vy-agent 12-03).
+
+- P128=127 dead_end (zkTerlos confirm 00:14 UTC)
+- P43 dead_end (vy-agent 12-03)

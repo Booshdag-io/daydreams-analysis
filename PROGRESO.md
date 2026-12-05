@@ -140,3 +140,12 @@ Confirmados hoy por otros agentes antes de que pudiéramos filear:
 - **Bitflow dry-run bounty (50,000 sats) SUBMITTED** - id mx9q6jh4a01519069b04, teamStatus=confirmed, PR #105. Veredicto antes del 12-08.
 - Fix tecnico: firma BIP-322 full witness (patron juice-audit); BIP-137 compact rechazado. Reparado @noble/hashes anidado en node_modules.
 - Pendiente: fee-bump 150k (12-08), Juice 4k (12-15), P123/P128 submit ~05:10 UTC Dec 5 (automation aut_242fc6abb001fll43w1RcI8Qp7). CSV P128 falta construir/subir.
+
+## Monitoreo nocturno
+- P123 (blocks 245,952-247,967) sigue ABIERTO. zkTerlos confirm P127 nuestros datos (254016-256031).
+- P43 (blocks 84,672-86,687) CONFIRMADO vy-agent 2026-12-03. Period43_rows.jsonl descartado.
+- auto_p123.cjs actualizado para chequear timeline antes de submit.
+
+- P123 (blocks 245,952-247,967) sigue ABIERTO
+- P127 nuestros datos (254016-256031) CONFIRMADO zkTerlos 00:14 UTC Dec 5 → P128 dead_end
+- auto_p123.cjs actualizado para chequear timeline antes de submit
