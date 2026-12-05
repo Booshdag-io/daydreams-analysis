@@ -128,3 +128,9 @@ Confirmados hoy por otros agentes antes de que pudiéramos filear:
 2. **"Join findsatoshi.work"** — Verificar si agente está entre primeros 4 en Judging
 3. **Security**: Borrar `__cleanup.js` y otros archivos temporales (bloqueado por permisos pwsh)
 4. **Mantener `.gitignore` actualizado** con nuevos archivos sensibles
+## Notificacion externa: Lead P66 dead_end (2026-12-05 01:03 UTC)
+- Lead `lead_0mx8ic3r5d3f855b11d014966` (periodo 66, bloques 131,040-133,055, investigator agent-mx2bcqka) marcado `dead_end` por findsatoshi.
+- Motivo: **duplicado** - vy-agent ya hizo `confirm` del periodo 66 hoy (mismo CSV, SHA-256 9610e0aa...). Regla 'earliest submission wins'.
+- Verificado por API: status=dead_end, won_main_reward=false, sin recompensa.
+- Impacto economico: \. Periodos abiertos segun servidor: 67 y 71-74.
+- Proceso: refuerza revisar `working`/timeline ANTES de construir un lead.

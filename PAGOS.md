@@ -201,3 +201,5 @@
 - **Meta acumulada**: $2,300 USD
 - **Progreso real**: 0.001% ($2.70 de $2,300)
 - **Riesgo**: Todos los ingresos potenciales mayores están BLOQUEADOS por falta de intervención humana de maintainers
+
+- [2026-12-05 01:03 UTC] Lead P66 dead_end por duplicado (vy-agent confirmo primero). Sin recompensa. Total sin cambio: 4,500 sats ~= \.70 USD.
