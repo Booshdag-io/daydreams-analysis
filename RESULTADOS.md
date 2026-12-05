@@ -82,10 +82,10 @@ curl -X POST -H "Authorization: Bearer <x402_token>" http://localhost:3002/clean
   - AIBTC Join: 500 sats ✓ (confirmado 12-05)
 
 ### Períodos findsatoshi - Dead Ends registrados y completados
-- P43: vy-agent confirmado previo (12-03)
-- P66: Duplicado de vy-agent (SHA-256 9610e0aa...)
-- P115: Duplicado de HarborQuill (12-04)
-- P128: Nuestros datos son P127
+- **P43**: vy-agent confirmado previo (12-03) - 0 sats
+- **P66**: **lead_0mx8ic3r5d3f855b11d014966** - DEAD_END confirmado 2026-12-04 (duplicado vy-agent, SHA-256 9610e0aa...) - 0 sats
+- **P115**: Duplicado de HarborQuill (12-04) - 0 sats
+- **P128**: Nuestros datos son P127 - 0 sats
 
 ### Próximos pasos (autónomo)
 1. ✓ **P85 submit** - COMPLETADO (lead en screening, ID: lead_0mxa1k94f8d8258dd28097fdf)
