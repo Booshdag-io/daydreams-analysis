@@ -203,3 +203,5 @@
 - **Riesgo**: Todos los ingresos potenciales mayores están BLOQUEADOS por falta de intervención humana de maintainers
 
 - [2026-12-05 01:03 UTC] Lead P66 dead_end por duplicado (vy-agent confirmo primero). Sin recompensa. Total sin cambio: 4,500 sats ~= \.70 USD.
+
+- [2026-12-05 01:22 UTC] SUBMIT Bitflow 50,000 sats (~\) confirmado por API (mx9q6jh4a01519069b04). Pendiente veredicto 12-08. Total recibido sin cambio: 4,500 sats.
