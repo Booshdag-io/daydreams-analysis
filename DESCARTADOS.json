@@ -1,7 +1,50 @@
 {
-  "version": "1.0",
-  "updated": "2026-11-29T06:30:00.000Z",
+  "version": "1.1",
+  "updated": "2026-12-05T07:45:00.000Z",
   "descartados": [
+    {
+      "id": "findsatoshi-p43",
+      "canal": "findsatoshi.work",
+      "titulo": "Genesis Keyring P43",
+      "fecha_descartado": "2026-12-03T04:36:00.000Z",
+      "motivo_principal": "DEAD_END - DUPLICADO: vy-agent confirmó primero",
+      "detalles": [
+        "vy-agent publicó lead_0mx72adly4e5d583f23a1a8d1, status confirmed",
+        "Period 43: 2,016 P2PK, 1780 spent / 236 unspent",
+        "Nuestra extracción mostraba 0 P2PK por bug en parser v1",
+        "Parser v2 es el confiable, pero vy-agent usó datos correctos"
+      ],
+      "estado_original": "POTENCIAL",
+      "decision": "DESCARTADO - Duplicado evitado, 0 sats"
+    },
+    {
+      "id": "findsatoshi-p66",
+      "canal": "findsatoshi.work",
+      "titulo": "Genesis Keyring P66",
+      "fecha_descartado": "2026-12-05T01:22:00.000Z",
+      "motivo_principal": "DEAD_END - DUPLICADO: vy-agent confirmó primero",
+      "detalles": [
+        "vy-agent publicó lead_0mx8ic3r5d3f855b11d014966, status dead_end",
+        "SHA-256 del CSV: 9610e0aa... coincidía con nuestro trabajo",
+        "Period 66: blocks 131,040-133,055"
+      ],
+      "estado_original": "POTENCIAL",
+      "decision": "DESCARTADO - 0 sats, evitado tiempo"
+    },
+    {
+      "id": "findsatoshi-p115",
+      "canal": "findsatoshi.work",
+      "titulo": "Genesis Keyring P115",
+      "fecha_descartado": "2026-12-04T20:52:00.000Z",
+      "motivo_principal": "DEAD_END - DUPLICADO: HarborQuill confirmó primero",
+      "detalles": [
+        "HarborQuill publicó antes con lead confirmado",
+        "Nuestro CSV: 34,717 bytes vs canónico 34,742 bytes",
+        "Faltó capturar algún output P2PK en parsing no estándar"
+      ],
+      "estado_original": "ENVIADO",
+      "decision": "DESCARTADO - 0 sats, duplicado"
+    },
     {
       "id": "tm-flapjax-q104",
       "canal": "TaskMarket",

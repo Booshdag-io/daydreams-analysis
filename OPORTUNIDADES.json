@@ -21,7 +21,7 @@
       ],
       "pago": "sBTC a wallet Stacks al merge/approval",
       "competencia": 10,
-      "notas": "PR #851 SUBMITTED 2026-12-05T05:09Z. 11 tests passing, 0 v1 endpoints remaining. Waiting verdict (deadline 12-11). Earliest PR wins."
+      "notas": "PR #851 SUBMITTED 2026-12-05T05:09Z. 11 tests passing, 0 v1 endpoints remaining. WAITING_VERDICT (deadline 12-11). Competencia: 10 otras submissions. Earliest PR wins con prioridad de timestamp."
     },
     {
       "id": "bitflow-fee-bump-verification",

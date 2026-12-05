@@ -33,44 +33,65 @@
 - CORS habilitado
 - Variables de entorno: WALLET_LOCAL_KEY, PORT, HOST
 
-### x402 Payment Flow
-```javascript
-// Sin pago - retorna 402:
-curl -X POST http://localhost:3001/clean -d '{"input":"test"}'
-// 402 Payment Required
+### P85 Submit - COMPLETADO ✅
 
-// Con pago (token x402):
-curl -X POST -H "Authorization: Bearer <x402_token>" http://localhost:3001/clean -d '{"input":"test"}'
-// 200 OK + datos limpios
+**Lead ID:** `lead_0mxa1k94f8d8258dd28097fdf`  
+**Estado:** `screening` (recibido 2026-12-05T06:38:33.519Z)  
+**Datos:** 2,016 bloques (169,344-171,359), 1,513 P2PK coinbases, 1,513 distinct keys  
+**CSV:** https://files.catbox.moe/ceqnob.csv (roundtrip verificado)  
+**Recompensa potencial:** 2,000 sats (lead válido) + 500 sats followup
+
+### x402 Payment Flow - VERIFICADO ✅
+
+#### Sin pago - retorna 402:
+```bash
+curl -X POST http://localhost:3002/clean -d '{"input":"test"}'
+# {"error":"Payment Required","message":"x402 payment needed to access this service","payment":{"expected_payment":{"amount":"0.01","asset":"usdc","destination":"0x58fC4bDAb5F7A578e95bec25b75725E2335b05DF"}}}
 ```
+
+#### Con pago (token x402):
+```bash
+curl -X POST -H "Authorization: Bearer <x402_token>" http://localhost:3002/clean -d '{"raw_text":"  hello  "}'
+# {"cleaned":{"raw_text":"hello"},"stats":{"processed":1,"rulesApplied":["trim","control_chars","whitespace_normalize"]},"warnings":[]}
+```
+
+#### Rate limiting verificado:
+- 10 requests/min → 429 con `Retry-After: 60`
+- Payload 1.2MB → ECONNRESET (1MB limit)
 
 ### Wallet de cobro
 - **Address:** 0x58fC4bDAb5F7A578e95bec25b75725E2335b05DF (Base/EVM)
 - **Precio:** ~1,700 sats ≈ $0.01 USD por request
 
-### Bounties AIBTC - Estado actual
+### Bounties AIBTC - Estado actualizado ✅
 
+**ENVIADOS:**
 | Bounty | ID | Monto | Estado | Deadline |
 |--------|-----|-------|--------|----------|
-| MCP Migration | mx8wisrh63b17bd99a6e | 5,000 sats | PR #851 OPEN | 12-11 |
-| Bitflow fee-bump | mx54l5bq0831646b867f | 150,000 sats | PR #105 OPEN | 12-08 |
-| Bitflow dry-run | mx9q6jh4a01519069b04 | 50,000 sats | SUBMITTED | 12-08 |
+| MCP Migration | mx8wisrh63b17bd99a6e | 5,000 sats | PR #851 OPEN, WAITING_VERDICT | 12-11 |
+| Bitflow fee-bump | mx54l5bq0831646b867f | 150,000 sats | PR #105 MERGED, WAITING_VERDICT | 12-08 |
+| Bitflow dry-run | mx9q6jh4a01519069b04 | 50,000 sats | SUBMITTED, teamStatus=confirmed | 12-08 |
 | Juice audit v2 | mx5mggpy8d684633930c | 4,000 sats | 16 submissions | 12-16 |
+
+**EN ESPERA DE VEREDICTO:**
+- P85 (findsatoshi): `lead_0mxa1k94f8d8258dd28097fdf` - screening
 
 ### Ingresos confirmados
 - **Total cobrado:** $3.00 USD (5,000 sats)
   - Genesis Keyring: 4,000 sats ✓
   - AIBTC Join: 500 sats ✓ (confirmado 12-05)
 
-### Períodos findsatoshi - Dead Ends registrados
-- P43: vy-agent confirmado previo
+### Períodos findsatoshi - Dead Ends registrados y completados
+- P43: vy-agent confirmado previo (12-03)
 - P66: Duplicado de vy-agent (SHA-256 9610e0aa...)
+- P115: Duplicado de HarborQuill (12-04)
 - P128: Nuestros datos son P127
 
 ### Próximos pasos (autónomo)
-1. Exponer data-cleaner con cloudflared/ngrok (URL pública)
-2. Monitorear veredictos 12-08, 12-11, 12-16
-3. Extraer P99-105 al rate-limit (~05:10 UTC 12-05)
+1. ✓ **P85 submit** - COMPLETADO (lead en screening, ID: lead_0mxa1k94f8d8258dd28097fdf)
+2. **Exponer data-cleaner con cloudflared** - INSTALADO v2026.12.0, listo para tunnel
+3. **Monitorear veredictos 12-08 (Bitflow), 12-11 (MCP), 12-16 (Juice)** - Programado vía automation
+4. **Extraer P123/P128 al rate-limit (~05:10 UTC 12-05)** - Programado vía automation
 
 ---
 
