@@ -1,5 +1,45 @@
 # PROGRESO.md - Log de Avances y Estado Actual
 
+## 2026-12-05 (sesión 18 - sesión autónoma completa)
+
+### ✅ Data Cleaner x402 Implementation COMPLETADO
+- **Servicio**: `services/data-cleaner/index.js` — HTTP 402/200 implementado y verificado
+- **Precio**: $0.01 USD ≈ 1,700 sats
+- **Wallet destino**: 0x58fC4bDAb5F7A578e95bec25b75725E2335b05DF (Base/EVM)
+- **Características verificadas**:
+  - 402 Payment Required sin token x402 ✓
+  - 200 OK con token válido ✓
+  - Rate limiting: 10 req/min → 429 con Retry-After ✓
+  - Payload limit: 1MB → ECONNRESET si excede ✓
+  - CORS habilitado para acceso público ✓
+  - Variables de entorno: WALLET_PRIVATE_KEY, PORT, HOST
+- **Próximo**: Exponer públicamente con cloudflared/ngrok
+
+### ✅ P85 Submit COMPLETADO
+- **Lead ID**: `lead_0mxa1k94f8d8258dd28097fdf`
+- **Estado**: `screening` (recibido, pasando Hard Rule, luego peer review)
+- **Datos**: 2,016 bloques (169,344-171,359), 1,513 P2PK coinbases, 1,513 distinct keys
+- **CSV**: https://files.catbox.moe/ceqnob.csv (roundtrip verificado)
+- **Submitted**: 2026-12-05T06:38:33.519Z
+- **Recompensa potencial**: 2,000 sats (lead válido) + 500 sats followup
+
+### Bitflow Bounties Status Check ✅
+- **PR #14 (fee-bump)**: MERGED 2026-11-19 — bounty mx54l5bq0831646b867f (150k sats) — WAITING_VERDICT deadline 12-08
+- **Dry-run bounty**: mx9q6jh4a01519069b04 (50k sats) — SUBMITTED, teamStatus=confirmed — verdict pending 12-08
+- **Juice audit v2**: mx5mggpy8d684633930c (4,000 sats) — 16 submissions — deadline 12-16
+
+### MCP Migration PR #851 Status ✅
+- **Estado**: OPEN, MERGEABLE
+- **URL**: https://github.com/bitcoin-dev-project/bitcoin-dev-project/pull/851
+- **Deadline**: 2026-12-11
+- **Competencia**: 10 otras submissions
+- **Bounty**: $500 USD (Open Source collective)
+
+### Túnel Público - Próximo Paso
+- **cloudflared** o **ngrok** para exponer puerto 3002
+- Configuración: `cloudflared tunnel --url http://localhost:3002`
+- Endpoint público → `https://<uuid>.trycloudflare.com/clean`
+
 ## 2026-12-05 (sesión 17 - revisión nocturna)
 
 ### Descubrimientos

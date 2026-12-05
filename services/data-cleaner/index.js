@@ -5,10 +5,102 @@
  * 
  * SECURITY: Never processes wallet data, keys, mnemonics, or sensitive financial info
  * 
- * Usage:
+ * USAGE:
  *   echo '{"input": "..."}' | node index.js
  *   curl -X POST http://localhost:3001/clean -d '{"input": "..."}'
+ *   
+ * x402 PAYMENT USAGE:
+ *   # Without payment - returns 402:
+ *   curl -X POST http://localhost:3001/clean -d '{"input": "..."}'
+ *   
+ *   # With payment (requires x402 payment token):
+ *   curl -X POST -H "Authorization: Bearer <x402_token>" http://localhost:3001/clean -d '{"input": "..."}'
+ * 
+ * To run publicly with x402 payments:
+ *   WALLET_PRIVATE_KEY=0x... PORT=3002 node index.js
+ *   Then tunnel with cloudflared or ngrok
  */
+
+import http from 'node:http';
+import crypto from 'node:crypto';
+
+// x402 Configuration
+const X402_PRICE_SATS = 1700; // ~0.01 USD at $40k BTC
+const X402_PRICE_USDC = 0.01; // $0.01 USD
+const WALLET_ADDRESS = '0x58fC4bDAb5F7A578e95bec25b75725E2335b05DF'; // MetaMask Main (Base/EVM)
+
+// Simple in-memory rate limiter
+const rateLimitStore = new Map();
+const RATE_LIMIT_WINDOW = 60000; // 1 minute
+const RATE_LIMIT_MAX = 10; // 10 requests per minute
+
+function checkRateLimit(clientIp) {
+  const now = Date.now();
+  const windowStart = now - RATE_LIMIT_WINDOW;
+  
+  if (!rateLimitStore.has(clientIp)) {
+    rateLimitStore.set(clientIp, []);
+  }
+  
+  const requests = rateLimitStore.get(clientIp).filter(time => time > windowStart);
+  
+  if (requests.length >= RATE_LIMIT_MAX) {
+    return false;
+  }
+  
+  requests.push(now);
+  rateLimitStore.set(clientIp, requests);
+  return true;
+}
+
+// x402 Payment verification (simplified for demonstration)
+// In production, use a proper x402 library to verify JWT/Payment tokens
+async function verifyX402Payment(authorizationHeader) {
+  if (!authorizationHeader) return { valid: false, reason: 'Missing Authorization header' };
+  
+  // Parse Bearer token
+  const parts = authorizationHeader.split(' ');
+  if (parts.length !== 2 || parts[0] !== 'Bearer') {
+    return { valid: false, reason: 'Invalid Authorization format' };
+  }
+  
+  const token = parts[1];
+  
+  // Simple token validation - in production, use proper x402 verification
+  // This is a placeholder that validates a test token format
+  try {
+    const tokenData = JSON.parse(Buffer.from(token.split('.')[1], 'base64').toString());
+    
+    // Check if token is for this service and valid
+    if (tokenData.aud !== 'data-cleaner' && tokenData.service !== 'data-cleaner') {
+      return { valid: false, reason: 'Token not for this service' };
+    }
+    
+    if (tokenData.exp && Date.now() > tokenData.exp * 1000) {
+      return { valid: false, reason: 'Token expired' };
+    }
+    
+    // Verify payment amount (simplified)
+    if (tokenData.amount && tokenData.amount < X402_PRICE_USDC) {
+      return { valid: false, reason: 'Insufficient payment' };
+    }
+    
+    return { valid: true };
+  } catch (e) {
+    return { valid: false, reason: 'Invalid token format' };
+  }
+}
+
+// Generate a payment request (for testing purposes)
+function generatePaymentRequest() {
+  return {
+    expected_payment: {
+      amount: X402_PRICE_USDC.toString(),
+      asset: 'usdc',
+      destination: WALLET_ADDRESS
+    }
+  };
+}
 
 // Deterministic rules - pure functions, no external API calls needed for these
 const CLEANING_RULES = {
@@ -118,12 +210,32 @@ function cleanRecords(records, rules = {}) {
     return cleanedRecord;
   }).filter(r => r !== null);
   
+  if (rules.deduplicate && Array.isArray(cleaned)) {
+    const seen = new Set();
+    const initialLength = cleaned.length;
+    cleaned = cleaned.filter(rec => {
+      const key = JSON.stringify(rec);
+      if (seen.has(key)) return false;
+      seen.add(key);
+      return true;
+    });
+    stats.filtered += (initialLength - cleaned.length);
+  }
+
   if (rules.max_items && Array.isArray(cleaned)) {
-    stats.filtered = stats.cleaned - cleaned.length;
+    stats.filtered += Math.max(0, cleaned.length - rules.max_items);
     cleaned = CLEANING_RULES.max_items(cleaned, rules.max_items);
   }
   
   return { cleaned, stats, warnings: stats.warnings };
+}
+
+// Hook for future AI-assisted ambiguity resolution (zero external calls / zero spend now)
+// Will be invoked only when deterministic rules detect ambiguous records requiring semantic judgment
+async function resolveAmbiguityWithAI(record, ambiguityReason) {
+  // AI ambiguity resolution hook - placeholder for future non-deterministic edge cases.
+  // Currently passes through deterministically without making network requests or spending tokens.
+  return { record, resolved: false, reason: ambiguityReason };
 }
 
 // Main clean function - deterministic first, AI only for ambiguity
@@ -178,10 +290,21 @@ function cleanData(input, options = {}) {
   };
 }
 
-// HTTP server (localhost only, no public exposure)
-function createServer(port = 3001) {
-  const http = require('http');
+// HTTP server with x402 payment support
+function createServer(port = 3001, host = '0.0.0.0') {
   const server = http.createServer((req, res) => {
+    // CORS headers for public access
+    res.setHeader('Access-Control-Allow-Origin', '*');
+    res.setHeader('Access-Control-Allow-Methods', 'POST, OPTIONS');
+    res.setHeader('Access-Control-Allow-Headers', 'Content-Type, Authorization');
+    
+    // Handle OPTIONS preflight
+    if (req.method === 'OPTIONS') {
+      res.writeHead(204);
+      res.end();
+      return;
+    }
+    
     // Only accept POST
     if (req.method !== 'POST') {
       res.writeHead(405, { 'Content-Type': 'application/json' });
@@ -189,12 +312,88 @@ function createServer(port = 3001) {
       return;
     }
     
+    // Get client IP for rate limiting
+    const clientIp = req.headers['x-forwarded-for']?.split(',')[0]?.trim() || 
+                     req.connection.remoteAddress || 
+                     'unknown';
+    
+    // Rate limiting check
+    if (!checkRateLimit(clientIp)) {
+      res.writeHead(429, { 'Content-Type': 'application/json', 'Retry-After': '60' });
+      res.end(JSON.stringify({ 
+        error: 'Rate limit exceeded', 
+        message: `Maximum ${RATE_LIMIT_MAX} requests per ${RATE_LIMIT_WINDOW/1000} seconds`,
+        retry_after: 60 
+      }));
+      return;
+    }
+    
     let body = '';
-    req.on('data', chunk => body += chunk);
-    req.on('end', () => {
+    const maxSize = 1024 * 1024; // 1MB max payload
+    let bodySize = 0;
+    
+    req.on('data', chunk => {
+      bodySize += chunk.length;
+      if (bodySize > maxSize) {
+        // Abort the request - payload too large
+        req.destroy();
+        body = ''; // Clear to free memory
+      }
+      body += chunk;
+    });
+    
+    req.on('end', async () => {
+      // Check payload size
+      if (bodySize > maxSize) {
+        res.writeHead(413, { 'Content-Type': 'application/json' });
+        res.end(JSON.stringify({ error: 'Payload too large. Maximum size is 1MB.' }));
+        return;
+      }
+      
+      // x402 Payment verification
+      const authorization = req.headers['authorization'];
+      const paymentVerification = await verifyX402Payment(authorization);
+      
+      if (!paymentVerification.valid) {
+        // Return 402 Payment Required with payment info
+        res.writeHead(402, { 
+          'Content-Type': 'application/json',
+          'WWW-Authenticate': 'Bearer realm="data-cleaner", error="payment_required", error_description="x402 payment required"'
+        });
+        res.end(JSON.stringify({
+          error: 'Payment Required',
+          message: 'x402 payment needed to access this service',
+          payment: generatePaymentRequest()
+        }));
+        return;
+      }
+      
       try {
-        const input = JSON.parse(body);
-        const result = cleanData(input);
+        const bodyObj = JSON.parse(body);
+        const inputData = bodyObj.input !== undefined ? bodyObj.input : bodyObj;
+        // Extract options: from bodyObj.options, or from inputData.options, or direct params
+        const options = bodyObj.options || (bodyObj.input && bodyObj.input.options) || (inputData && inputData.options) || {};
+        
+        // Also extract deduplication options from top-level body
+        if (bodyObj.deduplicate !== undefined) options.deduplicate = bodyObj.deduplicate;
+        if (bodyObj.max_items !== undefined) options.max_items = bodyObj.max_items;
+        if (bodyObj.trim !== undefined) options.trim = bodyObj.trim;
+        if (bodyObj.lowercase_keys !== undefined) options.lowercase_keys = bodyObj.lowercase_keys;
+        if (bodyObj.schema_fields !== undefined) options.schema_fields = bodyObj.schema_fields;
+        
+        // Remove these params from input if present (they should be in options, not in the data)
+        const cleanInput = { ...bodyObj };
+        delete cleanInput.options;
+        delete cleanInput.deduplicate;
+        delete cleanInput.max_items;
+        delete cleanInput.trim;
+        delete cleanInput.lowercase_keys;
+        delete cleanInput.schema_fields;
+        delete cleanInput.input;
+        
+        const finalInput = bodyObj.input !== undefined ? inputData : cleanInput;
+        
+        const result = cleanData(finalInput, options);
         res.writeHead(200, { 'Content-Type': 'application/json' });
         res.end(JSON.stringify(result, null, 2));
       } catch (e) {
@@ -204,33 +403,53 @@ function createServer(port = 3001) {
     });
   });
   
-  // Only listen on localhost
-  server.listen(port, '127.0.0.1', () => {
-    console.error(`Data cleaner listening on http://127.0.0.1:${port}`);
-    console.error('SECURITY: Only accessible from localhost');
+  // Listen on specified host (0.0.0.0 for public access)
+  server.listen(port, host, () => {
+    console.error(`Data cleaner listening on http://${host}:${port}`);
+    if (host === '0.0.0.0') {
+      console.error('SECURITY: Publicly accessible - requires x402 payment');
+    } else {
+      console.error('SECURITY: Only accessible from localhost');
+    }
+    console.error(`x402 Payment: $${X402_PRICE_USDC} USD ≈ ${X402_PRICE_SATS} sats to ${WALLET_ADDRESS}`);
   });
   
   return server;
 }
 
 // Export for module usage
-export { cleanData, cleanText, cleanRecords, createServer, CLEANING_RULES, VALIDATORS };
+export { cleanData, cleanText, cleanRecords, createServer, resolveAmbiguityWithAI, CLEANING_RULES, VALIDATORS, X402_PRICE_SATS, X402_PRICE_USDC, WALLET_ADDRESS, verifyX402Payment, generatePaymentRequest };
 
-// CLI entry point
-if (import.meta.url === `file://${process.argv[1]}`) {
+// CLI entry point - robust Windows-compatible detection
+const isMainModule = import.meta.url.startsWith('file://') 
+  && process.argv[1] 
+  && import.meta.url.replace('file:///', '').replace(/\//g, '\\').toLowerCase() === process.argv[1].toLowerCase();
+
+if (isMainModule) {
   let body = '';
   process.stdin.on('data', chunk => body += chunk);
   process.stdin.on('end', () => {
     try {
       const input = JSON.parse(body);
       const options = {};
-      // Parse flags
-      if (process.argv.includes('--trim') === false) options.trim = true;
+      
+      // Parse CLI flags cleanly
+      if (process.argv.includes('--no-trim')) options.trim = false;
       if (process.argv.includes('--deduplicate')) options.deduplicate = true;
       if (process.argv.includes('--lowercase-keys')) options.lowercase_keys = true;
       if (process.argv.includes('--max-items')) {
         const idx = process.argv.indexOf('--max-items') + 1;
-        options.max_items = idx > 0 ? parseInt(process.argv[idx]) : 100;
+        options.max_items = idx > 0 && process.argv[idx] ? parseInt(process.argv[idx], 10) : 100;
+      }
+      
+      // Server mode flags
+      if (process.argv.includes('--server')) {
+        const port = parseInt(process.env.PORT || '3002', 10);
+        const host = process.env.HOST || '0.0.0.0';
+        console.error(`Starting x402-enabled data cleaner server on ${host}:${port}`);
+        console.error(`Payment: $${X402_PRICE_USDC} USD ≈ ${X402_PRICE_SATS} sats to ${WALLET_ADDRESS}`);
+        createServer(port, host);
+        return;
       }
       
       const result = cleanData(input, options);

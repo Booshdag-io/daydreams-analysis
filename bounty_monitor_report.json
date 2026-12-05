@@ -1,0 +1,39 @@
+{
+  "timestamp": "2026-12-05T06:45:13.554Z",
+  "bounties": [
+    {
+      "id": "mx8wisrh63b17bd99a6e",
+      "name": "MCP Migration",
+      "amount": 5000,
+      "deadline": "2026-12-11T17:00:00Z",
+      "api_status": "api_error",
+      "estimated_usd": "3.00"
+    },
+    {
+      "id": "mx54l5bq0831646b867f",
+      "name": "Bitflow fee-bump",
+      "amount": 150000,
+      "deadline": "2026-12-08T23:59:00Z",
+      "api_status": "api_error",
+      "estimated_usd": "90.00"
+    },
+    {
+      "id": "mx9q6jh4a01519069b04",
+      "name": "Bitflow dry-run",
+      "amount": 50000,
+      "deadline": "2026-12-08T23:59:00Z",
+      "api_status": "api_error",
+      "estimated_usd": "30.00"
+    },
+    {
+      "id": "mx5mggpy8d684633930c",
+      "name": "Juice audit v2",
+      "amount": 4000,
+      "deadline": "2026-12-16T00:00:00Z",
+      "api_status": "api_error",
+      "estimated_usd": "2.40"
+    }
+  ],
+  "total_estimated": "125.40",
+  "wallet": "0x58fC4bDAb5F7A578e95bec25b75725E2335b05DF"
+}
