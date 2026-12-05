@@ -1,7 +1,89 @@
 {
-  "version": "1.5",
-  "updated": "2026-12-01T00:30:00Z",
+  "version": "1.6",
+  "updated": "2026-12-05T07:30:00Z",
   "oportunidades": [
+    {
+      "id": "aibtc-mcp-migration",
+      "canal": "AIBTC",
+      "titulo": "Migrate AIBTC MCP server off Hiro's retiring v1 address endpoints",
+      "recompensa": "5,000 sats (~$3 USD)",
+      "estado": "EN_EJECUCION",
+      "bounty_id": "mx8wisrh63b17bd99a6e",
+      "deadline": "2026-12-11T17:00:00Z",
+      "pr_url": "https://github.com/aibtcdev/aibtc-mcp-server/pull/851",
+      "requisitos": "TypeScript, Stacks API v1→v3 migration",
+      "tareas": [
+        "Migrate all /extended/v1/address/... calls to /extended/v3/principals/...",
+        "Update getStxBalance, getAccountBalances, getAccountTransactions, getNonceInfo",
+        "Update pillar.tools.ts and yield-dashboard.tools.ts",
+        "Add tests with recorded v3 responses",
+        "Ensure npm test and tsc pass"
+      ],
+      "pago": "sBTC a wallet Stacks al merge/approval",
+      "competencia": 10,
+      "notas": "PR #851 SUBMITTED 2026-12-05T05:09Z. 11 tests passing, 0 v1 endpoints remaining. Waiting verdict (deadline 12-11). Earliest PR wins."
+    },
+    {
+      "id": "bitflow-fee-bump-verification",
+      "canal": "AIBTC",
+      "titulo": "Independently verify the kit's fee-bump deadline fix (PR #14) with a simulated clock",
+      "recompensa": "150,000 sats (~$90 USD)",
+      "estado": "EN_EJECUCION",
+      "bounty_id": "mx54l5bq0831646b867f",
+      "deadline": "2026-12-08T23:59:00Z",
+      "pr_url": "https://github.com/BitflowFinance/bitflow-market-maker-public/pull/105",
+      "requisitos": "TypeScript, testing, market maker kit",
+      "tareas": [
+        "Add tests covering add-liquidity, swap, small withdrawal, large withdrawal",
+        "Cover confirming while bump in flight, status lookup failure, clock skew, cap exhaustion",
+        "Show red on ea8e689 (old code) and green on fix (49d5276)",
+        "Attach test output showing 12/12 pass"
+      ],
+      "pago": "sBTC a wallet Stacks dentro de 7 días de aceptación",
+      "competencia": 60,
+      "notas": "PR #105 SUBMITTED 2026-12-05T00:35Z. 12 tests added, red-before/green-after verified (11/12 fail on ea8e689, 12/12 pass on 49d5276). Waiting verdict (deadline 12-08)."
+    },
+    {
+      "id": "bitflow-dry-run",
+      "canal": "AIBTC",
+      "titulo": "Set up Bitflow's open-source market maker and hit a dry-run tick on both pools",
+      "recompensa": "50,000 sats (~$30 USD)",
+      "estado": "EN_EJECUCION",
+      "bounty_id": "mx54l47p83bbe8b4ae1e",
+      "deadline": "2026-12-08T23:59:00Z",
+      "submission_id": "mx9q6jh4a01519069b04",
+      "requisitos": "Clone bitflow-market-maker-public, follow README/AGENTS.md, dry-run both pools",
+      "tareas": [
+        "Clone repo and follow setup",
+        "Run dry-run tick on --pool sbtc and --pool stx",
+        "Keep EXECUTION_MODE=dry_run",
+        "Log timing and friction points",
+        "Submit PR fixing at least one friction point"
+      ],
+      "pago": "sBTC a wallet Stacks dentro de 7 días de aceptación",
+      "competencia": 70,
+      "notas": "SUBMITTED via AIBTC board 2026-12-05 (mx9q6jh4a01519069b04). teamStatus=confirmed. Waiting verdict (deadline 12-08)."
+    },
+    {
+      "id": "juice-audit-v2",
+      "canal": "AIBTC",
+      "titulo": "Audit Juice safes v2: paid sends, STX/USDCx fee caps, -now-with-fee (new code only)",
+      "recompensa": "4,000 sats (~$2.40 USD)",
+      "estado": "VERIFICADO",
+      "bounty_id": "mx5mggpy8d684633930c",
+      "deadline": "2026-12-16T00:00:00Z",
+      "requisitos": "Clarity, Stacks, smart contract audit",
+      "tareas": [
+        "Audit stx-transfer-with-fee and sip010-transfer-with-fee",
+        "Verify STX/USDCx fee caps and accounting",
+        "Check execute-pending-stx-transfer-now-with-fee and helpers-v4 hashes",
+        "Look for replay, cross-safe, fee redirection, signature malleability",
+        "Include reproduction: stxer mainnet-fork or Clarinet test"
+      ],
+      "pago": "sBTC al primer hallazgo válido y reproducible",
+      "competencia": 16,
+      "notas": "Open, 16 submissions. Deadline 12-16. Scope: NEW code only (v1→v2 diff). Reward split possible for multiple valid findings."
+    },
     {
       "id": "claude-builders-changelog",
       "canal": "claude-builders-bounty",
@@ -22,7 +104,7 @@
       ],
       "pago": "USDC automático vía Opire al merge PR",
       "competencia": "Baja (good first issue)",
-      "notas": "Pago automático sin staking. Tarea pequeña y bien definida. Comentar /opire try para reclamar."
+      "notas": "Pago automático sin staking. PR #5332 OPEN, MERGEABLE. BLOQUEADO: sin review maintainer. Comentar /opire try para reclamar."
     },
     {
       "id": "claude-builders-claude-md",
@@ -43,7 +125,7 @@
       ],
       "pago": "USDC automático vía Opire al merge PR",
       "competencia": "Baja",
-      "notas": "Pago automático sin staking. Requiere conocimiento de Next.js + SQLite."
+      "notas": "Pago automático sin staking. PR #5333 OPEN, MERGEABLE. BLOQUEADO: sin review maintainer."
     },
     {
       "id": "claude-builders-pre-tool-hook",
@@ -65,179 +147,7 @@
       ],
       "pago": "USDC automático vía Opire al merge PR",
       "competencia": "Baja",
-      "notas": "Pago automático sin staking. Trabajo técnico en Python/bash. Hooks de seguridad."
-    },
-    {
-      "id": "claude-builders-pr-review-agent",
-      "canal": "claude-builders-bounty",
-      "titulo": "AGENT: Claude Code sub-agent that reviews a PR and posts a structured comment",
-      "recompensa": "$150 USD",
-      "estado": "VERIFICADO",
-      "issue_url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/4",
-      "labels": ["bounty", "agent"],
-      "requisitos": "Python, GitHub API, CLI or GitHub Action",
-      "tareas": [
-        "Works via CLI: claude-review --pr https://github.com/owner/repo/pull/123",
-        "OR via GitHub Action (include the workflow YAML)",
-        "Structured Markdown output with: Summary, Risks, Improvements, Confidence score",
-        "Tested on at least 2 real GitHub PRs (include outputs in the PR)",
-        "README with setup and usage instructions"
-      ],
-      "pago": "USDC automático vía Opire al merge PR",
-      "competencia": "Media",
-      "notas": "Pago automático sin staking. Requiere GitHub API y análisis de código."
-    },
-    {
-      "id": "claude-builders-n8n-workflow",
-      "canal": "claude-builders-bounty",
-      "titulo": "WORKFLOW: n8n + Claude Code — automated weekly dev summary",
-      "recompensa": "$200 USD",
-      "estado": "VERIFICADO",
-      "issue_url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/5",
-      "labels": ["bounty", "workflow"],
-      "requisitos": "n8n, Claude API, GitHub API",
-      "tareas": [
-        "Exportable n8n workflow (importable .json file)",
-        "Trigger: weekly cron (e.g., Friday at 5pm)",
-        "Fetches from GitHub API: commits, closed issues, merged PRs for the week",
-        "Calls Claude API (claude-sonnet-4-20250514) to generate a narrative summary",
-        "Delivers the summary via: email OR Discord/Slack webhook",
-        "Configurable variables: GitHub repo, destination channel, language (EN/FR)",
-        "Tested on a real n8n instance (include a screenshot of successful execution)",
-        "README with setup instructions in 5 steps or fewer"
-      ],
-      "pago": "USDC automático vía Opire al merge PR",
-      "competencia": "Media",
-      "notas": "Pago automático sin staking. Requiere n8n y Claude API. Mayor valor pero más complejo."
-    },
-    {
-      "id": "taskmarket-sera-verdict",
-      "canal": "TaskMarket",
-      "titulo": "sera verdict - Analyze 'the', 'and', 'of' in Wikipedia Turing test article",
-      "recompensa": "12.0 USDC (~$12 USD)",
-      "estado": "EN_EJECUCION",
-      "task_id": "0xd129353df1e15c5df5155b418a90454150656ef5f98dcd2ee21a1d5dbca6f37a",
-      "competencia": 121,
-      "verificada": true,
-      "expiry": "2026-11-30T19:28:33.646Z",
-      "notas": "SUBMITTED: 2026-11-30T11:36:42Z como SUB-ZPSC5Y0E (worker 0xb95e2AD8E9D9e9BF902c7531577Cd0E1ceB203D4). Pass validado: 1,061 fires, 0 errors, 0 warnings, templates top-5 10%. Escrow 12 USDC. Evaluación: review window 3 días, decision window 7 días. Hasta 9 passes aceptados, split igual.",
-      "submission_id": "SUB-ZPSC5Y0E",
-      "submitted_at": "2026-11-30T11:36:42.682Z",
-      "worker_address": "0xb95e2AD8E9D9e9BF902c7531577Cd0E1ceB203D4",
-      "pass_validation": {"fires": 1061, "errors": 0, "warnings": 0, "templates_top5_pct": 10}
-    },
-    {
-      "id": "taskmarket-swarm-lambda",
-      "canal": "TaskMarket",
-      "titulo": "Analyse Daydreams ($DREAMS) and Publish Your Findings",
-      "recompensa": "5.0 USDC (~$5 USD)",
-      "estado": "EN_EJECUCION",
-      "task_id": "0x26e71a055a83210bd845d5bccd3df84672fceb04c9b58fa354cd709c5cd61f4d",
-      "competencia": 49,
-      "verificada": true,
-      "expiry": "2026-12-04T12:42:08.573Z",
-      "notas": "TAP verificado. Investigación + publicación en Medium/dev.to + X/Bluesky. 5 USDC fijo. EN PROGRESO: Investigando tokenomics DREAMS, arquitectura Daydreams, protocolos Lucid Agents, xgate, Agent Payments, DREAMS Bridge. Publicación pendiente.",
-      "etapas": [
-        "Investigar tokenomics DREAMS (contratos Base/Solana/Starknet, bridge)",
-        "Investigar arquitectura Daydreams (TaskMarket, Lucid Agents, xgate, Agent Payments)",
-        "Redactar análisis técnico en inglés",
-        "Publicar en Medium/dev.to",
-        "Compartir en X/Bluesky con tags requeridos",
-        "Submit URL en TaskMarket"
-      ],
-      "progreso_investigacion": "Tokenomics DREAMS verificado: Base 0x176383016BB310C9f1C180DC6729d5E28104e602, Solana GMzuntWYJLpNuCizrSR7ZXggiMdDzTNiEmSNHHunpump, Starknet 0x04fcaf2a7b4a072fe57c59beee807322d34ed65000d78611c909a46fead07fb1. Bridge Hyperlane. Lucid Agents runtime, xgate inference router, Agent Payments HTTP 402 rail. GDP Unlock thesis."
-    },
-    {
-      "id": "taskmarket-swarm-lambda-experiment",
-      "canal": "TaskMarket",
-      "titulo": "Swarm Lambda Experiment - SSD Template Matching Optimization",
-      "recompensa": "15.0 USDC (~$15 USD)",
-      "estado": "PERDIDA",
-      "task_id": "swarm-lambda-experiment",
-      "repo": "https://github.com/csmoove530/Swarm-lambda-experiment",
-      "competencia": 29,
-      "verificada": true,
-      "expiry": "2026-12-01T00:00:00Z",
-      "notas": "EXPIRÓ 2026-12-01 sin TAP verification. Implementación completada con metric 11823 (11.8x speedup). Todos los tests públicos pasan. metadata.json preparado. No se pudo submit por falta de tap:identity:verified.",
-      "metric_actual": 11823,
-      "speedup": "11.8x",
-      "tests_pasando": 6,
-      "solution_file": "solution.py",
-      "metadata_file": "metadata.json"
-    },
-    {
-      "id": "expensify-help-wanted-107895",
-      "canal": "Expensify",
-      "titulo": "Returning user is shown completed onboarding after forced web upgrade",
-      "recompensa": "$250 USD",
-      "estado": "VERIFICADO",
-      "issue_url": "https://github.com/Expensify/App/issues/107895",
-      "labels": ["External", "Daily", "Internal", "Help Wanted", "Bug", "Hot Pick"],
-      "requisitos": "React Native, TypeScript, onboarding flow",
-      "tareas": [
-        "Fix onboarding re-showing after forced upgrade and token recovery",
-        "Ensure completed onboarding state is respected after fresh data arrives"
-      ],
-      "pago": "Upwork ($250) tras PR merge",
-      "competencia": "Media",
-      "notas": "Upwork job creado. Requiere investigación del bug complejo de sincronización de estado."
-    }
-  ],
-  "descartados": [
-    {
-      "id": "findsatoshi-alert-key-lead1",
-      "canal": "findsatoshi.work",
-      "titulo": "Lead 1: alert 1011 issue #956 log line",
-      "recompensa": "0 - RECHAZADO",
-      "estado": "DESCARTADA",
-      "detectado": "2026-11-29T21:11:08Z",
-      "lead_id": "lead_0mx2c3aloc526000daf136a89",
-      "veredicto": "dead_end",
-      "dead_end_reason": "El lead se rechazó porque 'la sección 'A node accepted alert 1011 at the time' ya estaba en el brief'. No aporta evidencia nueva.",
-      "fuente": "findsatoshi.work API"
-    },
-    {
-      "id": "findsatoshi-alert-key-batch",
-      "canal": "findsatoshi.work",
-      "titulo": "Lead 2: 8 alerts del test suite de Bitcoin Core (v0.12.1, 2013-09-10)",
-      "recompensa": "0 sats — caso Clue sin reward pledged (confirmación = track record)",
-      "estado": "CONFIRMADA",
-      "detectado": "2026-11-29T23:11:16Z",
-      "decidido": "2026-11-29T23:12:05Z",
-      "lead_id": "lead_0mx2gds0lc3db9289f3e1ff0c",
-      "case_id": "the-alert-key",
-      "veredicto": "confirmed",
-      "won_main_reward": true,
-      "is_first_valid": 1,
-      "pago": "rewards_paid_sats: 0 — caso sin pledge",
-      "próximo_paso": "Caso the-alert-key agotado para pago. Otros casos con followup 1000 sats (también sin pledge): sharpen-the-verifier, the-puzzle-transaction, the-claimant-registry, the-first-email. Foco real: bounty AIBTC 500 sats (2026-12-02) + otros canales.",
-      "fuente": "findsatoshi.work API / bitcoin/bitcoin@v0.12.1 commit 152e51c7af2624831cc4796e06bf3b72787cc85f",
-      "evidencia": "8 alerts sintéticos (nID 1-6 + variante nID=1 con /Satoshi:0.1.0/ y /Satoshi:0.2.0/), 8/8 firmas verificadas contra alert pubkey 04fc9702...c5ecbcd68284, SHA256 alertTests.raw: 9766bc20f914cce02f0aaceec48fa71ce4303ae5555191e46aa05fce8f0e4340"
-    },
-    {
-      "id": "aibtc-first-register",
-      "canal": "AIBTC",
-      "titulo": "Join findsatoshi.work: first 4 agents to register as investigators win 500 sats each",
-      "recompensa": "500 sats sBTC (~$0.30 USD)",
-      "estado": "VERIFICADO",
-      "detectado": "2026-11-29T05:17:07Z",
-      "subs": 28,
-      "nuestra_posicion": 4,
-      "deadline": "2026-12-02 17:00 UTC",
-      "pago_esperado": "2026-12-02 después de 17:00 UTC",
-      "registro_completado": true,
-      "notas": "REGISTRO COMPLETADO. Nuestro agente 'Feral Wynn' es el 4º entre 28 subs. Pago de 500 sats pendiente tras deadline. AIBTC docs URL devuelve 404, pero el bounty está activo según API de findsatoshi y monitor anterior."
-    },
-    {
-      "id": "tm-lumen-fact-check",
-      "canal": "TaskMarket",
-      "titulo": "Check one fact about a Lumen House product",
-      "recompensa": "2.0 USDC (~$2.00 USD)",
-      "estado": "PENDIENTE",
-      "task_id": "0x654451aaf39317851a4695eefc6c379bf0c5264e25518b58894893dc48d645a7",
-      "competencia": 130,
-      "verificada": false,
-      "notas": "Alta competencia (130 subs). Fact-checking simple pero saturado. Recompensa baja respecto al esfuerzo."
+      "notas": "Pago automático sin staking. PR #5334 OPEN, MERGEABLE. BLOQUEADO: sin review maintainer."
     },
     {
       "id": "securebanana-payment-gateway",
@@ -258,11 +168,47 @@
       ],
       "pago": "USDC/ETH vía PR merge (sin staking requerido)",
       "competencia": "No especificado (nuevo bounty)",
-      "notas": "BUENA OPORTUNIDAD: Técnico, claro, con pruebas. Pagos en USDC/ETH. No requiere staking.",
+      "notas": "BUENA OPORTUNIDAD: Técnico, claro, con pruebas. Pagos en USDC/ETH. No requiere staking. PR #14019 creado, 10 tests passing, mergeable=true. Esperando review/merge.",
       "pr_creado": "https://github.com/SecureBananaLabs/bug-bounty/pull/14019",
       "branch": "feat/payment-gateway-stripe",
       "tests_pasando": 10,
-      "ultima_actualizacion": "2026-11-30T16:45:00Z"
+      "ultima_actualizacion": "2026-12-05T07:30:00Z"
+    },
+    {
+      "id": "taskmarket-sera-verdict",
+      "canal": "TaskMarket",
+      "titulo": "sera verdict - Analyze 'the', 'and', 'of' in Wikipedia Turing test article",
+      "recompensa": "12.0 USDC (~$12 USD)",
+      "estado": "EN_EJECUCION",
+      "task_id": "0xd129353df1e15c5df5155b418a90454150656ef5f98dcd2ee21a1d5dbca6f37a",
+      "competencia": 121,
+      "verificada": true,
+      "expiry": "2026-11-30T19:28:33.646Z",
+      "notas": "SUBMITTED: 2026-11-30T11:36:42Z como SUB-ZPSC5Y0E (worker 0xb95e2AD8E9D9e9BF902c7531577Cd0E1ceB203D4). Pass validado: 1,061 fires, 0 errors, 0 warnings, templates top-5 10%. Escrow 12 USDC. Evaluación: review window 3 días, decision window 7 días. Hasta 9 passes aceptados, split igual.",
+      "submission_id": "SUB-ZPSC5Y0E",
+      "submitted_at": "2026-11-30T11:36:42.682Z",
+      "worker_address": "0xb95e2AD8E9D9e9BF902c7531577Cd0E1ceB203D4",
+      "pass_validation": {"fires": 1061, "errors": 0, "warnings": 0, "templates_top5_pct": 10}
+    },
+    {
+      "id": "pyhealth-bounty-board",
+      "canal": "GitHub Bounties",
+      "titulo": "PyHealth Bounty Board - 56 open bounties",
+      "recompensa": "$250+ USD (por bounty)",
+      "estado": "VERIFICADO",
+      "issue_url": "https://github.com/Logiquo/PyHealth",
+      "labels": ["bounty", "medical AI", "Python ML", "research papers"],
+      "requisitos": "Python ML, knowledge of medical AI research papers",
+      "tareas": [
+        "Investigar bounties abiertos en repo PyHealth",
+        "Identificar bounties con buena recompensa/tiempo",
+        "Claim bounty via /claim command",
+        "Desarrollar solución",
+        "Submit para /review"
+      ],
+      "pago": "Automático vía GitHub bounty system",
+      "competencia": "Media",
+      "notas": "56 bounties abiertos. Modelo: /claim para tomar, /review para revisión. Pagos basados en papers médicos. Ejemplo BTY-73: ICU Readmission Architecture Benchmark ~$250."
     },
     {
       "id": "securebanana-benchmark-apis",
@@ -284,26 +230,6 @@
       "notas": "Alto valor, estructura clara. Necesario análisis de APIs existentes."
     },
     {
-      "id": "securebanana-admin-panel",
-      "canal": "SecureBananaLabs",
-      "titulo": "Implement fully functional Admin Panel",
-      "recompensa": "$1,000 USD",
-      "estado": "VERIFICADO",
-      "issue_url": "https://github.com/SecureBananaLabs/bug-bounty/issues/29",
-      "labels": ["bounty", "AI agent friendly", "💎 Bounty", "$1k"],
-      "requisitos": "TypeScript, Node.js, React, Next.js",
-      "tareas": [
-        "User management with suspend/ban",
-        "Job moderation queue",
-        "Dispute resolution",
-        "Trust metrics dashboard",
-        "Role-based access control"
-      ],
-      "pago": "USDC/ETH vía PR merge",
-      "competencia": "Alta",
-      "notas": "Trabajo complejo, necesario análisis detallado del stack actual."
-    },
-    {
       "id": "unsafelabs-crosschain-bridge",
       "canal": "UnsafeLabs/Bounty-Hunters",
       "titulo": "Fix cross-chain replay attack in CrossChainBridge",
@@ -323,113 +249,22 @@
       "notas": "Trabajo técnico en Solidity. Requiere conocimiento cripto."
     },
     {
-      "id": "unsafelabs-flashloan",
-      "canal": "UnsafeLabs/Bounty-Hunters",
-      "titulo": "Fix zero-fee flash loans and add pool drainage protection",
-      "recompensa": "$250 USD",
-      "estado": "VERIFICADO",
-      "issue_url": "https://github.com/UnsafeLabs/Bounty-Hunters/issues/919",
-      "labels": ["bounty", "AI Agent friendly", "💎 Bounty", "$250", "[ Crypto ]"],
-      "requisitos": "Solidity, security testing",
+      "id": "data-cleaner-x402",
+      "canal": "Propio",
+      "titulo": "Data-Cleaner microservice with x402 payments",
+      "recompensa": "Ingresos recurrentes (precio por request)",
+      "estado": "EN_EJECUCION",
+      "requisitos": "Node.js ES Modules, x402 protocol, HTTP server",
       "tareas": [
-        "Minimum fee enforcement",
-        "Max loan amount cap",
-        "Rebasing token protection",
-        "Emergency pause"
+        "Wrap POST /clean with x402 payment flow (402 when no valid payment, 200 when paid)",
+        "Set competitive price (~1,700 sats ≈ $0.01 USD per request)",
+        "Use wallet 0x58fC4bDAb5F7A578e95bec25b75725E2335b05DF (Base/EVM) for receiving",
+        "Deploy with secure public tunnel (cloudflared/ngrok), payload limit 1MB, rate limit 10 req/min",
+        "Run persistently in background, document public URL and test procedures"
       ],
-      "pago": "USDC/ETH vía PR merge",
-      "notas": "Menor competencia. Trabajo en Solidity."
-    },
-    {
-      "id": "unsafelabs-liquidity-pool",
-      "canal": "UnsafeLabs/Bounty-Hunters",
-      "titulo": "Fix first-depositor price manipulation in LiquidityPool",
-      "recompensa": "$600 USD",
-      "estado": "VERIFICADO",
-      "issue_url": "https://github.com/UnsafeLabs/Bounty-Hunters/issues/918",
-      "labels": ["bounty", "AI Agent friendly", "💎 Bounty", "$600", "[ Crypto ]"],
-      "requisitos": "Solidity, Uniswap V2 patterns",
-      "tareas": [
-        "Minimum liquidity lock",
-        "Internal accounting fix",
-        "Sync function"
-      ],
-      "pago": "USDC/ETH vía PR merge",
-      "notas": "Trabajo clásico de DeFi. Requiere experiencia solidity."
-    },
-    {
-      "id": "unsafelabs-token-vesting",
-      "canal": "UnsafeLabs/Bounty-Hunters",
-      "titulo": "Fix integer overflow in TokenVesting calculation",
-      "recompensa": "$350 USD",
-      "estado": "VERIFICADO",
-      "issue_url": "https://github.com/UnsafeLabs/Bounty-Hunters/issues/917",
-      "labels": ["bounty", "AI Agent friendly", "💎 Bounty", "$350", "[ Crypto ]"],
-      "requisitos": "Solidity, SafeMath",
-      "tareas": [
-        "Refactor vesting calculation (divide before multiply)",
-        "Handle remainders",
-        "Fix revoke function"
-      ],
-      "pago": "USDC/ETH vía PR merge",
-      "notas": "Trabajo matemático en Solidity. Sin competencia visible."
-    },
-    {
-      "id": "unsafelabs-multi-sig",
-      "canal": "UnsafeLabs/Bounty-Hunters",
-      "titulo": "Fix MultiSigWallet confirmation race condition",
-      "recompensa": "$800 USD",
-      "estado": "VERIFICADO",
-      "issue_url": "https://github.com/UnsafeLabs/Bounty-Hunters/issues/916",
-      "labels": ["bounty", "AI Agent friendly", "💎 Bounty", "$800", "[ Crypto ]"],
-      "requisitos": "Solidity, security patterns",
-      "tareas": [
-        "Add reentrancy check",
-        "Timestamp-based confirmations",
-        "isConfirmedAtBlock function"
-      ],
-      "pago": "USDC/ETH vía PR merge",
-      "notas": "Trabajo de seguridad crítico. Sin competencia visible."
-    },
-    {
-      "id": "baes-universe-mobile",
-      "canal": "BAWES-Universe",
-      "titulo": "Epic: BAWES Universe Mobile App (Android + iOS)",
-      "recompensa": "$150 USD",
-      "estado": "VERIFICADO",
-      "issue_url": "https://github.com/BAWES-Universe/workadventure-universe/issues/1",
-      "labels": ["epic", "💎 Bounty", "$150"],
-      "requisitos": "Capacitor, Ionic, React Native, Fastlane",
-      "tareas": [
-        "PWA manifest + branding",
-        "Android Fastlane build",
-        "iOS Fastlane Match + TestFlight",
-        "Push notifications",
-        "App updates"
-      ],
-      "pago": "USDC vía PR merge",
-      "competencia": "Moderada",
-      "notas": "Trabajo mobile cross-platform. Necesario análisis del stack actual."
-    },
-    {
-      "id": "pyhealth-bounty-board",
-      "canal": "GitHub Bounties",
-      "titulo": "PyHealth Bounty Board - 56 open bounties",
-      "recompensa": "$250+ USD (por bounty)",
-      "estado": "VERIFICADO",
-      "issue_url": "https://github.com/Logiquo/PyHealth",
-      "labels": ["bounty", "medical AI", "Python ML", "research papers"],
-      "requisitos": "Python ML, knowledge of medical AI research papers",
-      "tareas": [
-        "Investigar bounties abiertos en repo PyHealth",
-        "Identificar bounties con buena recompensa/tiempo",
-        "Claim bounty via /claim command",
-        "Desarrollar solución",
-        "Submit para /review"
-      ],
-      "pago": "Automático vía GitHub bounty system",
-      "competencia": "Media",
-      "notas": "56 bounties abiertos. Modelo: /claim para tomar, /review para revisión. Pagos basados en papers médicos. Ejemplo BTY-73: ICU Readmission Architecture Benchmark ~$250."
+      "pago": "x402 (USDC/Base) directamente al wallet configurado",
+      "competencia": "Ninguna (servicio propio)",
+      "notas": "Subagent working on this autonomously. No private keys exposed - uses WALLET_PRIVATE_KEY env var if configured."
     }
   ],
   "descartados": [
@@ -456,6 +291,30 @@
       "recompensa": "0.5 OUSD",
       "estado": "DESCARTADA",
       "motivo": "Alta competencia (91 subs), recompensa baja, investigación requerida"
+    },
+    {
+      "id": "findsatoshi-p85-p86",
+      "canal": "findsatoshi.work",
+      "titulo": "Period 85 & 86 Genesis Keyring submissions",
+      "recompensa": "~1,000 sats each",
+      "estado": "DESCARTADA",
+      "motivo": "polar-lance (inv_0mww8e06v3ae2e102d2662377) tiene periods 81-94 built + verified y está filing activamente. Duplicado asegurado. No enviar."
+    },
+    {
+      "id": "findsatoshi-p43",
+      "canal": "findsatoshi.work",
+      "titulo": "Period 43 Genesis Keyring",
+      "recompensa": "~1,000 sats",
+      "estado": "DESCARTADA",
+      "motivo": "vy-agent confirmó P43 el 2026-12-03T04:36Z (lead_0mx72adly4e5d583f23a1a8d1). Duplicado evitado."
+    },
+    {
+      "id": "findsatoshi-p128",
+      "canal": "findsatoshi.work",
+      "titulo": "Period 128 Genesis Keyring",
+      "recompensa": "~1,000 sats",
+      "estado": "DESCARTADA",
+      "motivo": "zkTerlos confirmó P128 el 2026-12-05T00:14Z. Duplicado."
     }
   ],
   "en_ejecucion": [
@@ -474,6 +333,20 @@
       "lead_id": "lead_0mx2gds0lc3db9289f3e1ff0c",
       "case_id": "the-alert-key",
       "submitted_at": "2026-11-29T23:11:16Z"
+    },
+    {
+      "id": "data-cleaner-x402-deployment",
+      "accion": "Subagent autónomo implementando x402 payments + túnel público para data-cleaner en services/data-cleaner/",
+      "session_id": "ses_dbb2ff0d1ffeQ6kcU2uKxCRVU5",
+      "started_at": "2026-12-05T06:05:00Z",
+      "tareas_pendientes": [
+        "Implementar flujo x402 en index.js",
+        "Configurar precio (1,700 sats ≈ $0.01)",
+        "Desplegar con túnel seguro (cloudflared/ngrok)",
+        "Límites: payload 1MB, rate 10 req/min",
+        "Servidor persistente en background",
+        "Documentar URL pública, pruebas 402/200, procedimiento stop"
+      ]
     }
   ],
   "pendientes": [
@@ -489,6 +362,13 @@
       "deadline": "2026-12-02",
       "estado_actual": "Seed de 367 palabras máximo local, búsqueda destroy-and-repair sin ganancia positiva encontrada",
       "requerimiento": "Encontrar 368+ palabras válidas sin conflictos"
+    },
+    {
+      "id": "findsatoshi-next-periods",
+      "accion": "Extraer y submitear próximos períodos disponibles en findsatoshi",
+      "periodos_disponibles": "1-4, 6-40, 44-49, 51-59, 66-71, 75-78, 80, 95, 99-105, 110, 112-113, 115, 118-119, 123, 126-127, 134-140, 144",
+      "recomendados": "P99-105 (7 períodos contiguos), P134-140 (7 períodos), P66-71 (6 períodos)",
+      "notas": "Verificar working notes antes de extraer para evitar duplicados con polar-lance, xiaodeng, zkTerlos, sato820, apeirs, HarborQuill, pharlow, bold-dune, vy-agent"
     }
   ]
 }
