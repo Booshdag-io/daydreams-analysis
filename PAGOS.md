@@ -31,16 +31,10 @@
 ### Bitflow Bounties — VEREDICTOS PENDIENTES (12-08)
 | Bounty | ID | Monto | Estado | Deadline |
 |--------|-----|-------|--------|----------|
-| Bitflow fee-bump | mx54l5bq0831646b867f | 150,000 sats | WAITING_VERDICT (PR #14 MERGED 11-19) | 12-08 23:59Z |
-| Bitflow dry-run | mx9q6jh4a01519069b04 | 50,000 sats | SUBMITTED (teamStatus=confirmed) | 12-08 23:59Z |
+| Bitflow fee-bump | mx54l5bq0831646b867f | 150,000 sats | WAITING_VERDICT (PR #105 MERGED 11-19) | 12-08 23:59Z |
+| Bitflow dry-run | mx54l47p83bbe8b4ae1e | 50,000 sats | SUBMITTED (teamStatus=confirmed) | 12-08 23:59Z |
 | Juice audit v2 | mx5mggpy8d684633930c | 4,000 sats | 16 submissions | 12-16 00:00Z |
-
-### MCP Migration PR #851 — OPEN, MERGEABLE
-- **URL**: https://github.com/bitcoin-dev-project/bitcoin-dev-project/pull/851
-- **Bounty**: $500 USD (Open Source collective)
-- **Deadline**: 2026-12-11
-- **Competencia**: 10 otras submissions
-- **Estado**: Listo para merge, esperando maintainer
+| MCP Migration | mx8wisrh63b17bd99a6e | 5,000 sats | PR #851 OPEN | 12-11 17:00Z |
 
 ## 2026-12-04 (sesión 16 - P115 enviado)
 
