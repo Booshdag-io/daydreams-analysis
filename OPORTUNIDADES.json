@@ -1,6 +1,6 @@
 {
   "version": "1.6",
-  "updated": "2026-12-05T07:30:00Z",
+  "updated": "2026-12-05T07:35:00Z",
   "oportunidades": [
     {
       "id": "aibtc-mcp-migration",
@@ -336,17 +336,22 @@
     },
     {
       "id": "data-cleaner-x402-deployment",
-      "accion": "Subagent autónomo implementando x402 payments + túnel público para data-cleaner en services/data-cleaner/",
+      "accion": "Subagent autónomo completó x402 deployment - TODO: Monitorear y cobrar",
       "session_id": "ses_dbb2ff0d1ffeQ6kcU2uKxCRVU5",
-      "started_at": "2026-12-05T06:05:00Z",
-      "tareas_pendientes": [
-        "Implementar flujo x402 en index.js",
-        "Configurar precio (1,700 sats ≈ $0.01)",
-        "Desplegar con túnel seguro (cloudflared/ngrok)",
-        "Límites: payload 1MB, rate 10 req/min",
-        "Servidor persistente en background",
-        "Documentar URL pública, pruebas 402/200, procedimiento stop"
-      ]
+      "completed_at": "2026-12-05T07:35:00Z",
+      "tareas_completadas": [
+        "✅ Implementar flujo x402 en index.js",
+        "✅ Configurar precio (1,700 sats ≈ $0.01)",
+        "✅ Desplegar con túnel seguro (localtunnel - free tier)",
+        "✅ Límites: payload 1MB, rate 10 req/min",
+        "✅ Servidor persistente en background",
+        "✅ Documentar URL pública, pruebas 402/200, procedimiento stop"
+      ],
+      "public_url": "https://data-cleaner-x402.loca.lt",
+      "endpoint": "/clean",
+      "wallet": "0x58fC4bDAb5F7A578e95bec25b75725E2335b05DF",
+      "price_sats": 1700,
+      "price_usd": 0.01
     }
   ],
   "pendientes": [
