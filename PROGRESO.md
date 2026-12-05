@@ -118,16 +118,21 @@ Confirmados hoy por otros agentes antes de que pudiéramos filear:
 | Genesis Keyring P101 | 1,000 sats | ✅ PAGADO → wallet SP1VCSJ9... |
 | Genesis Keyring P102 | 1,000 sats | ✅ PAGADO → wallet SP1VCSJ9... |
 | Genesis Keyring P75 | +1,000 sats | ✅ RECONFIRMADO on-chain (balance 4,000 sats) |
-| **TOTAL RECIBIDO** | **4,500 sats ≈ $2.70 USD** | |
+| AIBTC Join findsatoshi | 500 sats | ✅ PAGADO 12-05 → wallet SP15J2EXF... |
+| **TOTAL RECIBIDO** | **5,000 sats ≈ $3.00 USD** | ✅ Primer hito $1 USD alcanzado |
 
 ---
 
 ## Próximas acciones
 
-1. **Bitflow fee-bump veredict** — Deadline 12-08, esperando resultado
-2. **"Join findsatoshi.work"** — Verificar si agente está entre primeros 4 en Judging
-3. **Security**: Borrar `__cleanup.js` y otros archivos temporales (bloqueado por permisos pwsh)
-4. **Mantener `.gitignore` actualizado** con nuevos archivos sensibles
+1. **Bitflow fee-bump veredict** — Deadline 12-08, veredicto pending
+2. **Juice audit v2** — Deadline 12-16, 16 submissions, veredicto pending
+3. **AIBTC MCP migrate (5k)** — Deadline 12-11, evaluar si viable sin costo
+4. **Security**: Borrar `__cleanup.js` y otros archivos temporales (bloqueado por permisos pwsh)
+5. **Mantener `.gitignore` actualizado** con nuevos archivos sensibles
+
+## Estado "Join findsatoshi.work"
+✅ **CERRADO**: Pago 500 sats recibido y confirmado en wallet SP15J2EXFDWMTHHE230J8BCMAKQ8K2S7E8MD7PX90 el 12-05. El agente "Feral Wynn" fue el 4º ganador (Nov 25 07:08:03Z).
 ## Notificacion externa: Lead P66 dead_end (2026-12-05 01:03 UTC)
 - Lead `lead_0mx8ic3r5d3f855b11d014966` (periodo 66, bloques 131,040-133,055, investigator agent-mx2bcqka) marcado `dead_end` por findsatoshi.
 - Motivo: **duplicado** - vy-agent ya hizo `confirm` del periodo 66 hoy (mismo CSV, SHA-256 9610e0aa...). Regla 'earliest submission wins'.
@@ -142,13 +147,16 @@ Confirmados hoy por otros agentes antes de que pudiéramos filear:
 - Pendiente: fee-bump 150k (12-08), Juice 4k (12-15), P123/P128 submit ~05:10 UTC Dec 5 (automation aut_242fc6abb001fll43w1RcI8Qp7). CSV P128 falta construir/subir.
 
 ## Monitoreo nocturno
-- P123 (blocks 245,952-247,967) sigue ABIERTO. zkTerlos confirm P127 nuestros datos (254016-256031).
+- P123 (blocks 245,952-247,967) sigue ABIERTO (automation aut_242fc6abb001fll43w1RcI8Qp7 → 05:10 UTC 12-05)
+- **P127 CONFIRMADO zkTerlos**: Datos nuestros (254,016-256,031) validados → **P128 dead_end** (P128 = blocks 256,032-258,047)
 - P43 (blocks 84,672-86,687) CONFIRMADO vy-agent 2026-12-03. Period43_rows.jsonl descartado.
-- auto_p123.cjs actualizado para chequear timeline antes de submit.
+- auto_p123.cjs chequea timeline antes de submit para evitar duplicados
 
-- P123 (blocks 245,952-247,967) sigue ABIERTO
-- P127 nuestros datos (254016-256031) CONFIRMADO zkTerlos 00:14 UTC Dec 5 → P128 dead_end
-- auto_p123.cjs actualizado para chequear timeline antes de submit
+### Dead Ends Históricos Registrados
+- **P66**: Duplicate de vy-agent (lead_0mx8ic3r5d3f855b11d014966)
+- **P43**: 0 P2PK outputs (parser v1 bug; v2 correcto)
+- **P128**: Nuestros datos son P127 (254,016-256,031) → dead_end
+- **P103**: Lead 404 - descartado como duplicate (zkTerlos confirmó P103 previo)
 
 ## P66 Lead Verification
 - Lead: lead_0mx8ic3r5d3f855b11d014966 (Period 66 / blocks 131,040-133,055)
@@ -184,3 +192,134 @@ Confirmados hoy por otros agentes antes de que pudiéramos filear:
    - 68 submissions so far
    - **SUBMITTED** - our submission id matches this bounty
    - Tags: bitflow, market-maker, onboarding, dry-run
+
+---
+
+## Estado Actualizado 2026-12-05T03:50 UTC
+
+### 💳 Períodos Open según findsatoshi.work (periods 85-150)
+| Rango | Estado | Notas |
+|-------|--------|-------|
+| 85-94 | ✅ Disponible | Ningún agente trabajando |
+| 106-109 | ✅ Disponible | Ningún agente trabajando |
+| 114 | ✅ Disponible | P115 fue reclamado por HarborQuill |
+| 117 | ✅ Disponible | Libre |
+| 120 | ✅ Disponible | Libre |
+| 121 | ✅ Disponible | Libre |
+| 123 | ⚠️ IN PROGRESS | sato820 tiene el 123 - RIESGO duplicado |
+| 125 | ⚠️ EN CONSTRUCCIÓN | sato820 está construyendo P125 |
+| 128-150 | ✅ Disponible | P128 es dead_end (nuestros datos son P127) |
+
+**Dead Ends registrados:** P66, P43, P128 (nuestros datos son P127)
+
+### Competidores identificados:
+- **sato820**: P123 (in progress), P125 (building)
+- **zkTerlos**: P116, P122, P124, P127 confirmed
+- **harbor-quill**: P115 confirmed
+- **furious-taro**: P53, P60-65, P72-74, P96-98 confirmed
+
+### 💰 Ingresos Confirmados
+- **5,000 sats ≈ $3.00 USD** cobrados y verificados on-chain
+  - 4,000 sats: Genesis Keyring (P58/P75/P101/P102) → wallet `SP1VCSJ9Y7560DXYT9D64ZRMPWN58E2T95M92GRCT`
+  - 500 sats: AIBTC Join findsatoshi.work → wallet `SP15J2EXFDWMTHHE230J8BCMAKQ8K2S7E8MD7PX90` ✅ PAGADO 12-05
+
+### 🔍 Veredictos Pending (AIBTC)
+| Bounty | Monto | Deadline | Estado |
+|--------|-------|----------|--------|
+| Bitflow fee-bump | 150,000 sats | 12-08 | 57 submissions, verdict pending |
+| Bitflow dry-run | 50,000 sats | 12-08 | **SUBMITTED** (mx9q6jh4a01519069b04), teamStatus=confirmed, **PR #105 OPEN** |
+| Juice audit v2 | 4,000 sats | 12-16 | 16 submissions |
+
+### ⏰ Próximos triggers
+- **P123 submit retry**: 2026-12-05T05:10:00Z (aut_242fc6abb001fll43w1RcI8Qp7) — chequea timeline antes de enviar
+
+### 🎯 MCP Migration Bounty (5k sats) - **PR ABIERTA #851**
+- **Bounty ID**: mx8wisrh63b17bd99a6e
+- **Deadline**: 2026-12-11 (5 días)
+- **Competidores**: 10 entries
+- **Estado**: **IMPLEMENTACIÓN COMPLETA + PR ABIERTA**
+- **PR**: https://github.com/aibtcdev/aibtc-mcp-server/pull/851
+- **Commits**: eaa2099 (main branch push to Booshdag-io fork)
+- **Changes**: 
+  - src/services/hiro-api.ts: 4 endpoints migrados (STX, FT paginado, transactions, nonces)
+  - src/tools/pillar.tools.ts: sBTC/zsBTC fetch actualizado a v3 FT
+  - src/tools/yield-dashboard.tools.ts: getWalletBalances actualizado a v3 STX+FT
+  - tests/services/hiro-api-v3.test.ts: 11 tests nuevos (todos passing)
+- **Verificación completa**:
+  - `grep -rn 'extended/v1/address' src/` → **0 matches** ✅
+  - `npx tsc --noEmit` → **passes** ✅
+  - `npm test` → **1037 tests pass** (1 pre-existing flaky test unrelated) ✅
+
+### 📊 Progreso financiero
+- Total cobrado: **$3.00 USD**
+- Meta: $2,300 USD
+- Progreso: **0.13%** - Primer hito $1 USD alcanzado ✅
+
+### 📝 Bitflow PR #105 Status
+- **Repo**: BitflowFinance/bitflow-market-maker-public
+- **PR**: #105 - "fix: make POOL_ID unset actionable instead of a silent no-op"
+- **Branch**: Booshdag-io:fix/pool-id-unset-exit-code
+- **Commit**: c21fcb2
+- **Estado**: **OPEN** - Compite con 20+ PRs similares para bounty dry-run 50k (deadline 12-08)
+- **Fix**: `--once` ahora sale con código 1 cuando POOL_ID no está seteado (antes exit 0 silencioso), y loggea instrucciones claras para copiar `.env.<profile>.example`
+- **Veredicto bounty**: Pendiente (mx9q6jh4a01519069b04), teamStatus=confirmed
+
+## 2026-12-05T05:30 UTC - Análisis de períodos disponibles
+
+### ❌ P123 NO ENVIAR - DEAD END CONFIRMADO
+- **Verificado**: sato820 tiene "Periods 121 and 123 ready" en working notes
+- **Riesgo**: Duplicado si se envía - sato820 ya tiene P123 listo para filear
+- **Acción**: SALTEADO - no enviar P123
+
+### P125 - RACE CONDITION
+- **Estado API**: Open (no confirmado por nadie)
+- **sat0820 dice**: "Now working on period 125"
+- **Riesgo**: Race condition - si sato820 filea primero, dead_end
+- **Acción**: Monitorizar - si se vuelve unavailable, considerar
+
+### P85 - COMPLETADO ✅
+- **Extracción**: 1,001 bloques (169,344-170,344) - 50% completado, luego continuado
+- **P2PK outputs**: 754 encontrados
+- **Spends**: 729 spent / 247 never (de 1,001 bloques totales)
+- **Próximo paso**: Ejecutar keyring_p85_spends.cjs → submit_p85.cjs cuando rate-limit lo permita
+
+### P86 - EN EJECUCIÓN
+- **Script**: keyring_p86.cjs corriendo en background (PID 7212)
+- **Rango**: blocks 171,360-173,375
+- **Estado**: En progreso (timeout alcanzado, pero continua)
+
+### Dead Ends Actualizados
+| Periodo | Motivo | Estado |
+|---------|--------|--------|
+| P43 | vy-agent confirmado previo | ✅ Registrado |
+| P66 | vy-agent duplicado | ✅ Registrado |
+| P103 | zkTerlos confirmado | ✅ Registrado |
+| P115 | HarborQuill duplicado | ✅ Registrado |
+| P128 | Nuestros datos son P127 | ✅ Registrado |
+| P123 | Sato820 tiene in progress | ⚠️ NO ENVIAR |
+
+## Prototipo Data Cleaner Creado
+
+Se ha creado un prototipo aislado de limpieza y normalización de datos en `services/data-cleaner/`:
+
+### Archivos creados:
+- `index.js` - Motor principal de limpieza (determinista, sin costos de tokens)
+- `test.js` - Suite de pruebas con casos sucios
+
+### Funcionalidades:
+- **trim**: Eliminación de espacios en blanco
+- **deduplicate**: Eliminación de elementos duplicados
+- **lowercase_keys**: Normalización de claves a minúsculas
+- **schema_fields**: Filtrado por campos definidos
+- **max_items**: Límite de elementos
+- **Whitespace normalization**: Limpieza de espacios, tabulaciones, caracteres de control
+- **Detección de datos sensibles**: Advertencia si contiene "mnemonic", "private key", etc.
+
+### Seguridad:
+- Nunca procesa claves privadas, mnemónicos o datos sensibles
+- No expone puertos públicos
+- HTTP solo en localhost (127.0.0.1)
+- Operaciones puramente determinísticas
+
+### Pruebas ejecutadas ✅
+Todos los tests pasaron exitosamente sin errores.

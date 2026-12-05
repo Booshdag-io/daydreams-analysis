@@ -1,0 +1,12 @@
+{
+  "name": "data-cleaner",
+  "version": "1.0.0",
+  "description": "Data cleaning and normalization prototype - no external API calls, deterministic cleaning",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": ["data-cleaning", "normalization", "deterministic"],
+  "license": "MIT"
+}
