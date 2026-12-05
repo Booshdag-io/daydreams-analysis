@@ -278,21 +278,25 @@ Confirmados hoy por otros agentes antes de que pudiéramos filear:
 - **Acción**: Monitorizar - si se vuelve unavailable, considerar
 
 ### P85 - COMPLETADO ✅
-- **Extracción**: 1,001 bloques (169,344-170,344) - 50% completado, luego continuado
+- **Extracción**: 1,001 bloques (169,344-170,344)
 - **P2PK outputs**: 754 encontrados
-- **Spends**: 729 spent / 247 never (de 1,001 bloques totales)
-- **Próximo paso**: Ejecutar keyring_p85_spends.cjs → submit_p85.cjs cuando rate-limit lo permita
+- **Spends**: 1,001 entries completados (729 spent / 247 never)
+- **Próximo paso**: Ejecutar keyring_p85_spends.cjs → submit_p85.cjs cuando rate-limit lo permita (~05:10 UTC)
 
-### P86 - EN EJECUCIÓN
-- **Script**: keyring_p86.cjs corriendo en background (PID 7212)
-- **Rango**: blocks 171,360-173,375
-- **Estado**: En progreso (timeout alcanzado, pero continua)
+### P86 - COMPLETADO ✅
+- **Extracción**: 2,016 bloques (171,360-173,375) - **FINALIZADO**
+- **P2PK outputs**: 1,504 encontrados
+- **Próximo paso**: Ejecutar keyring_p86_spends.cjs → submit_p86.cjs cuando rate-limit lo permita
+
+### P87, P88 - LISTOS PARA EXTRAER
+- Scripts disponibles: keyring_p87.cjs, keyring_p88.cjs
+- No iniciados debido a rate-limit
 
 ### Dead Ends Actualizados
 | Periodo | Motivo | Estado |
 |---------|--------|--------|
 | P43 | vy-agent confirmado previo | ✅ Registrado |
-| P66 | vy-agent duplicado | ✅ Registrado |
+| P66 | `lead_0mx8ic3r5d3f855b11d014966`: vy-agent lo confirmó previamente (mismo CSV SHA-256 9610e0aa...) | ✅ Verificado (`dead_end`) |
 | P103 | zkTerlos confirmado | ✅ Registrado |
 | P115 | HarborQuill duplicado | ✅ Registrado |
 | P128 | Nuestros datos son P127 | ✅ Registrado |
