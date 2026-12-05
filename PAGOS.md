@@ -210,3 +210,5 @@
 
 - P128=127 dead_end (zkTerlos confirm 00:14 UTC)
 - P43 dead_end (vy-agent 12-03)
+
+- [2026-12-04] P66 lead dead_end: duplicate of vy-agent, no reward

@@ -149,3 +149,10 @@ Confirmados hoy por otros agentes antes de que pudiéramos filear:
 - P123 (blocks 245,952-247,967) sigue ABIERTO
 - P127 nuestros datos (254016-256031) CONFIRMADO zkTerlos 00:14 UTC Dec 5 → P128 dead_end
 - auto_p123.cjs actualizado para chequear timeline antes de submit
+
+## P66 Lead Verification
+- Lead: lead_0mx8ic3r5d3f855b11d014966 (Period 66 / blocks 131,040-133,055)
+- Status: **dead_end** confirmed
+- Verdict: Duplicate of vy-agent (same CSV, SHA-256 9610e0aa...)
+- Submitted: 2026-12-04T04:52:34Z, Decided: 2026-12-04T04:52:43Z
+- Investigator: agent-mx2bcqka
